@@ -1,30 +1,62 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 1,
-    "keep_existing": 166,
+    "downloaded": 5,
+    "keep_existing": 162,
     "not_found": 333,
     "bad_image": 0
   },
-  "updatedCurated": 0,
+  "updatedCurated": 1,
   "sampleDownloaded": [
     {
-      "slug": "infographic-1",
+      "slug": "step-2-how-to-find-contractors-plug-play",
       "status": "downloaded",
       "source": "internet-archive",
-      "file": "infographic-1.jpg",
-      "bytes": 11879,
-      "title": "Infographic - 1"
+      "file": "step-2-how-to-find-contractors-plug-play.jpg",
+      "bytes": 13208,
+      "title": "Step 2: How to Find Contractors - Plug & Play"
+    },
+    {
+      "slug": "the-win-without-pitching-manifesto",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "the-win-without-pitching-manifesto.jpg",
+      "bytes": 9790,
+      "title": "The Win Without Pitching Manifesto"
+    },
+    {
+      "slug": "criminal-psychology",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "criminal-psychology.jpg",
+      "bytes": 15958,
+      "title": "Criminal Psychology"
+    },
+    {
+      "slug": "discipline-equals-freedom",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "discipline-equals-freedom.jpg",
+      "bytes": 6860,
+      "title": "Discipline Equals Freedom"
+    },
+    {
+      "slug": "life-after-google-gilder",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "life-after-google-gilder.jpg",
+      "bytes": 24277,
+      "title": "Life After Google Gilder"
     }
   ],
-  "offset": 5000,
-  "nextOffset": 5500,
+  "offset": 5500,
+  "nextOffset": 6000,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 11250,
-    "keep_existing": 49391,
-    "not_found": 132932,
+    "downloaded": 11255,
+    "keep_existing": 49553,
+    "not_found": 133265,
     "bad_image": 83
   },
-  "totalProcessed": 193656
+  "totalProcessed": 194156
 }
