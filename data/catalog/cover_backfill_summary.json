@@ -2,29 +2,29 @@
   "processed": 500,
   "counts": {
     "downloaded": 1,
-    "keep_existing": 259,
-    "not_found": 237,
-    "bad_image": 3
+    "keep_existing": 166,
+    "not_found": 333,
+    "bad_image": 0
   },
   "updatedCurated": 0,
   "sampleDownloaded": [
     {
-      "slug": "aadhaar",
+      "slug": "infographic-1",
       "status": "downloaded",
       "source": "internet-archive",
-      "file": "aadhaar.jpg",
-      "bytes": 5994,
-      "title": "Aadhaar"
+      "file": "infographic-1.jpg",
+      "bytes": 11879,
+      "title": "Infographic - 1"
     }
   ],
-  "offset": 4500,
-  "nextOffset": 5000,
+  "offset": 5000,
+  "nextOffset": 5500,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 11249,
-    "keep_existing": 49225,
-    "not_found": 132599,
+    "downloaded": 11250,
+    "keep_existing": 49391,
+    "not_found": 132932,
     "bad_image": 83
   },
-  "totalProcessed": 193156
+  "totalProcessed": 193656
 }
