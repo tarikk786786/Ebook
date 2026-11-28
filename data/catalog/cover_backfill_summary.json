@@ -2,37 +2,37 @@
   "processed": 500,
   "counts": {
     "downloaded": 2,
-    "keep_existing": 238,
-    "not_found": 259,
+    "keep_existing": 168,
+    "not_found": 329,
     "bad_image": 1
   },
   "updatedCurated": 1,
   "sampleDownloaded": [
     {
-      "slug": "maxwell-john-c-the-15-invaluable-laws-of-growth",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "maxwell-john-c-the-15-invaluable-laws-of-growth.jpg",
-      "bytes": 33786,
-      "title": "Maxwell, John C The 15 Invaluable Laws of Growth"
-    },
-    {
-      "slug": "traction-get-a-grip-on-your-business",
+      "slug": "the-history-of-the-united-states-2nd-edition",
       "status": "downloaded",
       "source": "internet-archive",
-      "file": "traction-get-a-grip-on-your-business.jpg",
-      "bytes": 7893,
-      "title": "Traction: Get a Grip on Your Business"
+      "file": "the-history-of-the-united-states-2nd-edition.jpg",
+      "bytes": 20657,
+      "title": "The History of the United States, 2nd Edition"
+    },
+    {
+      "slug": "the-great-economists",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "the-great-economists.jpg",
+      "bytes": 31550,
+      "title": "The Great Economists"
     }
   ],
-  "offset": 2500,
-  "nextOffset": 3000,
+  "offset": 3000,
+  "nextOffset": 3500,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 11227,
-    "keep_existing": 48130,
-    "not_found": 131720,
-    "bad_image": 79
+    "downloaded": 11229,
+    "keep_existing": 48298,
+    "not_found": 132049,
+    "bad_image": 80
   },
-  "totalProcessed": 191156
+  "totalProcessed": 191656
 }
