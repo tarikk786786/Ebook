@@ -2,37 +2,37 @@
   "processed": 500,
   "counts": {
     "downloaded": 2,
-    "keep_existing": 289,
-    "not_found": 209,
-    "bad_image": 0
+    "keep_existing": 238,
+    "not_found": 259,
+    "bad_image": 1
   },
-  "updatedCurated": 2,
+  "updatedCurated": 1,
   "sampleDownloaded": [
     {
-      "slug": "the-attacker-s-advantage",
+      "slug": "maxwell-john-c-the-15-invaluable-laws-of-growth",
       "status": "downloaded",
       "source": "open-library",
-      "file": "the-attacker-s-advantage.jpg",
-      "bytes": 16650,
-      "title": "The Attacker's Advantage"
+      "file": "maxwell-john-c-the-15-invaluable-laws-of-growth.jpg",
+      "bytes": 33786,
+      "title": "Maxwell, John C The 15 Invaluable Laws of Growth"
     },
     {
-      "slug": "the-rise-and-fall-of-strategic-planning",
+      "slug": "traction-get-a-grip-on-your-business",
       "status": "downloaded",
-      "source": "open-library",
-      "file": "the-rise-and-fall-of-strategic-planning.jpg",
-      "bytes": 23747,
-      "title": "The Rise and Fall of Strategic Planning"
+      "source": "internet-archive",
+      "file": "traction-get-a-grip-on-your-business.jpg",
+      "bytes": 7893,
+      "title": "Traction: Get a Grip on Your Business"
     }
   ],
-  "offset": 2000,
-  "nextOffset": 2500,
+  "offset": 2500,
+  "nextOffset": 3000,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 11225,
-    "keep_existing": 47892,
-    "not_found": 131461,
-    "bad_image": 78
+    "downloaded": 11227,
+    "keep_existing": 48130,
+    "not_found": 131720,
+    "bad_image": 79
   },
-  "totalProcessed": 190656
+  "totalProcessed": 191156
 }
