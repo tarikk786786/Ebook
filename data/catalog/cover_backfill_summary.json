@@ -1,46 +1,38 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 3,
-    "keep_existing": 83,
-    "not_found": 412,
+    "downloaded": 2,
+    "keep_existing": 42,
+    "not_found": 454,
     "bad_image": 2
   },
   "updatedCurated": 0,
   "sampleDownloaded": [
     {
-      "slug": "assignment-1",
+      "slug": "class-2",
       "status": "downloaded",
-      "source": "internet-archive",
-      "file": "assignment-1.jpg",
-      "bytes": 3576,
-      "title": "Assignment 1"
+      "source": "open-library",
+      "file": "class-2.jpg",
+      "bytes": 26837,
+      "title": "Class 2"
     },
     {
-      "slug": "backend",
+      "slug": "curriculum-overview",
       "status": "downloaded",
       "source": "internet-archive",
-      "file": "backend.jpg",
-      "bytes": 3576,
-      "title": "Backend"
-    },
-    {
-      "slug": "captivate-the-science-of-succeeding-with",
-      "status": "downloaded",
-      "source": "internet-archive",
-      "file": "captivate-the-science-of-succeeding-with.jpg",
-      "bytes": 6022,
-      "title": "Captivate The Science of Succeeding with"
+      "file": "curriculum-overview.jpg",
+      "bytes": 5598,
+      "title": "Curriculum Overview"
     }
   ],
-  "offset": 8000,
-  "nextOffset": 8500,
+  "offset": 8500,
+  "nextOffset": 9000,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 11291,
-    "keep_existing": 50021,
-    "not_found": 135253,
-    "bad_image": 91
+    "downloaded": 11293,
+    "keep_existing": 50063,
+    "not_found": 135707,
+    "bad_image": 93
   },
-  "totalProcessed": 196656
+  "totalProcessed": 197156
 }
