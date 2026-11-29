@@ -1,38 +1,46 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 2,
-    "keep_existing": 62,
-    "not_found": 435,
-    "bad_image": 1
+    "downloaded": 3,
+    "keep_existing": 79,
+    "not_found": 413,
+    "bad_image": 5
   },
   "updatedCurated": 0,
   "sampleDownloaded": [
     {
-      "slug": "kilani",
+      "slug": "microsoft-project-weightage-in-construction-pd",
       "status": "downloaded",
       "source": "internet-archive",
-      "file": "kilani.jpg",
-      "bytes": 3576,
-      "title": "Kilani"
+      "file": "microsoft-project-weightage-in-construction-pd.jpg",
+      "bytes": 8119,
+      "title": "Microsoft Project : Weightage in Construction PD"
     },
     {
-      "slug": "mark-manson-the-subtle-art-of-not-giving-a-f-ck",
+      "slug": "nfsu",
       "status": "downloaded",
-      "source": "open-library",
-      "file": "mark-manson-the-subtle-art-of-not-giving-a-f-ck.jpg",
-      "bytes": 15642,
-      "title": "Mark Manson The Subtle Art of Not Giving a F ck"
+      "source": "internet-archive",
+      "file": "nfsu.jpg",
+      "bytes": 3576,
+      "title": "Nfsu"
+    },
+    {
+      "slug": "pandas-cheat-sheet",
+      "status": "downloaded",
+      "source": "internet-archive",
+      "file": "pandas-cheat-sheet.jpg",
+      "bytes": 4257,
+      "title": "Pandas Cheat Sheet"
     }
   ],
-  "offset": 10500,
-  "nextOffset": 11000,
+  "offset": 11000,
+  "nextOffset": 11500,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 11298,
-    "keep_existing": 50336,
-    "not_found": 137425,
-    "bad_image": 97
+    "downloaded": 11301,
+    "keep_existing": 50415,
+    "not_found": 137838,
+    "bad_image": 102
   },
-  "totalProcessed": 199156
+  "totalProcessed": 199656
 }
