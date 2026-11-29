@@ -1,62 +1,54 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 5,
-    "keep_existing": 162,
-    "not_found": 333,
+    "downloaded": 4,
+    "keep_existing": 220,
+    "not_found": 276,
     "bad_image": 0
   },
   "updatedCurated": 1,
   "sampleDownloaded": [
     {
-      "slug": "step-2-how-to-find-contractors-plug-play",
+      "slug": "the-5-second-rule-transform-your-life-work-an",
       "status": "downloaded",
       "source": "internet-archive",
-      "file": "step-2-how-to-find-contractors-plug-play.jpg",
-      "bytes": 13208,
-      "title": "Step 2: How to Find Contractors - Plug & Play"
+      "file": "the-5-second-rule-transform-your-life-work-an.jpg",
+      "bytes": 4249,
+      "title": "The 5 Second Rule: Transform your Life, Work, an"
     },
     {
-      "slug": "the-win-without-pitching-manifesto",
+      "slug": "the-power-of-your-subconscious-mind",
       "status": "downloaded",
       "source": "open-library",
-      "file": "the-win-without-pitching-manifesto.jpg",
-      "bytes": 9790,
-      "title": "The Win Without Pitching Manifesto"
+      "file": "the-power-of-your-subconscious-mind.jpg",
+      "bytes": 44289,
+      "title": "The Power of Your Subconscious Mind"
     },
     {
-      "slug": "criminal-psychology",
+      "slug": "the-entrepreneurial-mind",
       "status": "downloaded",
       "source": "open-library",
-      "file": "criminal-psychology.jpg",
-      "bytes": 15958,
-      "title": "Criminal Psychology"
+      "file": "the-entrepreneurial-mind.jpg",
+      "bytes": 30216,
+      "title": "The Entrepreneurial Mind"
     },
     {
-      "slug": "discipline-equals-freedom",
+      "slug": "start-here",
       "status": "downloaded",
-      "source": "open-library",
-      "file": "discipline-equals-freedom.jpg",
-      "bytes": 6860,
-      "title": "Discipline Equals Freedom"
-    },
-    {
-      "slug": "life-after-google-gilder",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "life-after-google-gilder.jpg",
-      "bytes": 24277,
-      "title": "Life After Google Gilder"
+      "source": "internet-archive",
+      "file": "start-here.jpg",
+      "bytes": 12208,
+      "title": "Start Here"
     }
   ],
-  "offset": 5500,
-  "nextOffset": 6000,
+  "offset": 6000,
+  "nextOffset": 6500,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 11255,
-    "keep_existing": 49553,
-    "not_found": 133265,
+    "downloaded": 11259,
+    "keep_existing": 49773,
+    "not_found": 133541,
     "bad_image": 83
   },
-  "totalProcessed": 194156
+  "totalProcessed": 194656
 }
