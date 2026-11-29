@@ -1,14 +1,14 @@
 {
-  "offset": 17977,
-  "nextOffset": 18477,
+  "offset": 18477,
+  "nextOffset": 18977,
   "totalTargets": 86337,
   "processed": 500,
   "counts": {
     "verified": 0,
     "review": 0,
-    "not_found": 476,
+    "not_found": 477,
     "error": 0,
-    "skipped": 24
+    "skipped": 23
   },
   "verifiedOverlayEntries": 36,
   "manualReviewQueue": 105,
