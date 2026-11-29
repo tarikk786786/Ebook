@@ -2,29 +2,29 @@
   "processed": 500,
   "counts": {
     "downloaded": 1,
-    "keep_existing": 106,
-    "not_found": 392,
-    "bad_image": 1
+    "keep_existing": 55,
+    "not_found": 444,
+    "bad_image": 0
   },
   "updatedCurated": 0,
   "sampleDownloaded": [
     {
-      "slug": "verbs",
+      "slug": "wisdom-from-darwin-to-munger",
       "status": "downloaded",
       "source": "internet-archive",
-      "file": "verbs.jpg",
-      "bytes": 15033,
-      "title": "Verbs"
+      "file": "wisdom-from-darwin-to-munger.jpg",
+      "bytes": 10781,
+      "title": "Wisdom From Darwin To Munger"
     }
   ],
-  "offset": 13500,
-  "nextOffset": 14000,
+  "offset": 14000,
+  "nextOffset": 14500,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 11312,
-    "keep_existing": 50874,
-    "not_found": 139863,
+    "downloaded": 11313,
+    "keep_existing": 50929,
+    "not_found": 140307,
     "bad_image": 107
   },
-  "totalProcessed": 202156
+  "totalProcessed": 202656
 }
