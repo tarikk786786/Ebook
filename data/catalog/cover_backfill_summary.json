@@ -1,38 +1,30 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 2,
-    "keep_existing": 42,
-    "not_found": 454,
-    "bad_image": 2
+    "downloaded": 1,
+    "keep_existing": 56,
+    "not_found": 442,
+    "bad_image": 1
   },
   "updatedCurated": 0,
   "sampleDownloaded": [
     {
-      "slug": "class-2",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "class-2.jpg",
-      "bytes": 26837,
-      "title": "Class 2"
-    },
-    {
-      "slug": "curriculum-overview",
+      "slug": "encyclopedia-of-crime-and-justice",
       "status": "downloaded",
       "source": "internet-archive",
-      "file": "curriculum-overview.jpg",
-      "bytes": 5598,
-      "title": "Curriculum Overview"
+      "file": "encyclopedia-of-crime-and-justice.jpg",
+      "bytes": 7142,
+      "title": "Encyclopedia of Crime and Justice"
     }
   ],
-  "offset": 8500,
-  "nextOffset": 9000,
+  "offset": 9000,
+  "nextOffset": 9500,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 11293,
-    "keep_existing": 50063,
-    "not_found": 135707,
-    "bad_image": 93
+    "downloaded": 11294,
+    "keep_existing": 50119,
+    "not_found": 136149,
+    "bad_image": 94
   },
-  "totalProcessed": 197156
+  "totalProcessed": 197656
 }
