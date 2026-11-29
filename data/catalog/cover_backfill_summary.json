@@ -1,46 +1,38 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 3,
-    "keep_existing": 79,
-    "not_found": 413,
-    "bad_image": 5
+    "downloaded": 2,
+    "keep_existing": 82,
+    "not_found": 414,
+    "bad_image": 2
   },
   "updatedCurated": 0,
   "sampleDownloaded": [
     {
-      "slug": "microsoft-project-weightage-in-construction-pd",
+      "slug": "playing-with-fire",
       "status": "downloaded",
-      "source": "internet-archive",
-      "file": "microsoft-project-weightage-in-construction-pd.jpg",
-      "bytes": 8119,
-      "title": "Microsoft Project : Weightage in Construction PD"
+      "source": "open-library",
+      "file": "playing-with-fire.jpg",
+      "bytes": 43043,
+      "title": "Playing with Fire"
     },
     {
-      "slug": "nfsu",
+      "slug": "psychosomatic-famili",
       "status": "downloaded",
-      "source": "internet-archive",
-      "file": "nfsu.jpg",
-      "bytes": 3576,
-      "title": "Nfsu"
-    },
-    {
-      "slug": "pandas-cheat-sheet",
-      "status": "downloaded",
-      "source": "internet-archive",
-      "file": "pandas-cheat-sheet.jpg",
-      "bytes": 4257,
-      "title": "Pandas Cheat Sheet"
+      "source": "open-library",
+      "file": "psychosomatic-famili.jpg",
+      "bytes": 19932,
+      "title": "Psychosomatic Famili"
     }
   ],
-  "offset": 11000,
-  "nextOffset": 11500,
+  "offset": 11500,
+  "nextOffset": 12000,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 11301,
-    "keep_existing": 50415,
-    "not_found": 137838,
-    "bad_image": 102
+    "downloaded": 11303,
+    "keep_existing": 50497,
+    "not_found": 138252,
+    "bad_image": 104
   },
-  "totalProcessed": 199656
+  "totalProcessed": 200156
 }
