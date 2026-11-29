@@ -1,54 +1,118 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 4,
-    "keep_existing": 220,
-    "not_found": 276,
+    "downloaded": 12,
+    "keep_existing": 70,
+    "not_found": 418,
     "bad_image": 0
   },
-  "updatedCurated": 1,
+  "updatedCurated": 0,
   "sampleDownloaded": [
     {
-      "slug": "the-5-second-rule-transform-your-life-work-an",
+      "slug": "class-1-introduction",
       "status": "downloaded",
       "source": "internet-archive",
-      "file": "the-5-second-rule-transform-your-life-work-an.jpg",
-      "bytes": 4249,
-      "title": "The 5 Second Rule: Transform your Life, Work, an"
+      "file": "class-1-introduction.jpg",
+      "bytes": 5214,
+      "title": "Class 1 Introduction"
     },
     {
-      "slug": "the-power-of-your-subconscious-mind",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "the-power-of-your-subconscious-mind.jpg",
-      "bytes": 44289,
-      "title": "The Power of Your Subconscious Mind"
-    },
-    {
-      "slug": "the-entrepreneurial-mind",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "the-entrepreneurial-mind.jpg",
-      "bytes": 30216,
-      "title": "The Entrepreneurial Mind"
-    },
-    {
-      "slug": "start-here",
+      "slug": "1-4",
       "status": "downloaded",
       "source": "internet-archive",
-      "file": "start-here.jpg",
-      "bytes": 12208,
-      "title": "Start Here"
+      "file": "1-4.jpg",
+      "bytes": 4403,
+      "title": "1.4"
+    },
+    {
+      "slug": "102",
+      "status": "downloaded",
+      "source": "internet-archive",
+      "file": "102.jpg",
+      "bytes": 19351,
+      "title": "102"
+    },
+    {
+      "slug": "105",
+      "status": "downloaded",
+      "source": "internet-archive",
+      "file": "105.jpg",
+      "bytes": 9959,
+      "title": "105"
+    },
+    {
+      "slug": "107",
+      "status": "downloaded",
+      "source": "internet-archive",
+      "file": "107.jpg",
+      "bytes": 8918,
+      "title": "107"
+    },
+    {
+      "slug": "129",
+      "status": "downloaded",
+      "source": "internet-archive",
+      "file": "129.jpg",
+      "bytes": 9243,
+      "title": "129"
+    },
+    {
+      "slug": "131",
+      "status": "downloaded",
+      "source": "internet-archive",
+      "file": "131.jpg",
+      "bytes": 8131,
+      "title": "131"
+    },
+    {
+      "slug": "134",
+      "status": "downloaded",
+      "source": "internet-archive",
+      "file": "134.jpg",
+      "bytes": 6141,
+      "title": "134"
+    },
+    {
+      "slug": "137",
+      "status": "downloaded",
+      "source": "internet-archive",
+      "file": "137.jpg",
+      "bytes": 9790,
+      "title": "137"
+    },
+    {
+      "slug": "143",
+      "status": "downloaded",
+      "source": "internet-archive",
+      "file": "143.jpg",
+      "bytes": 7580,
+      "title": "143"
+    },
+    {
+      "slug": "148",
+      "status": "downloaded",
+      "source": "internet-archive",
+      "file": "148.jpg",
+      "bytes": 8875,
+      "title": "148"
+    },
+    {
+      "slug": "155",
+      "status": "downloaded",
+      "source": "internet-archive",
+      "file": "155.jpg",
+      "bytes": 4573,
+      "title": "155"
     }
   ],
-  "offset": 6000,
-  "nextOffset": 6500,
+  "offset": 6500,
+  "nextOffset": 7000,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 11259,
-    "keep_existing": 49773,
-    "not_found": 133541,
+    "downloaded": 11271,
+    "keep_existing": 49843,
+    "not_found": 133959,
     "bad_image": 83
   },
-  "totalProcessed": 194656
+  "totalProcessed": 195156
 }
