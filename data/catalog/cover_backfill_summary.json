@@ -1,30 +1,46 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 1,
-    "keep_existing": 173,
-    "not_found": 323,
-    "bad_image": 3
+    "downloaded": 3,
+    "keep_existing": 430,
+    "not_found": 67,
+    "bad_image": 0
   },
   "updatedCurated": 0,
   "sampleDownloaded": [
     {
-      "slug": "millionaire-success-habits-the-gateway-to-wealth",
+      "slug": "rules",
       "status": "downloaded",
       "source": "internet-archive",
-      "file": "millionaire-success-habits-the-gateway-to-wealth.jpg",
-      "bytes": 15384,
-      "title": "Millionaire Success Habits The Gateway to Wealth"
+      "file": "rules.jpg",
+      "bytes": 3576,
+      "title": "Rules"
+    },
+    {
+      "slug": "the-myths-of-innovation-by-scott-berkun",
+      "status": "downloaded",
+      "source": "internet-archive",
+      "file": "the-myths-of-innovation-by-scott-berkun.jpg",
+      "bytes": 18192,
+      "title": "The Myths of Innovation"
+    },
+    {
+      "slug": "the-attackers-advantage-by-ram-charan",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "the-attackers-advantage-by-ram-charan.jpg",
+      "bytes": 41449,
+      "title": "The Attacker's Advantage"
     }
   ],
-  "offset": 14500,
-  "nextOffset": 15000,
+  "offset": 15000,
+  "nextOffset": 15500,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 11314,
-    "keep_existing": 51102,
-    "not_found": 140630,
+    "downloaded": 11317,
+    "keep_existing": 51532,
+    "not_found": 140697,
     "bad_image": 110
   },
-  "totalProcessed": 203156
+  "totalProcessed": 203656
 }
