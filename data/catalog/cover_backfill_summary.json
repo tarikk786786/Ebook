@@ -1,30 +1,21 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 1,
-    "keep_existing": 56,
-    "not_found": 442,
-    "bad_image": 1
+    "downloaded": 0,
+    "keep_existing": 74,
+    "not_found": 424,
+    "bad_image": 2
   },
   "updatedCurated": 0,
-  "sampleDownloaded": [
-    {
-      "slug": "encyclopedia-of-crime-and-justice",
-      "status": "downloaded",
-      "source": "internet-archive",
-      "file": "encyclopedia-of-crime-and-justice.jpg",
-      "bytes": 7142,
-      "title": "Encyclopedia of Crime and Justice"
-    }
-  ],
-  "offset": 9000,
-  "nextOffset": 9500,
+  "sampleDownloaded": [],
+  "offset": 9500,
+  "nextOffset": 10000,
   "totalTargets": 94078,
   "cumulativeCounts": {
     "downloaded": 11294,
-    "keep_existing": 50119,
-    "not_found": 136149,
-    "bad_image": 94
+    "keep_existing": 50193,
+    "not_found": 136573,
+    "bad_image": 96
   },
-  "totalProcessed": 197656
+  "totalProcessed": 198156
 }
