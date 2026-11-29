@@ -2,37 +2,37 @@
   "processed": 500,
   "counts": {
     "downloaded": 2,
-    "keep_existing": 81,
-    "not_found": 417,
-    "bad_image": 0
+    "keep_existing": 62,
+    "not_found": 435,
+    "bad_image": 1
   },
   "updatedCurated": 0,
   "sampleDownloaded": [
     {
-      "slug": "how-to-stop-worrying-and-start-living-dale",
+      "slug": "kilani",
       "status": "downloaded",
-      "source": "open-library",
-      "file": "how-to-stop-worrying-and-start-living-dale.jpg",
-      "bytes": 10459,
-      "title": "How to Stop Worrying and Start Living Dale"
+      "source": "internet-archive",
+      "file": "kilani.jpg",
+      "bytes": 3576,
+      "title": "Kilani"
     },
     {
-      "slug": "instrumental-method-of-chemical-analysis",
+      "slug": "mark-manson-the-subtle-art-of-not-giving-a-f-ck",
       "status": "downloaded",
       "source": "open-library",
-      "file": "instrumental-method-of-chemical-analysis.jpg",
-      "bytes": 43567,
-      "title": "Instrumental Method of Chemical Analysis"
+      "file": "mark-manson-the-subtle-art-of-not-giving-a-f-ck.jpg",
+      "bytes": 15642,
+      "title": "Mark Manson The Subtle Art of Not Giving a F ck"
     }
   ],
-  "offset": 10000,
-  "nextOffset": 10500,
+  "offset": 10500,
+  "nextOffset": 11000,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 11296,
-    "keep_existing": 50274,
-    "not_found": 136990,
-    "bad_image": 96
+    "downloaded": 11298,
+    "keep_existing": 50336,
+    "not_found": 137425,
+    "bad_image": 97
   },
-  "totalProcessed": 198656
+  "totalProcessed": 199156
 }
