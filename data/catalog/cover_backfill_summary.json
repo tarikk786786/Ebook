@@ -1,21 +1,38 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 0,
-    "keep_existing": 49,
-    "not_found": 450,
-    "bad_image": 1
+    "downloaded": 2,
+    "keep_existing": 71,
+    "not_found": 427,
+    "bad_image": 0
   },
   "updatedCurated": 0,
-  "sampleDownloaded": [],
-  "offset": 12000,
-  "nextOffset": 12500,
+  "sampleDownloaded": [
+    {
+      "slug": "sophie-s-world",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "sophie-s-world.jpg",
+      "bytes": 36059,
+      "title": "Sophie's World"
+    },
+    {
+      "slug": "superintelligence-paths-dangers-strategies",
+      "status": "downloaded",
+      "source": "internet-archive",
+      "file": "superintelligence-paths-dangers-strategies.jpg",
+      "bytes": 19507,
+      "title": "Superintelligence Paths, Dangers, Strategies"
+    }
+  ],
+  "offset": 12500,
+  "nextOffset": 13000,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 11303,
-    "keep_existing": 50546,
-    "not_found": 138702,
+    "downloaded": 11305,
+    "keep_existing": 50617,
+    "not_found": 139129,
     "bad_image": 105
   },
-  "totalProcessed": 200656
+  "totalProcessed": 201156
 }
