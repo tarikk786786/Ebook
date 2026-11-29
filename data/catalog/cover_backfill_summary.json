@@ -1,70 +1,30 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 6,
-    "keep_existing": 151,
-    "not_found": 342,
+    "downloaded": 1,
+    "keep_existing": 106,
+    "not_found": 392,
     "bad_image": 1
   },
   "updatedCurated": 0,
   "sampleDownloaded": [
     {
-      "slug": "the-5-love-languages",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "the-5-love-languages.jpg",
-      "bytes": 38822,
-      "title": "The 5 Love Languages"
-    },
-    {
-      "slug": "the-art-of-war",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "the-art-of-war.jpg",
-      "bytes": 4475,
-      "title": "The Art Of War"
-    },
-    {
-      "slug": "the-concise-mastery",
+      "slug": "verbs",
       "status": "downloaded",
       "source": "internet-archive",
-      "file": "the-concise-mastery.jpg",
-      "bytes": 6780,
-      "title": "The Concise Mastery"
-    },
-    {
-      "slug": "the-long-road-home",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "the-long-road-home.jpg",
-      "bytes": 20411,
-      "title": "The Long Road Home"
-    },
-    {
-      "slug": "the-search-for-major-plagge-the-nazi",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "the-search-for-major-plagge-the-nazi.jpg",
-      "bytes": 26899,
-      "title": "The Search For Major Plagge The Nazi"
-    },
-    {
-      "slug": "the-new-map-for-relationships",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "the-new-map-for-relationships.jpg",
-      "bytes": 50325,
-      "title": "The new map for relationships"
+      "file": "verbs.jpg",
+      "bytes": 15033,
+      "title": "Verbs"
     }
   ],
-  "offset": 13000,
-  "nextOffset": 13500,
+  "offset": 13500,
+  "nextOffset": 14000,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 11311,
-    "keep_existing": 50768,
-    "not_found": 139471,
-    "bad_image": 106
+    "downloaded": 11312,
+    "keep_existing": 50874,
+    "not_found": 139863,
+    "bad_image": 107
   },
-  "totalProcessed": 201656
+  "totalProcessed": 202156
 }
