@@ -2,29 +2,29 @@
   "processed": 500,
   "counts": {
     "downloaded": 1,
-    "keep_existing": 55,
-    "not_found": 444,
-    "bad_image": 0
+    "keep_existing": 173,
+    "not_found": 323,
+    "bad_image": 3
   },
   "updatedCurated": 0,
   "sampleDownloaded": [
     {
-      "slug": "wisdom-from-darwin-to-munger",
+      "slug": "millionaire-success-habits-the-gateway-to-wealth",
       "status": "downloaded",
       "source": "internet-archive",
-      "file": "wisdom-from-darwin-to-munger.jpg",
-      "bytes": 10781,
-      "title": "Wisdom From Darwin To Munger"
+      "file": "millionaire-success-habits-the-gateway-to-wealth.jpg",
+      "bytes": 15384,
+      "title": "Millionaire Success Habits The Gateway to Wealth"
     }
   ],
-  "offset": 14000,
-  "nextOffset": 14500,
+  "offset": 14500,
+  "nextOffset": 15000,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 11313,
-    "keep_existing": 50929,
-    "not_found": 140307,
-    "bad_image": 107
+    "downloaded": 11314,
+    "keep_existing": 51102,
+    "not_found": 140630,
+    "bad_image": 110
   },
-  "totalProcessed": 202656
+  "totalProcessed": 203156
 }
