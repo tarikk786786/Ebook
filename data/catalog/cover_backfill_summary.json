@@ -2,45 +2,45 @@
   "processed": 500,
   "counts": {
     "downloaded": 3,
-    "keep_existing": 46,
-    "not_found": 451,
-    "bad_image": 0
+    "keep_existing": 83,
+    "not_found": 412,
+    "bad_image": 2
   },
   "updatedCurated": 0,
   "sampleDownloaded": [
     {
-      "slug": "5-love-languages",
+      "slug": "assignment-1",
       "status": "downloaded",
       "source": "internet-archive",
-      "file": "5-love-languages.jpg",
-      "bytes": 6255,
-      "title": "5 Love Languages"
+      "file": "assignment-1.jpg",
+      "bytes": 3576,
+      "title": "Assignment 1"
     },
     {
-      "slug": "528",
+      "slug": "backend",
       "status": "downloaded",
       "source": "internet-archive",
-      "file": "528.jpg",
-      "bytes": 14839,
-      "title": "528"
+      "file": "backend.jpg",
+      "bytes": 3576,
+      "title": "Backend"
     },
     {
-      "slug": "542",
+      "slug": "captivate-the-science-of-succeeding-with",
       "status": "downloaded",
       "source": "internet-archive",
-      "file": "542.jpg",
-      "bytes": 4487,
-      "title": "542"
+      "file": "captivate-the-science-of-succeeding-with.jpg",
+      "bytes": 6022,
+      "title": "Captivate The Science of Succeeding with"
     }
   ],
-  "offset": 7500,
-  "nextOffset": 8000,
+  "offset": 8000,
+  "nextOffset": 8500,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 11288,
-    "keep_existing": 49938,
-    "not_found": 134841,
-    "bad_image": 89
+    "downloaded": 11291,
+    "keep_existing": 50021,
+    "not_found": 135253,
+    "bad_image": 91
   },
-  "totalProcessed": 196156
+  "totalProcessed": 196656
 }
