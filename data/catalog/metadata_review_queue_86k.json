@@ -1582,5 +1582,20 @@
     "sourceUrl": "https://openlibrary.org/works/OL7953309W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "deep-work-rules-for-focused-success-in-a-distracted-world-volume-9-36489",
+    "catalogNum": "19884",
+    "title": "Bhakti Ratnavali",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Madhavadeva"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2009,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL18706158W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
