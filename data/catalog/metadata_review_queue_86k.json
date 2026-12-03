@@ -1723,5 +1723,97 @@
     "sourceUrl": "https://openlibrary.org/works/OL10225720W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "designing-data-intensive-applications-volume-2-61610",
+    "catalogNum": "20981",
+    "title": "The elements of investing",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Burton G. Malkiel",
+      "Charles D. Ellis"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2010,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL15596423W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "designing-data-intensive-applications-volume-2-38354",
+    "catalogNum": "20982",
+    "title": "How to Run a Successful Design Business",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Shan Preddy"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2011,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL15444382W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "designing-data-intensive-applications-volume-2-17378",
+    "catalogNum": "20988",
+    "title": "The Everyday Hero Manifesto",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Robin S. Sharma"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2021,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL25529320W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "designing-data-intensive-applications-volume-2-27638",
+    "catalogNum": "20990",
+    "title": "The Practice of Crime Scene Investigation",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Michael Palmer"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2003,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL15171796W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "designing-data-intensive-applications-volume-2-30602",
+    "catalogNum": "20992",
+    "title": "Angular Projects",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Aristeidis Bampakos",
+      "Mark Thompson"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2021,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL25340717W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "designing-data-intensive-applications-volume-4-18556",
+    "catalogNum": "21257",
+    "title": "A million Thoughts",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Om Swami"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2016,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL26377789W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
