@@ -1,30 +1,21 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 1,
-    "keep_existing": 118,
-    "not_found": 381,
+    "downloaded": 0,
+    "keep_existing": 104,
+    "not_found": 396,
     "bad_image": 0
   },
   "updatedCurated": 0,
-  "sampleDownloaded": [
-    {
-      "slug": "fluent-python-clear-concise-and-effective-programming-volume-2-72290",
-      "status": "downloaded",
-      "source": "internet-archive",
-      "file": "fluent-python-clear-concise-and-effective-programming-volume-2-72290.jpg",
-      "bytes": 5722,
-      "title": "AI 2041 Ten Visions for Our Future"
-    }
-  ],
-  "offset": 39000,
-  "nextOffset": 39500,
+  "sampleDownloaded": [],
+  "offset": 39500,
+  "nextOffset": 40000,
   "totalTargets": 94078,
   "cumulativeCounts": {
     "downloaded": 12836,
-    "keep_existing": 57562,
-    "not_found": 157148,
+    "keep_existing": 57666,
+    "not_found": 157544,
     "bad_image": 110
   },
-  "totalProcessed": 227656
+  "totalProcessed": 228156
 }
