@@ -1980,5 +1980,84 @@
     "sourceUrl": "https://openlibrary.org/works/OL1989607W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "dollarpremium-answer-2-20251118-053317-20-direct-promotion-sales-funne",
+    "catalogNum": "22225",
+    "title": "Learning-Spring-Boot 3 0",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Greg L. Turnquist",
+      "Dave Syer",
+      "Mark Heckler",
+      "Josh Long"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2022,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL34031036W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "dollarpremium-answer-2-20251118-064916-stress-depression-hindi-part-5a",
+    "catalogNum": "22236",
+    "title": "Will Smith",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Lisa Iannucci"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2009,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL6224517W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "dollarpremium-answer-2-20251118-065041-references-for-the-power-of-fre",
+    "catalogNum": "22244",
+    "title": "Tkinter GUI application development cookbook",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Alejandro Rodas de Paz"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2018,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL39670760W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "dollarpremium-answer-2-20251118-065042-vprefre-checklist",
+    "catalogNum": "22245",
+    "title": "Pandas Basics",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Oswald Campesato"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2022,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL34052072W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "dollarpremium-answer-2-20260112-184320-session-7-notes-reverse-calcula",
+    "catalogNum": "22428",
+    "title": "The Fault in our stars",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "John Green",
+      "Laia Font Mateu"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2010,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL16444438W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
