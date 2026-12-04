@@ -1815,5 +1815,170 @@
     "sourceUrl": "https://openlibrary.org/works/OL26377789W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "designing-data-intensive-applications-volume-6-71034",
+    "catalogNum": "21531",
+    "title": "Forensic Psychology and Neuropsychology for Criminal and Civil Cases",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Harold V. Hall"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2007,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL2349663W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "designing-data-intensive-applications-volume-6-30222",
+    "catalogNum": "21532",
+    "title": "Mexican Gothic",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Silvia Moreno-Garcia"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2020,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL20759125W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "designing-data-intensive-applications-volume-6-82206",
+    "catalogNum": "21546",
+    "title": "Link-Building-for-Beginners",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Thomas Storm"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2016,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL24758457W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "designing-data-intensive-applications-volume-6-18366",
+    "catalogNum": "21550",
+    "title": "Ultimate Guide to Digital Marketing",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "E. CARDEOLI"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2020,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL35762187W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "designing-data-intensive-applications-volume-6-25434",
+    "catalogNum": "21556",
+    "title": "Python",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Mark Lutz"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1998,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL2784127W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "designing-data-intensive-applications-volume-6-48690",
+    "catalogNum": "21568",
+    "title": "Medical Astrology",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Heinrich Daath"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1907,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL8991807W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "designing-data-intensive-applications-volume-6-78330",
+    "catalogNum": "21575",
+    "title": "Ancient-India",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Ramesh Chandra Majumdar"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1952,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL301671W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "designing-data-intensive-applications-volume-8-39608",
+    "catalogNum": "21714",
+    "title": "Becoming Whole",
+    "currentAuthor": "Bruce Alan Kehr",
+    "suggestedAuthors": [
+      "Bruce Alan Kehr M.D."
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2018,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL20169838W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "designing-data-intensive-applications-volume-8-43484",
+    "catalogNum": "21731",
+    "title": "All marketers are liars",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Seth Godin"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2005,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL2329244W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "dhammapada-hinglish",
+    "catalogNum": "21958",
+    "title": "How to Analyze People at First Sight",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Scott Colter"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2015,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL24866103W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "dollarpremium-answer-2-20251030-060011-03-worksheet-dichotomy-of-contr",
+    "catalogNum": "21970",
+    "title": "Gemstones",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Cally Hall"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1994,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL1989607W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
