@@ -2059,5 +2059,21 @@
     "sourceUrl": "https://openlibrary.org/works/OL16444438W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "eat-that-frog-brian-tracy-2",
+    "catalogNum": "22701",
+    "title": "Millionaire Real Estate Agent",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Keller williams Inspired Productions",
+      "Troy Flora"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2016,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL41060652W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
