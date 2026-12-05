@@ -2075,5 +2075,116 @@
     "sourceUrl": "https://openlibrary.org/works/OL41060652W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "engineering-mathematics-advanced-calculus-lecture-notes-volume-1-54829",
+    "catalogNum": "22984",
+    "title": "Start With Why",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Simon Sinek"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2009,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL13806374W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "engineering-mathematics-advanced-calculus-lecture-notes-volume-1-75121",
+    "catalogNum": "23003",
+    "title": "Crucial Conversations",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Kerry Patterson",
+      "Joseph Grenny",
+      "Ron McMillan",
+      "Al Switzler"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2001,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL282391W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "engineering-mathematics-advanced-calculus-lecture-notes-volume-1-39553",
+    "catalogNum": "23006",
+    "title": "Textbook of Forensic Medicine and Toxicology",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Dr. Anil Aggrawal"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2017,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL27720456W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "engineering-mathematics-advanced-calculus-lecture-notes-volume-11-55019",
+    "catalogNum": "23157",
+    "title": "The one thing",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Marci Lyn Curtis"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2015,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL20009529W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "engineering-mathematics-advanced-calculus-lecture-notes-volume-3-44835",
+    "catalogNum": "23431",
+    "title": "Social Psychology",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Robert A. Baron",
+      "Donn Erwin Byrne",
+      "Nyla R. Branscombe"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1977,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL2661658W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "engineering-mathematics-advanced-calculus-lecture-notes-volume-3-74019",
+    "catalogNum": "23435",
+    "title": "Google Cloud Certified Professional Cloud Network Engineer Guide",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Maurizio Ipsale",
+      "Mirko Gilioli"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2022,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL26770657W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "engineering-mathematics-advanced-calculus-lecture-notes-volume-3-16563",
+    "catalogNum": "23439",
+    "title": "The 5 Love Languages",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Brainy Books"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2015,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL35301825W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
