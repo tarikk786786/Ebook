@@ -1,182 +1,182 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 28,
-    "keep_existing": 188,
-    "not_found": 284,
+    "downloaded": 36,
+    "keep_existing": 28,
+    "not_found": 436,
     "bad_image": 0
   },
   "updatedCurated": 0,
   "sampleDownloaded": [
     {
-      "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-10-59242",
+      "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-12-55860",
       "status": "downloaded",
       "source": "open-library",
-      "file": "price-action-breakdown-order-flow-liquidity-engineering-volume-10-59242.jpg",
+      "file": "price-action-breakdown-order-flow-liquidity-engineering-volume-12-55860.jpg",
+      "bytes": 30465,
+      "title": "Options Volatility & Pricing: Advanced Trading Strategies"
+    },
+    {
+      "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-12-35340",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "price-action-breakdown-order-flow-liquidity-engineering-volume-12-35340.jpg",
+      "bytes": 30465,
+      "title": "Options Volatility & Pricing: Advanced Trading Strategies"
+    },
+    {
+      "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-12-18696",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "price-action-breakdown-order-flow-liquidity-engineering-volume-12-18696.jpg",
+      "bytes": 51498,
+      "title": "Designing Data-Intensive Applications"
+    },
+    {
+      "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-12-71820",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "price-action-breakdown-order-flow-liquidity-engineering-volume-12-71820.jpg",
+      "bytes": 16860,
+      "title": "The Web Application Hacker's Handbook"
+    },
+    {
+      "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-12-51300",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "price-action-breakdown-order-flow-liquidity-engineering-volume-12-51300.jpg",
       "bytes": 45348,
       "title": "Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow"
     },
     {
-      "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-10-78622",
+      "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-12-53352",
       "status": "downloaded",
       "source": "open-library",
-      "file": "price-action-breakdown-order-flow-liquidity-engineering-volume-10-78622.jpg",
+      "file": "price-action-breakdown-order-flow-liquidity-engineering-volume-12-53352.jpg",
+      "bytes": 16860,
+      "title": "The Web Application Hacker's Handbook"
+    },
+    {
+      "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-12-76380",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "price-action-breakdown-order-flow-liquidity-engineering-volume-12-76380.jpg",
+      "bytes": 16860,
+      "title": "The Web Application Hacker's Handbook"
+    },
+    {
+      "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-12-33744",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "price-action-breakdown-order-flow-liquidity-engineering-volume-12-33744.jpg",
       "bytes": 28512,
       "title": "Good to Great: Why Some Companies Make the Leap"
     },
     {
-      "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-10-47614",
+      "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-12-64752",
       "status": "downloaded",
       "source": "open-library",
-      "file": "price-action-breakdown-order-flow-liquidity-engineering-volume-10-47614.jpg",
+      "file": "price-action-breakdown-order-flow-liquidity-engineering-volume-12-64752.jpg",
+      "bytes": 50784,
+      "title": "The Kite Runner"
+    },
+    {
+      "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-12-28500",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "price-action-breakdown-order-flow-liquidity-engineering-volume-12-28500.jpg",
       "bytes": 51498,
       "title": "Designing Data-Intensive Applications"
     },
     {
-      "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-10-33250",
+      "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-12-34884",
       "status": "downloaded",
       "source": "open-library",
-      "file": "price-action-breakdown-order-flow-liquidity-engineering-volume-10-33250.jpg",
-      "bytes": 30465,
-      "title": "Options Volatility & Pricing: Advanced Trading Strategies"
-    },
-    {
-      "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-10-79534",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "price-action-breakdown-order-flow-liquidity-engineering-volume-10-79534.jpg",
+      "file": "price-action-breakdown-order-flow-liquidity-engineering-volume-12-34884.jpg",
       "bytes": 51498,
       "title": "Designing Data-Intensive Applications"
     },
     {
-      "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-10-43966",
+      "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-12-55632",
       "status": "downloaded",
       "source": "open-library",
-      "file": "price-action-breakdown-order-flow-liquidity-engineering-volume-10-43966.jpg",
+      "file": "price-action-breakdown-order-flow-liquidity-engineering-volume-12-55632.jpg",
       "bytes": 51498,
       "title": "Designing Data-Intensive Applications"
     },
     {
-      "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-10-15922",
+      "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-12-24624",
       "status": "downloaded",
       "source": "open-library",
-      "file": "price-action-breakdown-order-flow-liquidity-engineering-volume-10-15922.jpg",
-      "bytes": 30465,
-      "title": "Options Volatility & Pricing: Advanced Trading Strategies"
+      "file": "price-action-breakdown-order-flow-liquidity-engineering-volume-12-24624.jpg",
+      "bytes": 51498,
+      "title": "Designing Data-Intensive Applications"
     },
     {
-      "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-10-60610",
+      "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-12-44232",
       "status": "downloaded",
       "source": "open-library",
-      "file": "price-action-breakdown-order-flow-liquidity-engineering-volume-10-60610.jpg",
-      "bytes": 45348,
-      "title": "Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow"
-    },
-    {
-      "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-10-80218",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "price-action-breakdown-order-flow-liquidity-engineering-volume-10-80218.jpg",
+      "file": "price-action-breakdown-order-flow-liquidity-engineering-volume-12-44232.jpg",
       "bytes": 16860,
       "title": "The Web Application Hacker's Handbook"
     },
     {
-      "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-10-45790",
+      "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-12-62472",
       "status": "downloaded",
       "source": "open-library",
-      "file": "price-action-breakdown-order-flow-liquidity-engineering-volume-10-45790.jpg",
-      "bytes": 30465,
-      "title": "Options Volatility & Pricing: Advanced Trading Strategies"
+      "file": "price-action-breakdown-order-flow-liquidity-engineering-volume-12-62472.jpg",
+      "bytes": 28512,
+      "title": "Good to Great: Why Some Companies Make the Leap"
     },
     {
-      "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-10-72238",
+      "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-12-64068",
       "status": "downloaded",
       "source": "open-library",
-      "file": "price-action-breakdown-order-flow-liquidity-engineering-volume-10-72238.jpg",
-      "bytes": 45348,
-      "title": "Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow"
-    },
-    {
-      "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-10-79306",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "price-action-breakdown-order-flow-liquidity-engineering-volume-10-79306.jpg",
-      "bytes": 45348,
-      "title": "Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow"
-    },
-    {
-      "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-10-61294",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "price-action-breakdown-order-flow-liquidity-engineering-volume-10-61294.jpg",
+      "file": "price-action-breakdown-order-flow-liquidity-engineering-volume-12-64068.jpg",
       "bytes": 51498,
       "title": "Designing Data-Intensive Applications"
     },
     {
-      "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-10-57190",
+      "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-12-61332",
       "status": "downloaded",
       "source": "open-library",
-      "file": "price-action-breakdown-order-flow-liquidity-engineering-volume-10-57190.jpg",
-      "bytes": 16860,
-      "title": "The Web Application Hacker's Handbook"
-    },
-    {
-      "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-10-16150",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "price-action-breakdown-order-flow-liquidity-engineering-volume-10-16150.jpg",
+      "file": "price-action-breakdown-order-flow-liquidity-engineering-volume-12-61332.jpg",
       "bytes": 30465,
       "title": "Options Volatility & Pricing: Advanced Trading Strategies"
     },
     {
-      "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-10-68590",
+      "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-12-80940",
       "status": "downloaded",
-      "source": "open-library",
-      "file": "price-action-breakdown-order-flow-liquidity-engineering-volume-10-68590.jpg",
-      "bytes": 30465,
-      "title": "Options Volatility & Pricing: Advanced Trading Strategies"
+      "source": "internet-archive",
+      "file": "price-action-breakdown-order-flow-liquidity-engineering-volume-12-80940.jpg",
+      "bytes": 8258,
+      "title": "History of Art - Modern Art"
     },
     {
-      "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-10-45334",
+      "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-2-76418",
       "status": "downloaded",
       "source": "open-library",
-      "file": "price-action-breakdown-order-flow-liquidity-engineering-volume-10-45334.jpg",
-      "bytes": 16860,
-      "title": "The Web Application Hacker's Handbook"
+      "file": "price-action-breakdown-order-flow-liquidity-engineering-volume-2-76418.jpg",
+      "bytes": 27616,
+      "title": "Master Your Focus"
     },
     {
-      "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-10-60382",
+      "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-2-62282",
       "status": "downloaded",
       "source": "open-library",
-      "file": "price-action-breakdown-order-flow-liquidity-engineering-volume-10-60382.jpg",
-      "bytes": 37079,
-      "title": "Young Children And Their Drawings"
-    },
-    {
-      "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-10-44194",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "price-action-breakdown-order-flow-liquidity-engineering-volume-10-44194.jpg",
-      "bytes": 20286,
-      "title": "Start Where You Are A Guide to Compassionate Living"
-    },
-    {
-      "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-10-71326",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "price-action-breakdown-order-flow-liquidity-engineering-volume-10-71326.jpg",
-      "bytes": 30465,
-      "title": "Options Volatility & Pricing: Advanced Trading Strategies"
+      "file": "price-action-breakdown-order-flow-liquidity-engineering-volume-2-62282.jpg",
+      "bytes": 24364,
+      "title": "functional MRI"
     }
   ],
-  "offset": 60000,
-  "nextOffset": 60500,
+  "offset": 60500,
+  "nextOffset": 61000,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 13693,
-    "keep_existing": 63952,
-    "not_found": 170901,
+    "downloaded": 13729,
+    "keep_existing": 63980,
+    "not_found": 171337,
     "bad_image": 110
   },
-  "totalProcessed": 248656
+  "totalProcessed": 249156
 }
