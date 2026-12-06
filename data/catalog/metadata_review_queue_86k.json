@@ -2186,5 +2186,110 @@
     "sourceUrl": "https://openlibrary.org/works/OL35301825W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "engineering-mathematics-advanced-calculus-lecture-notes-volume-3-32979",
+    "catalogNum": "23694",
+    "title": "The Royal Families of England, Scotland, and Wales",
+    "currentAuthor": "John Burke",
+    "suggestedAuthors": [
+      "John Burke Esq."
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1851,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL11094624W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "engineering-mathematics-advanced-calculus-lecture-notes-volume-3-63075",
+    "catalogNum": "23695",
+    "title": "RajaYoga",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Lakshmi Narayan Miśra"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1966,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL11811963W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "engineering-mathematics-advanced-calculus-lecture-notes-volume-5-30281",
+    "catalogNum": "23720",
+    "title": "Parvati Mangal Of Goswami Tulsidas",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Ajai Chhawchharia"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2015,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL41000612W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "engineering-mathematics-advanced-calculus-lecture-notes-volume-5-58553",
+    "catalogNum": "23727",
+    "title": "Numpy",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Ivan Idris"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2015,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL27686755W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "engineering-mathematics-advanced-calculus-lecture-notes-volume-5-72233",
+    "catalogNum": "23728",
+    "title": "Making 8-bit Arcade Games in C",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Steven Hugg"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2017,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL34721080W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "engineering-mathematics-advanced-calculus-lecture-notes-volume-5-42821",
+    "catalogNum": "23742",
+    "title": "Class 11",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "T. J. Waters"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2006,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL5841510W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "engineering-mathematics-advanced-calculus-lecture-notes-volume-5-38489",
+    "catalogNum": "23879",
+    "title": "Your Guide To Healthy Sleep",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "National Heart, Lung, and Blood Institute"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2005,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL39255094W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
