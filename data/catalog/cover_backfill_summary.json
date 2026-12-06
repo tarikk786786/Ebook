@@ -1,182 +1,38 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 44,
-    "keep_existing": 40,
-    "not_found": 416,
+    "downloaded": 2,
+    "keep_existing": 242,
+    "not_found": 256,
     "bad_image": 0
   },
   "updatedCurated": 0,
   "sampleDownloaded": [
     {
-      "slug": "options-volatility-pricing-advanced-trading-strategies-volume-7-18355",
+      "slug": "pdf-resources-bankstart-working-out-hacks-byhn-t-file",
       "status": "downloaded",
       "source": "open-library",
-      "file": "options-volatility-pricing-advanced-trading-strategies-volume-7-18355.jpg",
-      "bytes": 27443,
-      "title": "Sapiens A Brief History of Humankind"
-    },
-    {
-      "slug": "options-volatility-pricing-advanced-trading-strategies-volume-7-62131",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "options-volatility-pricing-advanced-trading-strategies-volume-7-62131.jpg",
-      "bytes": 14148,
-      "title": "The Elephant In The Brain"
-    },
-    {
-      "slug": "options-volatility-pricing-advanced-trading-strategies-volume-7-51871",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "options-volatility-pricing-advanced-trading-strategies-volume-7-51871.jpg",
-      "bytes": 25936,
-      "title": "Time Management"
-    },
-    {
-      "slug": "options-volatility-pricing-advanced-trading-strategies-volume-7-20635",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "options-volatility-pricing-advanced-trading-strategies-volume-7-20635.jpg",
-      "bytes": 30232,
-      "title": "The-Life-of-Hinduism"
-    },
-    {
-      "slug": "options-volatility-pricing-advanced-trading-strategies-volume-7-40471",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "options-volatility-pricing-advanced-trading-strategies-volume-7-40471.jpg",
+      "file": "pdf-resources-bankstart-working-out-hacks-byhn-t-file.jpg",
       "bytes": 16860,
       "title": "The Web Application Hacker's Handbook"
     },
     {
-      "slug": "options-volatility-pricing-advanced-trading-strategies-volume-7-66007",
+      "slug": "dollarpremium-answer-2-20251120-170043-051-ᴹᴿℂr𝕒ckєr⁰³-cloze-test-mixe",
       "status": "downloaded",
       "source": "open-library",
-      "file": "options-volatility-pricing-advanced-trading-strategies-volume-7-66007.jpg",
-      "bytes": 16860,
-      "title": "The Web Application Hacker's Handbook"
-    },
-    {
-      "slug": "options-volatility-pricing-advanced-trading-strategies-volume-7-75355",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "options-volatility-pricing-advanced-trading-strategies-volume-7-75355.jpg",
-      "bytes": 45348,
-      "title": "Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow"
-    },
-    {
-      "slug": "options-volatility-pricing-advanced-trading-strategies-volume-7-58939",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "options-volatility-pricing-advanced-trading-strategies-volume-7-58939.jpg",
-      "bytes": 45348,
-      "title": "Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow"
-    },
-    {
-      "slug": "options-volatility-pricing-advanced-trading-strategies-volume-7-60535",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "options-volatility-pricing-advanced-trading-strategies-volume-7-60535.jpg",
-      "bytes": 16860,
-      "title": "The Web Application Hacker's Handbook"
-    },
-    {
-      "slug": "options-volatility-pricing-advanced-trading-strategies-volume-7-19267",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "options-volatility-pricing-advanced-trading-strategies-volume-7-19267.jpg",
-      "bytes": 51498,
-      "title": "Designing Data-Intensive Applications"
-    },
-    {
-      "slug": "options-volatility-pricing-advanced-trading-strategies-volume-7-74215",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "options-volatility-pricing-advanced-trading-strategies-volume-7-74215.jpg",
-      "bytes": 30465,
-      "title": "Options Volatility & Pricing: Advanced Trading Strategies"
-    },
-    {
-      "slug": "options-volatility-pricing-advanced-trading-strategies-volume-7-22915",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "options-volatility-pricing-advanced-trading-strategies-volume-7-22915.jpg",
-      "bytes": 51498,
-      "title": "Designing Data-Intensive Applications"
-    },
-    {
-      "slug": "options-volatility-pricing-advanced-trading-strategies-volume-7-24055",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "options-volatility-pricing-advanced-trading-strategies-volume-7-24055.jpg",
-      "bytes": 51498,
-      "title": "Designing Data-Intensive Applications"
-    },
-    {
-      "slug": "options-volatility-pricing-advanced-trading-strategies-volume-7-66691",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "options-volatility-pricing-advanced-trading-strategies-volume-7-66691.jpg",
-      "bytes": 16860,
-      "title": "The Web Application Hacker's Handbook"
-    },
-    {
-      "slug": "options-volatility-pricing-advanced-trading-strategies-volume-7-37279",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "options-volatility-pricing-advanced-trading-strategies-volume-7-37279.jpg",
-      "bytes": 51498,
-      "title": "Designing Data-Intensive Applications"
-    },
-    {
-      "slug": "options-volatility-pricing-advanced-trading-strategies-volume-7-69427",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "options-volatility-pricing-advanced-trading-strategies-volume-7-69427.jpg",
-      "bytes": 28512,
-      "title": "Good to Great: Why Some Companies Make the Leap"
-    },
-    {
-      "slug": "options-volatility-pricing-advanced-trading-strategies-volume-7-54607",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "options-volatility-pricing-advanced-trading-strategies-volume-7-54607.jpg",
-      "bytes": 30465,
-      "title": "Options Volatility & Pricing: Advanced Trading Strategies"
-    },
-    {
-      "slug": "options-volatility-pricing-advanced-trading-strategies-volume-7-30211",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "options-volatility-pricing-advanced-trading-strategies-volume-7-30211.jpg",
-      "bytes": 16860,
-      "title": "The Web Application Hacker's Handbook"
-    },
-    {
-      "slug": "options-volatility-pricing-advanced-trading-strategies-volume-9-35037",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "options-volatility-pricing-advanced-trading-strategies-volume-9-35037.jpg",
-      "bytes": 51498,
-      "title": "Designing Data-Intensive Applications"
-    },
-    {
-      "slug": "options-volatility-pricing-advanced-trading-strategies-volume-9-58749",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "options-volatility-pricing-advanced-trading-strategies-volume-9-58749.jpg",
+      "file": "dollarpremium-answer-2-20251120-170043-051-ᴹᴿℂr𝕒ckєr⁰³-cloze-test-mixe.jpg",
       "bytes": 28512,
       "title": "Good to Great: Why Some Companies Make the Leap"
     }
   ],
-  "offset": 57500,
-  "nextOffset": 58000,
+  "offset": 58000,
+  "nextOffset": 58500,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 13663,
-    "keep_existing": 62169,
-    "not_found": 170214,
+    "downloaded": 13665,
+    "keep_existing": 62411,
+    "not_found": 170470,
     "bad_image": 110
   },
-  "totalProcessed": 246156
+  "totalProcessed": 246656
 }
