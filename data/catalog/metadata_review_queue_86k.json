@@ -2354,5 +2354,35 @@
     "sourceUrl": "https://openlibrary.org/works/OL34100445W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "essays-vol-3",
+    "catalogNum": "24884",
+    "title": "Thanatology",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Thomas E Bruce"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1997,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL283879W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "essense-keywords-team-spy",
+    "catalogNum": "24886",
+    "title": "Encyclopedia Of Criminology And Criminal Justice",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Gerben Bruinsma"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2013,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL17581477W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
