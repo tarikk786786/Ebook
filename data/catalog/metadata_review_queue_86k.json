@@ -2414,5 +2414,126 @@
     "sourceUrl": "https://openlibrary.org/works/OL28094106W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "fluent-python-clear-concise-and-effective-programming-volume-12-23916",
+    "catalogNum": "25597",
+    "title": "The Art Of letting go",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Thought Catalog"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2016,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL20919078W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "fluent-python-clear-concise-and-effective-programming-volume-12-27336",
+    "catalogNum": "25599",
+    "title": "Yayati",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "V.S Khandekar"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1978,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL11821541W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "fluent-python-clear-concise-and-effective-programming-volume-2-51770",
+    "catalogNum": "25861",
+    "title": "Quotes That Will Change Your life",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Russ Kick"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2015,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL22168814W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "fluent-python-clear-concise-and-effective-programming-volume-2-57926",
+    "catalogNum": "25866",
+    "title": "How to sell yourself",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Joe Girard",
+      "Robert Casemore"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1979,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL3475269W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "fluent-python-clear-concise-and-effective-programming-volume-2-75938",
+    "catalogNum": "25883",
+    "title": "WordPress-SEO",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Sammy Zimmermanns"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2014,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL17092986W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "fluent-python-clear-concise-and-effective-programming-volume-2-77306",
+    "catalogNum": "25888",
+    "title": "Find more time",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Laura Stack"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2006,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL5853484W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "fluent-python-clear-concise-and-effective-programming-volume-2-69782",
+    "catalogNum": "25889",
+    "title": "The checklist manifesto",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Atul Gawande"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2010,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL15436462W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "fluent-python-clear-concise-and-effective-programming-volume-2-83918",
+    "catalogNum": "25897",
+    "title": "Soil Analysis in Forensic Taphonomy",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Mark Tibbett"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2008,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL16950464W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
