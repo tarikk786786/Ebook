@@ -2384,5 +2384,35 @@
     "sourceUrl": "https://openlibrary.org/works/OL17581477W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "final-look-image-detail",
+    "catalogNum": "25158",
+    "title": "Will It Fly",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Pat Flynn"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2016,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL22325404W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "fluent-python-clear-concise-and-effective-programming-volume-10-75178",
+    "catalogNum": "25317",
+    "title": "People Skills for Analytical Thinkers",
+    "currentAuthor": "Gilbert",
+    "suggestedAuthors": [
+      "Gilbert Eijkelenboom"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2021,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL28094106W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
