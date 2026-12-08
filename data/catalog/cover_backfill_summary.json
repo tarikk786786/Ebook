@@ -1,21 +1,38 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 0,
-    "keep_existing": 137,
-    "not_found": 363,
+    "downloaded": 2,
+    "keep_existing": 130,
+    "not_found": 368,
     "bad_image": 0
   },
   "updatedCurated": 0,
-  "sampleDownloaded": [],
-  "offset": 72000,
-  "nextOffset": 72500,
+  "sampleDownloaded": [
+    {
+      "slug": "the-lean-startup-continuous-innovation-playbook-volume-8-47960",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "the-lean-startup-continuous-innovation-playbook-volume-8-47960.jpg",
+      "bytes": 20315,
+      "title": "The Mountain Is You Wiest"
+    },
+    {
+      "slug": "the-power-of-your-subconscious-mind-1-1",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "the-power-of-your-subconscious-mind-1-1.jpg",
+      "bytes": 51498,
+      "title": "Designing Data-Intensive Applications"
+    }
+  ],
+  "offset": 72500,
+  "nextOffset": 73000,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 14063,
-    "keep_existing": 66986,
-    "not_found": 179497,
+    "downloaded": 14065,
+    "keep_existing": 67116,
+    "not_found": 179865,
     "bad_image": 110
   },
-  "totalProcessed": 260656
+  "totalProcessed": 261156
 }
