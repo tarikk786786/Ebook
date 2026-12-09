@@ -2535,5 +2535,51 @@
     "sourceUrl": "https://openlibrary.org/works/OL16950464W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "fluent-python-clear-concise-and-effective-programming-volume-2-35582",
+    "catalogNum": "26061",
+    "title": "Eat Pray Love",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Elizabeth Gilbert"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2001,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL41815W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "fluent-python-clear-concise-and-effective-programming-volume-4-52036",
+    "catalogNum": "26314",
+    "title": "Hindi",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Rupert Snell",
+      "Simon Weightman"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2003,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL5729648W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "fluent-python-clear-concise-and-effective-programming-volume-4-70504",
+    "catalogNum": "26316",
+    "title": "Your Faith Is Your Fortune",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Neville Goddard"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2010,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL20186367W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
