@@ -2660,5 +2660,126 @@
     "sourceUrl": "https://openlibrary.org/works/OL24793570W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "fluent-python-clear-concise-and-effective-programming-volume-8-82892",
+    "catalogNum": "26998",
+    "title": "Common Stocks and Uncommon Profits",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Philip A. Fisher"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2000,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL2985423W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "fluent-python-clear-concise-and-effective-programming-volume-8-58496",
+    "catalogNum": "27003",
+    "title": "Key person of influence",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Daniel Priestley"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2014,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL34318958W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "fluent-python-clear-concise-and-effective-programming-volume-8-23384",
+    "catalogNum": "27010",
+    "title": "How To Make Friends",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Thomas Bryan"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2020,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL30414844W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "gtm-structure-team-spy",
+    "catalogNum": "27257",
+    "title": "Matri Vani",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Anandamayi"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1963,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL2603674W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "gamer-name-𝐑𝐢𝐬𝐞-𝐚𝐧𝐝-𝐬𝐡𝐢𝐧𝐞-practice-sheets-topic-wisegoing",
+    "catalogNum": "27278",
+    "title": "Who Will Cry When You Die",
+    "currentAuthor": "Robin Sharma",
+    "suggestedAuthors": [
+      "Robin S. Sharma"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1999,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL1854815W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "generative-deep-learning-teaching-machines-to-paint-write-and-play-volume-1-53149",
+    "catalogNum": "27402",
+    "title": "Typescript 4 Design Patterns and Best Practices",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Theo Despoudis"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2021,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL25804644W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "generative-deep-learning-teaching-machines-to-paint-write-and-play-volume-1-28981",
+    "catalogNum": "27403",
+    "title": "How To Code in React js",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Joe Morgan"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2021,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL46167409W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "generative-deep-learning-teaching-machines-to-paint-write-and-play-volume-1-61357",
+    "catalogNum": "27415",
+    "title": "Matplotlib 3 0 Cookbook",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Srinivasa Rao Poladi",
+      "Nikhil Borkar"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2018,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL39654039W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
