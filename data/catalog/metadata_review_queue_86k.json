@@ -2581,5 +2581,84 @@
     "sourceUrl": "https://openlibrary.org/works/OL20186367W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "fluent-python-clear-concise-and-effective-programming-volume-6-43410",
+    "catalogNum": "26571",
+    "title": "Imagery Based Cognitive Therapy for Bipolar Disorder and Mood Instability",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Emily A. Holmes",
+      "Susie A. Hales",
+      "Kerry Young",
+      "Martina Di Simplicio",
+      "Gillian Butler"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2019,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL21201615W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "fluent-python-clear-concise-and-effective-programming-volume-6-24030",
+    "catalogNum": "26575",
+    "title": "The Perks of Being a Wallflower",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Stephen Chbosky"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1999,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL875437W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "fluent-python-clear-concise-and-effective-programming-volume-6-18102",
+    "catalogNum": "26582",
+    "title": "Lie Detection",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Aiden Mccoy"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2015,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL40497274W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "fluent-python-clear-concise-and-effective-programming-volume-8-81980",
+    "catalogNum": "26718",
+    "title": "The psychology of money",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Henry Clay Lindgren"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1991,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL2780331W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "fluent-python-clear-concise-and-effective-programming-volume-8-16316",
+    "catalogNum": "26730",
+    "title": "The Alchemist",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Paulo Coello"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2003,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL24793570W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
