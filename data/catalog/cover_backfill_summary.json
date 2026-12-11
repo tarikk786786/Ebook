@@ -1,21 +1,54 @@
 {
-  "processed": 78,
+  "processed": 500,
   "counts": {
-    "downloaded": 0,
-    "keep_existing": 12,
-    "not_found": 66,
-    "bad_image": 0
+    "downloaded": 4,
+    "keep_existing": 182,
+    "not_found": 313,
+    "bad_image": 1
   },
   "updatedCurated": 0,
-  "sampleDownloaded": [],
-  "offset": 94000,
-  "nextOffset": 0,
+  "sampleDownloaded": [
+    {
+      "slug": "ai-2041-ten-visions-for-our-future",
+      "status": "downloaded",
+      "source": "internet-archive",
+      "file": "ai-2041-ten-visions-for-our-future.jpg",
+      "bytes": 5722,
+      "title": "AI 2041 Ten Visions for Our Future"
+    },
+    {
+      "slug": "bloodstain-pattern-analysis",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "bloodstain-pattern-analysis.jpg",
+      "bytes": 36683,
+      "title": "Bloodstain Pattern Analysis"
+    },
+    {
+      "slug": "d-chetan-sir-planning-course-new-new-folder",
+      "status": "downloaded",
+      "source": "internet-archive",
+      "file": "d-chetan-sir-planning-course-new-new-folder.jpg",
+      "bytes": 8929,
+      "title": "D:\\Chetan Sir & Planning Course)\\New\\New folder\\"
+    },
+    {
+      "slug": "d-office-work-library-stair-details-model",
+      "status": "downloaded",
+      "source": "internet-archive",
+      "file": "d-office-work-library-stair-details-model.jpg",
+      "bytes": 8929,
+      "title": "D:\\Office Work\\LIBRARY\\STAIR DETAILS Model"
+    }
+  ],
+  "offset": 0,
+  "nextOffset": 500,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 15619,
-    "keep_existing": 71783,
-    "not_found": 194721,
-    "bad_image": 111
+    "downloaded": 15623,
+    "keep_existing": 71965,
+    "not_found": 195034,
+    "bad_image": 112
   },
-  "totalProcessed": 282234
+  "totalProcessed": 282734
 }
