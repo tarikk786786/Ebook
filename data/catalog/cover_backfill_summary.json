@@ -1,54 +1,46 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 4,
-    "keep_existing": 182,
-    "not_found": 313,
+    "downloaded": 3,
+    "keep_existing": 146,
+    "not_found": 350,
     "bad_image": 1
   },
   "updatedCurated": 0,
   "sampleDownloaded": [
     {
-      "slug": "ai-2041-ten-visions-for-our-future",
+      "slug": "powerpoint-presentation",
       "status": "downloaded",
       "source": "internet-archive",
-      "file": "ai-2041-ten-visions-for-our-future.jpg",
-      "bytes": 5722,
-      "title": "AI 2041 Ten Visions for Our Future"
+      "file": "powerpoint-presentation.jpg",
+      "bytes": 3576,
+      "title": "PowerPoint Presentation"
     },
     {
-      "slug": "bloodstain-pattern-analysis",
+      "slug": "the-mountain-is-you-wiest",
       "status": "downloaded",
       "source": "open-library",
-      "file": "bloodstain-pattern-analysis.jpg",
-      "bytes": 36683,
-      "title": "Bloodstain Pattern Analysis"
+      "file": "the-mountain-is-you-wiest.jpg",
+      "bytes": 20315,
+      "title": "The Mountain Is You Wiest"
     },
     {
-      "slug": "d-chetan-sir-planning-course-new-new-folder",
+      "slug": "worksheet",
       "status": "downloaded",
       "source": "internet-archive",
-      "file": "d-chetan-sir-planning-course-new-new-folder.jpg",
-      "bytes": 8929,
-      "title": "D:\\Chetan Sir & Planning Course)\\New\\New folder\\"
-    },
-    {
-      "slug": "d-office-work-library-stair-details-model",
-      "status": "downloaded",
-      "source": "internet-archive",
-      "file": "d-office-work-library-stair-details-model.jpg",
-      "bytes": 8929,
-      "title": "D:\\Office Work\\LIBRARY\\STAIR DETAILS Model"
+      "file": "worksheet.jpg",
+      "bytes": 8051,
+      "title": "Worksheet"
     }
   ],
-  "offset": 0,
-  "nextOffset": 500,
+  "offset": 500,
+  "nextOffset": 1000,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 15623,
-    "keep_existing": 71965,
-    "not_found": 195034,
-    "bad_image": 112
+    "downloaded": 15626,
+    "keep_existing": 72111,
+    "not_found": 195384,
+    "bad_image": 113
   },
-  "totalProcessed": 282734
+  "totalProcessed": 283234
 }
