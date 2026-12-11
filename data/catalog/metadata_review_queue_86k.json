@@ -2781,5 +2781,51 @@
     "sourceUrl": "https://openlibrary.org/works/OL39654039W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "generative-deep-learning-teaching-machines-to-paint-write-and-play-volume-1-48323",
+    "catalogNum": "27673",
+    "title": "5G LTE Narrowband Internet of Things NB IoT",
+    "currentAuthor": "Fattah, Hossam 2019",
+    "suggestedAuthors": [
+      "Hossam Fattah"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2018,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL25224490W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "generative-deep-learning-teaching-machines-to-paint-write-and-play-volume-3-37227",
+    "catalogNum": "27948",
+    "title": "Building Modern GUIs with Tkinter and Python",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Saurabh Chandrakar",
+      "Nilesh Bhaskarrao Bahadure"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2023,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL45605758W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "generative-deep-learning-teaching-machines-to-paint-write-and-play-volume-3-73707",
+    "catalogNum": "27964",
+    "title": "Astrology For Everyone",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Evangeline Adams"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1931,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL8521910W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
