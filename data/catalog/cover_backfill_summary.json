@@ -2,45 +2,45 @@
   "processed": 500,
   "counts": {
     "downloaded": 3,
-    "keep_existing": 146,
-    "not_found": 350,
+    "keep_existing": 147,
+    "not_found": 349,
     "bad_image": 1
   },
   "updatedCurated": 0,
   "sampleDownloaded": [
     {
-      "slug": "powerpoint-presentation",
-      "status": "downloaded",
-      "source": "internet-archive",
-      "file": "powerpoint-presentation.jpg",
-      "bytes": 3576,
-      "title": "PowerPoint Presentation"
-    },
-    {
-      "slug": "the-mountain-is-you-wiest",
+      "slug": "the-fountainhead",
       "status": "downloaded",
       "source": "open-library",
-      "file": "the-mountain-is-you-wiest.jpg",
-      "bytes": 20315,
-      "title": "The Mountain Is You Wiest"
+      "file": "the-fountainhead.jpg",
+      "bytes": 30288,
+      "title": "The Fountainhead"
     },
     {
-      "slug": "worksheet",
+      "slug": "energy-motivation-hbr-emotional-intelligence-s",
       "status": "downloaded",
       "source": "internet-archive",
-      "file": "worksheet.jpg",
-      "bytes": 8051,
-      "title": "Worksheet"
+      "file": "energy-motivation-hbr-emotional-intelligence-s.jpg",
+      "bytes": 3576,
+      "title": "Energy + Motivation HBR Emotional Intelligence S"
+    },
+    {
+      "slug": "hbrs-10-must-reads-on-business-model-innovation",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "hbrs-10-must-reads-on-business-model-innovation.jpg",
+      "bytes": 30093,
+      "title": "HBRs 10 Must Reads on Business Model Innovation"
     }
   ],
-  "offset": 500,
-  "nextOffset": 1000,
+  "offset": 1000,
+  "nextOffset": 1500,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 15626,
-    "keep_existing": 72111,
-    "not_found": 195384,
-    "bad_image": 113
+    "downloaded": 15629,
+    "keep_existing": 72258,
+    "not_found": 195733,
+    "bad_image": 114
   },
-  "totalProcessed": 283234
+  "totalProcessed": 283734
 }
