@@ -1,62 +1,30 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 5,
-    "keep_existing": 220,
-    "not_found": 275,
-    "bad_image": 0
+    "downloaded": 1,
+    "keep_existing": 82,
+    "not_found": 416,
+    "bad_image": 1
   },
-  "updatedCurated": 2,
+  "updatedCurated": 0,
   "sampleDownloaded": [
     {
-      "slug": "the-5-second-rule-transform-your-life-work-an",
+      "slug": "103",
       "status": "downloaded",
       "source": "internet-archive",
-      "file": "the-5-second-rule-transform-your-life-work-an.jpg",
-      "bytes": 4249,
-      "title": "The 5 Second Rule: Transform your Life, Work, an"
-    },
-    {
-      "slug": "the-power-of-your-subconscious-mind",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "the-power-of-your-subconscious-mind.jpg",
-      "bytes": 44289,
-      "title": "The Power of Your Subconscious Mind"
-    },
-    {
-      "slug": "high-growth-handbook",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "high-growth-handbook.jpg",
-      "bytes": 30898,
-      "title": "High Growth Handbook"
-    },
-    {
-      "slug": "the-entrepreneurial-mind",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "the-entrepreneurial-mind.jpg",
-      "bytes": 30216,
-      "title": "The Entrepreneurial Mind"
-    },
-    {
-      "slug": "course-content",
-      "status": "downloaded",
-      "source": "internet-archive",
-      "file": "course-content.jpg",
-      "bytes": 3576,
-      "title": "Course Content"
+      "file": "103.jpg",
+      "bytes": 5370,
+      "title": "103"
     }
   ],
-  "offset": 6000,
-  "nextOffset": 6500,
+  "offset": 6500,
+  "nextOffset": 7000,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 15668,
-    "keep_existing": 74630,
-    "not_found": 198315,
-    "bad_image": 121
+    "downloaded": 15669,
+    "keep_existing": 74712,
+    "not_found": 198731,
+    "bad_image": 122
   },
-  "totalProcessed": 288734
+  "totalProcessed": 289234
 }
