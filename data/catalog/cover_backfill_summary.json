@@ -1,21 +1,38 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 0,
-    "keep_existing": 196,
-    "not_found": 304,
+    "downloaded": 2,
+    "keep_existing": 289,
+    "not_found": 209,
     "bad_image": 0
   },
-  "updatedCurated": 0,
-  "sampleDownloaded": [],
-  "offset": 1500,
-  "nextOffset": 2000,
+  "updatedCurated": 2,
+  "sampleDownloaded": [
+    {
+      "slug": "the-attacker-s-advantage",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "the-attacker-s-advantage.jpg",
+      "bytes": 16650,
+      "title": "The Attacker's Advantage"
+    },
+    {
+      "slug": "the-rise-and-fall-of-strategic-planning",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "the-rise-and-fall-of-strategic-planning.jpg",
+      "bytes": 23747,
+      "title": "The Rise and Fall of Strategic Planning"
+    }
+  ],
+  "offset": 2000,
+  "nextOffset": 2500,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 15629,
-    "keep_existing": 72454,
-    "not_found": 196037,
+    "downloaded": 15631,
+    "keep_existing": 72743,
+    "not_found": 196246,
     "bad_image": 114
   },
-  "totalProcessed": 284234
+  "totalProcessed": 284734
 }
