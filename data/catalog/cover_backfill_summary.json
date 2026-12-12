@@ -1,110 +1,21 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 11,
-    "keep_existing": 63,
-    "not_found": 423,
-    "bad_image": 3
+    "downloaded": 0,
+    "keep_existing": 49,
+    "not_found": 449,
+    "bad_image": 2
   },
   "updatedCurated": 0,
-  "sampleDownloaded": [
-    {
-      "slug": "183",
-      "status": "downloaded",
-      "source": "internet-archive",
-      "file": "183.jpg",
-      "bytes": 11835,
-      "title": "183"
-    },
-    {
-      "slug": "pdf",
-      "status": "downloaded",
-      "source": "internet-archive",
-      "file": "pdf.jpg",
-      "bytes": 3576,
-      "title": "Pdf"
-    },
-    {
-      "slug": "2-telegram",
-      "status": "downloaded",
-      "source": "internet-archive",
-      "file": "2-telegram.jpg",
-      "bytes": 3576,
-      "title": "2 Telegram"
-    },
-    {
-      "slug": "203",
-      "status": "downloaded",
-      "source": "internet-archive",
-      "file": "203.jpg",
-      "bytes": 11365,
-      "title": "203"
-    },
-    {
-      "slug": "208",
-      "status": "downloaded",
-      "source": "internet-archive",
-      "file": "208.jpg",
-      "bytes": 7911,
-      "title": "208"
-    },
-    {
-      "slug": "212",
-      "status": "downloaded",
-      "source": "internet-archive",
-      "file": "212.jpg",
-      "bytes": 19717,
-      "title": "212"
-    },
-    {
-      "slug": "223",
-      "status": "downloaded",
-      "source": "internet-archive",
-      "file": "223.jpg",
-      "bytes": 8487,
-      "title": "223"
-    },
-    {
-      "slug": "225",
-      "status": "downloaded",
-      "source": "internet-archive",
-      "file": "225.jpg",
-      "bytes": 5376,
-      "title": "225"
-    },
-    {
-      "slug": "305",
-      "status": "downloaded",
-      "source": "internet-archive",
-      "file": "305.jpg",
-      "bytes": 5237,
-      "title": "305"
-    },
-    {
-      "slug": "308",
-      "status": "downloaded",
-      "source": "internet-archive",
-      "file": "308.jpg",
-      "bytes": 8242,
-      "title": "308"
-    },
-    {
-      "slug": "337",
-      "status": "downloaded",
-      "source": "internet-archive",
-      "file": "337.jpg",
-      "bytes": 10558,
-      "title": "337"
-    }
-  ],
-  "offset": 7000,
-  "nextOffset": 7500,
+  "sampleDownloaded": [],
+  "offset": 7500,
+  "nextOffset": 8000,
   "totalTargets": 94078,
   "cumulativeCounts": {
     "downloaded": 15680,
-    "keep_existing": 74775,
-    "not_found": 199154,
-    "bad_image": 125
+    "keep_existing": 74824,
+    "not_found": 199603,
+    "bad_image": 127
   },
-  "totalProcessed": 289734
+  "totalProcessed": 290234
 }
