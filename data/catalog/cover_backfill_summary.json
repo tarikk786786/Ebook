@@ -1,78 +1,62 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 7,
-    "keep_existing": 161,
-    "not_found": 332,
+    "downloaded": 5,
+    "keep_existing": 220,
+    "not_found": 275,
     "bad_image": 0
   },
-  "updatedCurated": 3,
+  "updatedCurated": 2,
   "sampleDownloaded": [
     {
-      "slug": "untitled-spreadsheet",
+      "slug": "the-5-second-rule-transform-your-life-work-an",
       "status": "downloaded",
       "source": "internet-archive",
-      "file": "untitled-spreadsheet.jpg",
+      "file": "the-5-second-rule-transform-your-life-work-an.jpg",
+      "bytes": 4249,
+      "title": "The 5 Second Rule: Transform your Life, Work, an"
+    },
+    {
+      "slug": "the-power-of-your-subconscious-mind",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "the-power-of-your-subconscious-mind.jpg",
+      "bytes": 44289,
+      "title": "The Power of Your Subconscious Mind"
+    },
+    {
+      "slug": "high-growth-handbook",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "high-growth-handbook.jpg",
+      "bytes": 30898,
+      "title": "High Growth Handbook"
+    },
+    {
+      "slug": "the-entrepreneurial-mind",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "the-entrepreneurial-mind.jpg",
+      "bytes": 30216,
+      "title": "The Entrepreneurial Mind"
+    },
+    {
+      "slug": "course-content",
+      "status": "downloaded",
+      "source": "internet-archive",
+      "file": "course-content.jpg",
       "bytes": 3576,
-      "title": "Untitled spreadsheet"
-    },
-    {
-      "slug": "influence",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "influence.jpg",
-      "bytes": 31562,
-      "title": "Influence"
-    },
-    {
-      "slug": "the-art-of-thinking",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "the-art-of-thinking.jpg",
-      "bytes": 25993,
-      "title": "The Art of Thinking"
-    },
-    {
-      "slug": "the-win-without-pitching-manifesto",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "the-win-without-pitching-manifesto.jpg",
-      "bytes": 9790,
-      "title": "The Win Without Pitching Manifesto"
-    },
-    {
-      "slug": "criminal-psychology",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "criminal-psychology.jpg",
-      "bytes": 15958,
-      "title": "Criminal Psychology"
-    },
-    {
-      "slug": "discipline-equals-freedom",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "discipline-equals-freedom.jpg",
-      "bytes": 6860,
-      "title": "Discipline Equals Freedom"
-    },
-    {
-      "slug": "life-after-google-gilder",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "life-after-google-gilder.jpg",
-      "bytes": 24277,
-      "title": "Life After Google Gilder"
+      "title": "Course Content"
     }
   ],
-  "offset": 5500,
-  "nextOffset": 6000,
+  "offset": 6000,
+  "nextOffset": 6500,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 15663,
-    "keep_existing": 74410,
-    "not_found": 198040,
+    "downloaded": 15668,
+    "keep_existing": 74630,
+    "not_found": 198315,
     "bad_image": 121
   },
-  "totalProcessed": 288234
+  "totalProcessed": 288734
 }
