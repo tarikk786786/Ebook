@@ -18225,14 +18225,17 @@
       "fileSize": "—",
       "note": "",
       "description": "The Goal: Process of Ongoing Improvement by AnonTrove Guild. Curated AnonTrove masterclass edition (120 pages). DRM-free PDF with instant delivery.",
-      "coverImage": "/covers/the-goal-process-of-ongoing-improvement-by-eliyahu-m-goldratt.jpg",
-      "coverVerified": true,
-      "coverSource": "public/covers-prefix-strict",
-      "coverType": "AUTHENTIC",
+      "coverImage": "/covers/the-goal-process-of-ongoing-improvement.jpg",
+      "coverVerified": false,
+      "coverSource": "open-library",
+      "coverType": "CUSTOM_ARTWORK",
       "collection": "LATEST_STARTUP",
       "sourceCatalog": "AnonTrove_Curated_Masterclasses_Catalog.pdf",
       "badge": "Curated",
-      "status": "PUBLISHED"
+      "status": "PUBLISHED",
+      "coverConfidence": "MEDIUM",
+      "coverReviewRequired": true,
+      "coverStatus": "review_required"
     },
     {
       "id": "book-curated-the-high-velocity-edge",
