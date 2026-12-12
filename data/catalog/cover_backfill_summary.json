@@ -1,21 +1,78 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 0,
-    "keep_existing": 167,
+    "downloaded": 7,
+    "keep_existing": 161,
     "not_found": 332,
-    "bad_image": 1
+    "bad_image": 0
   },
-  "updatedCurated": 0,
-  "sampleDownloaded": [],
-  "offset": 5000,
-  "nextOffset": 5500,
+  "updatedCurated": 3,
+  "sampleDownloaded": [
+    {
+      "slug": "untitled-spreadsheet",
+      "status": "downloaded",
+      "source": "internet-archive",
+      "file": "untitled-spreadsheet.jpg",
+      "bytes": 3576,
+      "title": "Untitled spreadsheet"
+    },
+    {
+      "slug": "influence",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "influence.jpg",
+      "bytes": 31562,
+      "title": "Influence"
+    },
+    {
+      "slug": "the-art-of-thinking",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "the-art-of-thinking.jpg",
+      "bytes": 25993,
+      "title": "The Art of Thinking"
+    },
+    {
+      "slug": "the-win-without-pitching-manifesto",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "the-win-without-pitching-manifesto.jpg",
+      "bytes": 9790,
+      "title": "The Win Without Pitching Manifesto"
+    },
+    {
+      "slug": "criminal-psychology",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "criminal-psychology.jpg",
+      "bytes": 15958,
+      "title": "Criminal Psychology"
+    },
+    {
+      "slug": "discipline-equals-freedom",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "discipline-equals-freedom.jpg",
+      "bytes": 6860,
+      "title": "Discipline Equals Freedom"
+    },
+    {
+      "slug": "life-after-google-gilder",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "life-after-google-gilder.jpg",
+      "bytes": 24277,
+      "title": "Life After Google Gilder"
+    }
+  ],
+  "offset": 5500,
+  "nextOffset": 6000,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 15656,
-    "keep_existing": 74249,
-    "not_found": 197708,
+    "downloaded": 15663,
+    "keep_existing": 74410,
+    "not_found": 198040,
     "bad_image": 121
   },
-  "totalProcessed": 287734
+  "totalProcessed": 288234
 }
