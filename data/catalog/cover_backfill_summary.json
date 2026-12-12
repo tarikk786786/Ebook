@@ -1,38 +1,62 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 2,
-    "keep_existing": 170,
-    "not_found": 327,
+    "downloaded": 5,
+    "keep_existing": 369,
+    "not_found": 125,
     "bad_image": 1
   },
-  "updatedCurated": 1,
+  "updatedCurated": 5,
   "sampleDownloaded": [
     {
-      "slug": "the-history-of-the-united-states-2nd-edition",
+      "slug": "the-future-is-asian",
       "status": "downloaded",
       "source": "open-library",
-      "file": "the-history-of-the-united-states-2nd-edition.jpg",
-      "bytes": 37095,
-      "title": "The History of the United States, 2nd Edition"
+      "file": "the-future-is-asian.jpg",
+      "bytes": 34378,
+      "title": "The Future Is Asian"
     },
     {
-      "slug": "the-great-economists",
+      "slug": "the-great-ceo-within",
       "status": "downloaded",
       "source": "open-library",
-      "file": "the-great-economists.jpg",
-      "bytes": 31550,
-      "title": "The Great Economists"
+      "file": "the-great-ceo-within.jpg",
+      "bytes": 24896,
+      "title": "The Great CEO Within"
+    },
+    {
+      "slug": "the-score-takes-care-of-itself",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "the-score-takes-care-of-itself.jpg",
+      "bytes": 50228,
+      "title": "The Score Takes Care of Itself"
+    },
+    {
+      "slug": "the-myths-of-innovation",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "the-myths-of-innovation.jpg",
+      "bytes": 16860,
+      "title": "The Myths of Innovation"
+    },
+    {
+      "slug": "the-management-myth",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "the-management-myth.jpg",
+      "bytes": 9714,
+      "title": "The Management Myth"
     }
   ],
-  "offset": 3000,
-  "nextOffset": 3500,
+  "offset": 3500,
+  "nextOffset": 4000,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 15635,
-    "keep_existing": 73152,
-    "not_found": 196831,
-    "bad_image": 116
+    "downloaded": 15640,
+    "keep_existing": 73521,
+    "not_found": 196956,
+    "bad_image": 117
   },
-  "totalProcessed": 285734
+  "totalProcessed": 286234
 }
