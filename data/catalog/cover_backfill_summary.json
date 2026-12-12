@@ -1,142 +1,30 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 15,
-    "keep_existing": 301,
-    "not_found": 184,
-    "bad_image": 0
+    "downloaded": 1,
+    "keep_existing": 260,
+    "not_found": 236,
+    "bad_image": 3
   },
-  "updatedCurated": 13,
+  "updatedCurated": 0,
   "sampleDownloaded": [
     {
-      "slug": "buyology",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "buyology.jpg",
-      "bytes": 5377,
-      "title": "Buyology"
-    },
-    {
-      "slug": "confessions-of-an-advertising-man",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "confessions-of-an-advertising-man.jpg",
-      "bytes": 20645,
-      "title": "Confessions of an Advertising Man"
-    },
-    {
-      "slug": "kellogg-on-branding",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "kellogg-on-branding.jpg",
-      "bytes": 10813,
-      "title": "Kellogg on Branding"
-    },
-    {
-      "slug": "made-you-look",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "made-you-look.jpg",
-      "bytes": 23212,
-      "title": "Made You Look"
-    },
-    {
-      "slug": "the-art-of-negotiation",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "the-art-of-negotiation.jpg",
-      "bytes": 30499,
-      "title": "The Art of Negotiation"
-    },
-    {
-      "slug": "the-negotiation-book",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "the-negotiation-book.jpg",
-      "bytes": 18635,
-      "title": "The Negotiation Book"
-    },
-    {
-      "slug": "the-goal-process-of-ongoing-improvement",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "the-goal-process-of-ongoing-improvement.jpg",
-      "bytes": 3652,
-      "title": "The Goal: Process of Ongoing Improvement"
-    },
-    {
-      "slug": "the-service-profit-chain",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "the-service-profit-chain.jpg",
-      "bytes": 35791,
-      "title": "The Service Profit Chain"
-    },
-    {
-      "slug": "the-six-sigma-handbook",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "the-six-sigma-handbook.jpg",
-      "bytes": 14085,
-      "title": "The Six Sigma Handbook"
-    },
-    {
-      "slug": "the-supply-chain-revolution",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "the-supply-chain-revolution.jpg",
-      "bytes": 28163,
-      "title": "The Supply Chain Revolution"
-    },
-    {
-      "slug": "deep-work-rules-for-focused-success-in-a-distra",
+      "slug": "chapter-4-platform-specific-designing",
       "status": "downloaded",
       "source": "internet-archive",
-      "file": "deep-work-rules-for-focused-success-in-a-distra.jpg",
-      "bytes": 13843,
-      "title": "Deep Work: Rules for Focused Success in a Distra"
-    },
-    {
-      "slug": "the-power-of-positive-thinking",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "the-power-of-positive-thinking.jpg",
-      "bytes": 20334,
-      "title": "The Power Of Positive Thinking"
-    },
-    {
-      "slug": "the-little-book-of-economics",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "the-little-book-of-economics.jpg",
-      "bytes": 41251,
-      "title": "The Little Book of Economics"
-    },
-    {
-      "slug": "the-bullet-journal-method",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "the-bullet-journal-method.jpg",
-      "bytes": 18212,
-      "title": "The Bullet Journal Method"
-    },
-    {
-      "slug": "the-one-thing",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "the-one-thing.jpg",
-      "bytes": 30310,
-      "title": "The ONE Thing"
+      "file": "chapter-4-platform-specific-designing.jpg",
+      "bytes": 4254,
+      "title": "Chapter 4: Platform-Specific Designing"
     }
   ],
-  "offset": 4000,
-  "nextOffset": 4500,
+  "offset": 4500,
+  "nextOffset": 5000,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 15655,
-    "keep_existing": 73822,
-    "not_found": 197140,
-    "bad_image": 117
+    "downloaded": 15656,
+    "keep_existing": 74082,
+    "not_found": 197376,
+    "bad_image": 120
   },
-  "totalProcessed": 286734
+  "totalProcessed": 287234
 }
