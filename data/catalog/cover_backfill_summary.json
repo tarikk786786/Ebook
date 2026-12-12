@@ -1,21 +1,38 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 0,
-    "keep_existing": 49,
-    "not_found": 449,
+    "downloaded": 2,
+    "keep_existing": 85,
+    "not_found": 411,
     "bad_image": 2
   },
   "updatedCurated": 0,
-  "sampleDownloaded": [],
-  "offset": 7500,
-  "nextOffset": 8000,
+  "sampleDownloaded": [
+    {
+      "slug": "ancient-india",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "ancient-india.jpg",
+      "bytes": 24709,
+      "title": "Ancient-India"
+    },
+    {
+      "slug": "captivate-the-science-of-succeeding-with",
+      "status": "downloaded",
+      "source": "internet-archive",
+      "file": "captivate-the-science-of-succeeding-with.jpg",
+      "bytes": 6022,
+      "title": "Captivate The Science of Succeeding with"
+    }
+  ],
+  "offset": 8000,
+  "nextOffset": 8500,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 15680,
-    "keep_existing": 74824,
-    "not_found": 199603,
-    "bad_image": 127
+    "downloaded": 15682,
+    "keep_existing": 74909,
+    "not_found": 200014,
+    "bad_image": 129
   },
-  "totalProcessed": 290234
+  "totalProcessed": 290734
 }
