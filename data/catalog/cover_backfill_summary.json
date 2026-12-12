@@ -2,37 +2,37 @@
   "processed": 500,
   "counts": {
     "downloaded": 2,
-    "keep_existing": 289,
-    "not_found": 209,
-    "bad_image": 0
+    "keep_existing": 239,
+    "not_found": 258,
+    "bad_image": 1
   },
-  "updatedCurated": 2,
+  "updatedCurated": 0,
   "sampleDownloaded": [
     {
-      "slug": "the-attacker-s-advantage",
+      "slug": "marketing-for-startups",
       "status": "downloaded",
-      "source": "open-library",
-      "file": "the-attacker-s-advantage.jpg",
-      "bytes": 16650,
-      "title": "The Attacker's Advantage"
+      "source": "internet-archive",
+      "file": "marketing-for-startups.jpg",
+      "bytes": 15205,
+      "title": "Marketing For Startups"
     },
     {
-      "slug": "the-rise-and-fall-of-strategic-planning",
+      "slug": "maxwell-john-c-the-15-invaluable-laws-of-growth",
       "status": "downloaded",
       "source": "open-library",
-      "file": "the-rise-and-fall-of-strategic-planning.jpg",
-      "bytes": 23747,
-      "title": "The Rise and Fall of Strategic Planning"
+      "file": "maxwell-john-c-the-15-invaluable-laws-of-growth.jpg",
+      "bytes": 33786,
+      "title": "Maxwell, John C The 15 Invaluable Laws of Growth"
     }
   ],
-  "offset": 2000,
-  "nextOffset": 2500,
+  "offset": 2500,
+  "nextOffset": 3000,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 15631,
-    "keep_existing": 72743,
-    "not_found": 196246,
-    "bad_image": 114
+    "downloaded": 15633,
+    "keep_existing": 72982,
+    "not_found": 196504,
+    "bad_image": 115
   },
-  "totalProcessed": 284734
+  "totalProcessed": 285234
 }
