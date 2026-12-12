@@ -2,29 +2,29 @@
   "processed": 500,
   "counts": {
     "downloaded": 1,
-    "keep_existing": 64,
-    "not_found": 434,
-    "bad_image": 1
+    "keep_existing": 81,
+    "not_found": 412,
+    "bad_image": 6
   },
   "updatedCurated": 0,
   "sampleDownloaded": [
     {
-      "slug": "mark-manson-the-subtle-art-of-not-giving-a-f-ck",
+      "slug": "pandas-cheat-sheet",
       "status": "downloaded",
-      "source": "open-library",
-      "file": "mark-manson-the-subtle-art-of-not-giving-a-f-ck.jpg",
-      "bytes": 15642,
-      "title": "Mark Manson The Subtle Art of Not Giving a F ck"
+      "source": "internet-archive",
+      "file": "pandas-cheat-sheet.jpg",
+      "bytes": 4257,
+      "title": "Pandas Cheat Sheet"
     }
   ],
-  "offset": 10500,
-  "nextOffset": 11000,
+  "offset": 11000,
+  "nextOffset": 11500,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 15687,
-    "keep_existing": 75229,
-    "not_found": 202182,
-    "bad_image": 136
+    "downloaded": 15688,
+    "keep_existing": 75310,
+    "not_found": 202594,
+    "bad_image": 142
   },
-  "totalProcessed": 293234
+  "totalProcessed": 293734
 }
