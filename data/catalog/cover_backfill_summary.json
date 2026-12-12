@@ -2,37 +2,37 @@
   "processed": 500,
   "counts": {
     "downloaded": 2,
-    "keep_existing": 239,
-    "not_found": 258,
+    "keep_existing": 170,
+    "not_found": 327,
     "bad_image": 1
   },
-  "updatedCurated": 0,
+  "updatedCurated": 1,
   "sampleDownloaded": [
     {
-      "slug": "marketing-for-startups",
-      "status": "downloaded",
-      "source": "internet-archive",
-      "file": "marketing-for-startups.jpg",
-      "bytes": 15205,
-      "title": "Marketing For Startups"
-    },
-    {
-      "slug": "maxwell-john-c-the-15-invaluable-laws-of-growth",
+      "slug": "the-history-of-the-united-states-2nd-edition",
       "status": "downloaded",
       "source": "open-library",
-      "file": "maxwell-john-c-the-15-invaluable-laws-of-growth.jpg",
-      "bytes": 33786,
-      "title": "Maxwell, John C The 15 Invaluable Laws of Growth"
+      "file": "the-history-of-the-united-states-2nd-edition.jpg",
+      "bytes": 37095,
+      "title": "The History of the United States, 2nd Edition"
+    },
+    {
+      "slug": "the-great-economists",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "the-great-economists.jpg",
+      "bytes": 31550,
+      "title": "The Great Economists"
     }
   ],
-  "offset": 2500,
-  "nextOffset": 3000,
+  "offset": 3000,
+  "nextOffset": 3500,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 15633,
-    "keep_existing": 72982,
-    "not_found": 196504,
-    "bad_image": 115
+    "downloaded": 15635,
+    "keep_existing": 73152,
+    "not_found": 196831,
+    "bad_image": 116
   },
-  "totalProcessed": 285234
+  "totalProcessed": 285734
 }
