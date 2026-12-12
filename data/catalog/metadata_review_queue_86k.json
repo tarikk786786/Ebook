@@ -2827,5 +2827,97 @@
     "sourceUrl": "https://openlibrary.org/works/OL8521910W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "generative-deep-learning-teaching-machines-to-paint-write-and-play-volume-3-43383",
+    "catalogNum": "27970",
+    "title": "Reading+Between+The+Lines",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Lauren Dane"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2008,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL17770748W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "generative-deep-learning-teaching-machines-to-paint-write-and-play-volume-3-80547",
+    "catalogNum": "28099",
+    "title": "Real-World Next js",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Michele Riva"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2022,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL27708692W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "generative-deep-learning-teaching-machines-to-paint-write-and-play-volume-3-77127",
+    "catalogNum": "28112",
+    "title": "Twisted Hate",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Ana Huang"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2022,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL27245843W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "generative-deep-learning-teaching-machines-to-paint-write-and-play-volume-3-69147",
+    "catalogNum": "28113",
+    "title": "Building Secure Servers with Linux",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Michael D. Bauer"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2002,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL5749334W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "generative-deep-learning-teaching-machines-to-paint-write-and-play-volume-3-31299",
+    "catalogNum": "28130",
+    "title": "Linchpin",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Seth Godin"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1960,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL14873921W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "generative-deep-learning-teaching-machines-to-paint-write-and-play-volume-5-62573",
+    "catalogNum": "28359",
+    "title": "Clinical Guide to Helping New Parents",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "W. Kim Halford",
+      "Jemima Petch",
+      "Debra Creedy"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2015,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL27363790W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
