@@ -1,46 +1,21 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 3,
-    "keep_existing": 147,
-    "not_found": 349,
-    "bad_image": 1
+    "downloaded": 0,
+    "keep_existing": 196,
+    "not_found": 304,
+    "bad_image": 0
   },
   "updatedCurated": 0,
-  "sampleDownloaded": [
-    {
-      "slug": "the-fountainhead",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "the-fountainhead.jpg",
-      "bytes": 30288,
-      "title": "The Fountainhead"
-    },
-    {
-      "slug": "energy-motivation-hbr-emotional-intelligence-s",
-      "status": "downloaded",
-      "source": "internet-archive",
-      "file": "energy-motivation-hbr-emotional-intelligence-s.jpg",
-      "bytes": 3576,
-      "title": "Energy + Motivation HBR Emotional Intelligence S"
-    },
-    {
-      "slug": "hbrs-10-must-reads-on-business-model-innovation",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "hbrs-10-must-reads-on-business-model-innovation.jpg",
-      "bytes": 30093,
-      "title": "HBRs 10 Must Reads on Business Model Innovation"
-    }
-  ],
-  "offset": 1000,
-  "nextOffset": 1500,
+  "sampleDownloaded": [],
+  "offset": 1500,
+  "nextOffset": 2000,
   "totalTargets": 94078,
   "cumulativeCounts": {
     "downloaded": 15629,
-    "keep_existing": 72258,
-    "not_found": 195733,
+    "keep_existing": 72454,
+    "not_found": 196037,
     "bad_image": 114
   },
-  "totalProcessed": 283734
+  "totalProcessed": 284234
 }
