@@ -1,21 +1,38 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 0,
-    "keep_existing": 107,
-    "not_found": 392,
-    "bad_image": 1
+    "downloaded": 2,
+    "keep_existing": 55,
+    "not_found": 443,
+    "bad_image": 0
   },
   "updatedCurated": 0,
-  "sampleDownloaded": [],
-  "offset": 13500,
-  "nextOffset": 14000,
+  "sampleDownloaded": [
+    {
+      "slug": "wisdom-from-darwin-to-munger",
+      "status": "downloaded",
+      "source": "internet-archive",
+      "file": "wisdom-from-darwin-to-munger.jpg",
+      "bytes": 10781,
+      "title": "Wisdom From Darwin To Munger"
+    },
+    {
+      "slug": "ideas-english",
+      "status": "downloaded",
+      "source": "internet-archive",
+      "file": "ideas-english.jpg",
+      "bytes": 15026,
+      "title": "ideas- English"
+    }
+  ],
+  "offset": 14000,
+  "nextOffset": 14500,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 15700,
-    "keep_existing": 75771,
-    "not_found": 204617,
+    "downloaded": 15702,
+    "keep_existing": 75826,
+    "not_found": 205060,
     "bad_image": 146
   },
-  "totalProcessed": 296234
+  "totalProcessed": 296734
 }
