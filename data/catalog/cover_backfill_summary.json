@@ -1,38 +1,30 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 2,
-    "keep_existing": 173,
-    "not_found": 322,
-    "bad_image": 3
+    "downloaded": 1,
+    "keep_existing": 432,
+    "not_found": 67,
+    "bad_image": 0
   },
   "updatedCurated": 0,
   "sampleDownloaded": [
     {
-      "slug": "millionaire-success-habits-the-gateway-to-wealth",
-      "status": "downloaded",
-      "source": "internet-archive",
-      "file": "millionaire-success-habits-the-gateway-to-wealth.jpg",
-      "bytes": 15384,
-      "title": "Millionaire Success Habits The Gateway to Wealth"
-    },
-    {
-      "slug": "the-little-book-that-builds-wealth-the-knockout",
+      "slug": "the-attackers-advantage-by-ram-charan",
       "status": "downloaded",
       "source": "open-library",
-      "file": "the-little-book-that-builds-wealth-the-knockout.jpg",
-      "bytes": 30605,
-      "title": "The Little Book That Builds Wealth The Knockout"
+      "file": "the-attackers-advantage-by-ram-charan.jpg",
+      "bytes": 41449,
+      "title": "The Attacker's Advantage"
     }
   ],
-  "offset": 14500,
-  "nextOffset": 15000,
+  "offset": 15000,
+  "nextOffset": 15500,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 15704,
-    "keep_existing": 75999,
-    "not_found": 205382,
+    "downloaded": 15705,
+    "keep_existing": 76431,
+    "not_found": 205449,
     "bad_image": 149
   },
-  "totalProcessed": 297234
+  "totalProcessed": 297734
 }
