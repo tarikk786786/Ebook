@@ -1,78 +1,54 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 7,
-    "keep_existing": 486,
-    "not_found": 7,
+    "downloaded": 4,
+    "keep_existing": 450,
+    "not_found": 46,
     "bad_image": 0
   },
   "updatedCurated": 0,
   "sampleDownloaded": [
     {
-      "slug": "the-great-ceo-within-by-matt-mochary",
+      "slug": "the-goal-process-of-ongoing-improvement-by-eliyahu-m-goldratt",
       "status": "downloaded",
       "source": "open-library",
-      "file": "the-great-ceo-within-by-matt-mochary.jpg",
-      "bytes": 24896,
-      "title": "The Great CEO Within"
+      "file": "the-goal-process-of-ongoing-improvement-by-eliyahu-m-goldratt.jpg",
+      "bytes": 3652,
+      "title": "The Goal: Process of Ongoing Improvement"
     },
     {
-      "slug": "the-management-myth-by-matthew-stewart",
+      "slug": "pour-your-heart-into-it-by-howard-schultz-and-dori-jones-yang",
       "status": "downloaded",
       "source": "open-library",
-      "file": "the-management-myth-by-matthew-stewart.jpg",
-      "bytes": 9714,
-      "title": "The Management Myth"
+      "file": "pour-your-heart-into-it-by-howard-schultz-and-dori-jones-yang.jpg",
+      "bytes": 46153,
+      "title": "Pour Your Heart into It"
     },
     {
-      "slug": "confessions-of-an-advertising-man-by-david-ogilvy",
+      "slug": "the-great-beanie-baby-bubble-by-zac-bissonnette",
       "status": "downloaded",
       "source": "open-library",
-      "file": "confessions-of-an-advertising-man-by-david-ogilvy.jpg",
-      "bytes": 20645,
-      "title": "Confessions of an Advertising Man"
+      "file": "the-great-beanie-baby-bubble-by-zac-bissonnette.jpg",
+      "bytes": 31330,
+      "title": "The Great Beanie Baby Bubble"
     },
     {
-      "slug": "made-you-look-by-carmen-simon",
+      "slug": "the-future-is-asian-by-parag-khanna",
       "status": "downloaded",
       "source": "open-library",
-      "file": "made-you-look-by-carmen-simon.jpg",
-      "bytes": 23212,
-      "title": "Made You Look"
-    },
-    {
-      "slug": "the-win-without-pitching-manifesto-by-blair-enns",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "the-win-without-pitching-manifesto-by-blair-enns.jpg",
-      "bytes": 9790,
-      "title": "The Win Without Pitching Manifesto"
-    },
-    {
-      "slug": "the-little-book-of-economics-by-greg-ip",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "the-little-book-of-economics-by-greg-ip.jpg",
-      "bytes": 39986,
-      "title": "The Little Book of Economics"
-    },
-    {
-      "slug": "the-bullet-journal-method-by-ryder-carroll",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "the-bullet-journal-method-by-ryder-carroll.jpg",
-      "bytes": 55846,
-      "title": "The Bullet Journal Method"
+      "file": "the-future-is-asian-by-parag-khanna.jpg",
+      "bytes": 34378,
+      "title": "The Future Is Asian"
     }
   ],
-  "offset": 15500,
-  "nextOffset": 16000,
+  "offset": 16000,
+  "nextOffset": 16500,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 15712,
-    "keep_existing": 76917,
-    "not_found": 205456,
+    "downloaded": 15716,
+    "keep_existing": 77367,
+    "not_found": 205502,
     "bad_image": 149
   },
-  "totalProcessed": 298234
+  "totalProcessed": 298734
 }
