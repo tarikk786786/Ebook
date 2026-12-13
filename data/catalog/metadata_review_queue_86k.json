@@ -2965,5 +2965,155 @@
     "sourceUrl": "https://openlibrary.org/works/OL21164042W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "generative-deep-learning-teaching-machines-to-paint-write-and-play-volume-9-81345",
+    "catalogNum": "29017",
+    "title": "Essays Vol 2",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Montaigne, Michel de"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1939,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL34582036W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "generative-deep-learning-teaching-machines-to-paint-write-and-play-volume-9-56493",
+    "catalogNum": "29024",
+    "title": "Sri Sri Ramakrishna Kathamrita",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Dharm Pal Gupta"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2011,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL35175790W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "generative-deep-learning-teaching-machines-to-paint-write-and-play-volume-9-65841",
+    "catalogNum": "29025",
+    "title": "Python Data Mining Quick Start Guide",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Nathan Greeneltch"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2019,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL25751803W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "good-to-great-why-some-companies-make-the-leap-volume-10-16726",
+    "catalogNum": "29279",
+    "title": "Body language Guide",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Bassam Kattan"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2014,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL40297718W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "good-to-great-why-some-companies-make-the-leap-volume-10-55714",
+    "catalogNum": "29280",
+    "title": "Leonardo Da Vinci, Artist, Thinker and Man of Science",
+    "currentAuthor": "Eugène",
+    "suggestedAuthors": [
+      "Eugène Müntz"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2018,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL33821083W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "good-to-great-why-some-companies-make-the-leap-volume-10-31318",
+    "catalogNum": "29295",
+    "title": "Make it happen",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Jordanna Levin"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2019,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL21209331W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "good-to-great-why-some-companies-make-the-leap-volume-10-45682",
+    "catalogNum": "29297",
+    "title": "Principles For Dealing With the Changing World Order",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Quick Savant"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2022,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL37929481W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "good-to-great-why-some-companies-make-the-leap-volume-10-32686",
+    "catalogNum": "29298",
+    "title": "Do It Today",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Darius Foroux"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2018,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL28774087W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "good-to-great-why-some-companies-make-the-leap-volume-10-60958",
+    "catalogNum": "29308",
+    "title": "Aries",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "My Journals"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2018,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL41761553W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "good-to-great-why-some-companies-make-the-leap-volume-10-66658",
+    "catalogNum": "29463",
+    "title": "Just Sell The Damn Thing",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Doberman Dan"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2017,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL31315728W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
