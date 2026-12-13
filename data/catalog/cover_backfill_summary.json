@@ -1,30 +1,46 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 1,
-    "keep_existing": 81,
-    "not_found": 412,
-    "bad_image": 6
+    "downloaded": 3,
+    "keep_existing": 82,
+    "not_found": 415,
+    "bad_image": 0
   },
   "updatedCurated": 0,
   "sampleDownloaded": [
     {
-      "slug": "pandas-cheat-sheet",
+      "slug": "playing-with-fire",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "playing-with-fire.jpg",
+      "bytes": 43043,
+      "title": "Playing with Fire"
+    },
+    {
+      "slug": "poster",
       "status": "downloaded",
       "source": "internet-archive",
-      "file": "pandas-cheat-sheet.jpg",
-      "bytes": 4257,
-      "title": "Pandas Cheat Sheet"
+      "file": "poster.jpg",
+      "bytes": 5062,
+      "title": "Poster"
+    },
+    {
+      "slug": "psychosomatic-famili",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "psychosomatic-famili.jpg",
+      "bytes": 19932,
+      "title": "Psychosomatic Famili"
     }
   ],
-  "offset": 11000,
-  "nextOffset": 11500,
+  "offset": 11500,
+  "nextOffset": 12000,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 15688,
-    "keep_existing": 75310,
-    "not_found": 202594,
+    "downloaded": 15691,
+    "keep_existing": 75392,
+    "not_found": 203009,
     "bad_image": 142
   },
-  "totalProcessed": 293734
+  "totalProcessed": 294234
 }
