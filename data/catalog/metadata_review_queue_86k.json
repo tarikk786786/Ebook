@@ -3160,5 +3160,116 @@
     "sourceUrl": "https://openlibrary.org/works/OL5728238W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "good-to-great-why-some-companies-make-the-leap-volume-2-76310",
+    "catalogNum": "29993",
+    "title": "Child Psychotherapy Homework Planner",
+    "currentAuthor": "Arthur E Jongsma Jr , L",
+    "suggestedAuthors": [
+      "Arthur E., Jr. Jongsma",
+      "L. Mark Peterson",
+      "William P. McInnis"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2006,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL18778257W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "good-to-great-why-some-companies-make-the-leap-volume-2-77906",
+    "catalogNum": "29995",
+    "title": "Living with the Himalayan Masters",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Rama Swami"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1978,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL339342W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "good-to-great-why-some-companies-make-the-leap-volume-2-36866",
+    "catalogNum": "30012",
+    "title": "Out Of This World",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Nora Roberts",
+      "Susan Krinard",
+      "Maggie Shayne",
+      "Laurell K. Hamilton"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2002,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL16101877W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "good-to-great-why-some-companies-make-the-leap-volume-2-53054",
+    "catalogNum": "30014",
+    "title": "Graph Algorithms for Data Science",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Toma&#382; Bratanic"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2022,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL27848860W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "good-to-great-why-some-companies-make-the-leap-volume-4-59476",
+    "catalogNum": "30166",
+    "title": "Freedom For All",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Neville Goddard"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1942,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL7472960W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "good-to-great-why-some-companies-make-the-leap-volume-4-59020",
+    "catalogNum": "30409",
+    "title": "jQuery Recipes",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "B. M. Harwani"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2010,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL16586477W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "good-to-great-why-some-companies-make-the-leap-volume-4-41008",
+    "catalogNum": "30410",
+    "title": "English vocabulary in use upper-intermediate",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Michael McCarthy",
+      "Felicity O'Dell"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2001,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL29412516W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
