@@ -3347,5 +3347,50 @@
     "sourceUrl": "https://openlibrary.org/works/OL41592742W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "grammar-theory-lecture-1-basicspdf",
+    "catalogNum": "31121",
+    "title": "Greatest Salesman in the World",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "O. Mandion"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1996,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL9450343W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "grammar-tips-by-shailesh-ramanuj",
+    "catalogNum": "31126",
+    "title": "The Power Of Full Engagement",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Tony Schwartz"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2003,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL15026139W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "hands-on-machine-learning-with-scikit-learn-keras-and-tensorflow-volume-10-23014",
+    "catalogNum": "31386",
+    "title": "Firearms",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Kenneth Chase"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2003,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL8331769W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
