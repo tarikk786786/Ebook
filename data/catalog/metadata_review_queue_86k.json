@@ -3470,5 +3470,127 @@
     "sourceUrl": "https://openlibrary.org/works/OL6469546W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "hands-on-machine-learning-with-scikit-learn-keras-and-tensorflow-volume-6-66486",
+    "catalogNum": "32527",
+    "title": "Hurricanes",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Seymour Simon"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2003,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL118110W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "hands-on-machine-learning-with-scikit-learn-keras-and-tensorflow-volume-8-49880",
+    "catalogNum": "32805",
+    "title": "Teacher’s Notes",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Barbara Vokes"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1988,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL9327568W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "hands-on-machine-learning-with-scikit-learn-keras-and-tensorflow-volume-8-52388",
+    "catalogNum": "32814",
+    "title": "Vairagya Sandipani Of Goswami Tulsidas",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Ajai Chhawchharia"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2016,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL41002965W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "hands-on-machine-learning-with-scikit-learn-keras-and-tensorflow-volume-8-38024",
+    "catalogNum": "32817",
+    "title": "Love Stories",
+    "currentAuthor": "Slave Katin",
+    "suggestedAuthors": [
+      "Slave Nikolovski-Katin"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2011,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL23142732W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "hands-on-machine-learning-with-scikit-learn-keras-and-tensorflow-volume-8-68348",
+    "catalogNum": "32823",
+    "title": "Data mining",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Mehmed Kantardzic"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2002,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL6045394W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "hands-on-machine-learning-with-scikit-learn-keras-and-tensorflow-volume-8-62876",
+    "catalogNum": "32826",
+    "title": "Kotlin",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Sufyan bin Uzayr"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2022,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL28348161W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "hands-on-machine-learning-with-scikit-learn-keras-and-tensorflow-volume-8-65612",
+    "catalogNum": "32836",
+    "title": "Retrograde Planets",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Erin Sullivan"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1992,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL2890037W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "hands-on-machine-learning-with-scikit-learn-keras-and-tensorflow-volume-8-64928",
+    "catalogNum": "32838",
+    "title": "Scorpio",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Julia Parker",
+      "Parker, Julia.",
+      "Derek Parker"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1992,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL16033226W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
