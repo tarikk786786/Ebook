@@ -1,20 +1,20 @@
 {
-  "nextOffset": 41500,
-  "lastOffset": 41000,
+  "nextOffset": 42000,
+  "lastOffset": 41500,
   "processed": 500,
-  "totalProcessed": 323734,
+  "totalProcessed": 324234,
   "totalTargets": 94078,
   "totalCounts": {
     "downloaded": 17225,
-    "keep_existing": 82911,
-    "not_found": 223449,
+    "keep_existing": 83035,
+    "not_found": 223825,
     "bad_image": 149
   },
-  "updatedAt": "2026-12-17T02:36:37Z",
+  "updatedAt": "2026-12-17T08:46:42Z",
   "lastCounts": {
     "downloaded": 0,
-    "keep_existing": 99,
-    "not_found": 401,
+    "keep_existing": 124,
+    "not_found": 376,
     "bad_image": 0
   }
 }
