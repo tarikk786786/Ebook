@@ -3440,5 +3440,35 @@
     "sourceUrl": "https://openlibrary.org/works/OL2890037W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "hands-on-machine-learning-with-scikit-learn-keras-and-tensorflow-volume-2-79862",
+    "catalogNum": "32100",
+    "title": "Strategic Leadership",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Alfie Morgan"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2001,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL9539838W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "hands-on-machine-learning-with-scikit-learn-keras-and-tensorflow-volume-4-29740",
+    "catalogNum": "32256",
+    "title": "Psychology Notes",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "David McLean"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2005,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL6469546W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
