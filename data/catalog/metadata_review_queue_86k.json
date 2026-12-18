@@ -3741,5 +3741,66 @@
     "sourceUrl": "https://openlibrary.org/works/OL10479683M",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "high-frequency-financial-architecture-quantitative-python-volume-4-22840",
+    "catalogNum": "34209",
+    "title": "The Science of Getting Rich",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Wallace D. Wattles",
+      "T. Cymbalisty"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2015,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL26019411W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "high-frequency-financial-architecture-quantitative-python-volume-4-60688",
+    "catalogNum": "34229",
+    "title": "Encyclopedia of Crime and Justice",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Sanford H. Kadish"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1983,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL17036606W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "high-frequency-financial-architecture-quantitative-python-volume-6-30630",
+    "catalogNum": "34396",
+    "title": "SEO-for-Beginners",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Harshit Mishra"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2022,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL27949115W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "high-frequency-financial-architecture-quantitative-python-volume-6-51378",
+    "catalogNum": "34401",
+    "title": "Python 6 books in 1",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Oliver Soranson"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2020,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL30909667W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
