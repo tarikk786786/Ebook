@@ -3592,5 +3592,50 @@
     "sourceUrl": "https://openlibrary.org/works/OL16033226W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "hands-on-machine-learning-with-scikit-learn-keras-and-tensorflow-volume-8-47372",
+    "catalogNum": "32982",
+    "title": "One Thousand Ways to Make $1000",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Frances Mary Cowan Minaker"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1940,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL7649041W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "hands-on-machine-learning-with-scikit-learn-keras-and-tensorflow-volume-8-41672",
+    "catalogNum": "32999",
+    "title": "Indian arms and armour",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Gayatri Nath Pant"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1978,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL11202590W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "hands-on-machine-learning-with-scikit-learn-keras-and-tensorflow-volume-8-33692",
+    "catalogNum": "33003",
+    "title": "Nexus",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Yuval Noah Harari"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2024,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL37826293W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
