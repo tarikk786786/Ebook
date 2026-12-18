@@ -3637,5 +3637,109 @@
     "sourceUrl": "https://openlibrary.org/works/OL37826293W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "high-frequency-financial-architecture-quantitative-python-volume-12-66084",
+    "catalogNum": "33526",
+    "title": "Discipline Equals Freedom",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Jocko Willink"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2017,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL19716723W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "high-frequency-financial-architecture-quantitative-python-volume-12-69276",
+    "catalogNum": "33527",
+    "title": "The Power of Positive Thinking",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Norman Vincent Peale"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1952,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL2917168W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "high-frequency-financial-architecture-quantitative-python-volume-12-55596",
+    "catalogNum": "33544",
+    "title": "Emotional intelligence 2 0 mastery 7 books in 1",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Kathrin Deshotels"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2020,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL30549919W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "high-frequency-financial-architecture-quantitative-python-volume-12-82956",
+    "catalogNum": "33547",
+    "title": "Awakened Imagination The Search",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Neville Goddard"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1993,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL4492041W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "high-frequency-financial-architecture-quantitative-python-volume-12-83412",
+    "catalogNum": "33549",
+    "title": "The New World Order",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Pat Robertson"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1991,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL2952038W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "high-frequency-financial-architecture-quantitative-python-volume-12-48300",
+    "catalogNum": "33564",
+    "title": "Ms-access",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "S.J. Coles",
+      "J.E. Rowley"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1994,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL31280971W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "high-frequency-financial-architecture-quantitative-python-volume-12-50124",
+    "catalogNum": "33696",
+    "title": "Module 1",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [],
+    "suggestedPublisher": null,
+    "suggestedYear": 1977,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL10479683M",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
