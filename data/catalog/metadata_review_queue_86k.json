@@ -3924,5 +3924,129 @@
     "sourceUrl": "https://openlibrary.org/works/OL4492050W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "infographicsvsdatavisualisation",
+    "catalogNum": "35584",
+    "title": "Online Money",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Maroti Korwate"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2021,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL24408229W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "information-bulletin-for-ugc-net-june-2024",
+    "catalogNum": "35586",
+    "title": "The Oxford Handbook of Criminology @",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Alison Liebling",
+      "Shadd Maruna",
+      "Lesley McAra"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2017,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL20224747W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "input-tax-credit-cgst-act",
+    "catalogNum": "35599",
+    "title": "Tools of titans",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Timothy Ferriss"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2016,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL17626490W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "input-tax-credit-notes-on-section-18",
+    "catalogNum": "35607",
+    "title": "Janki Mangal Of Goswami Tulsidas",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Ajai Chhawchharia"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2016,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL41063848W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "interior-design-kitchen-working-drawing",
+    "catalogNum": "35643",
+    "title": "Getting Things Done",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "David Allen",
+      "David Allen",
+      "David Allen"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2001,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL271504W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "introduction-to-fore-by-howitt-dennis",
+    "catalogNum": "35748",
+    "title": "Effective Kafka",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Emil Koutanov"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2021,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL36404530W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "introduction-to-the-course-topics-with-the-modules-ai-power",
+    "catalogNum": "35750",
+    "title": "The Millionaire FASTLANE",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "M. J. DeMarco"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2011,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL16981184W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "investment-banking-by-joshua-rosenbaum-and-joshua-pearl",
+    "catalogNum": "35754",
+    "title": "As a man thinketh ALLEN",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "James Allen"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1998,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL40422457W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
