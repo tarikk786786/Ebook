@@ -3847,5 +3847,82 @@
     "sourceUrl": "https://openlibrary.org/works/OL25320353W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "hinglish-9116",
+    "catalogNum": "35041",
+    "title": "Social Media Monitoring",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Irene Elert geb. Brianzew"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2014,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL36626077W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "hinglish-8637",
+    "catalogNum": "35044",
+    "title": "How to Deal with Difficult People",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Donald H. Weiss"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1987,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL58977W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "hinglish-7630",
+    "catalogNum": "35048",
+    "title": "Malware Analysis Using Artificial Intelligence and Deep Learning",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Mark Stamp",
+      "Mamoun Alazab",
+      "Andrii Shalaginov"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2020,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL26771720W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "hinglish-summary-1231",
+    "catalogNum": "35069",
+    "title": "The Rudest Book Ever",
+    "currentAuthor": "— Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Shwetabh Gangwar"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2019,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL24350123W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "howard-marks-insights-on-investing-life",
+    "catalogNum": "35309",
+    "title": "Seedtime and Harvest",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Neville Goddard"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1956,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL4492050W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
