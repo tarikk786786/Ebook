@@ -3802,5 +3802,50 @@
     "sourceUrl": "https://openlibrary.org/works/OL30909667W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "high-frequency-financial-architecture-quantitative-python-volume-8-47996",
+    "catalogNum": "34893",
+    "title": "Our Feathered Friends",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Elizabeth Grinnell"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1898,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL13793072W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "high-frequency-financial-architecture-quantitative-python-volume-8-47540",
+    "catalogNum": "34906",
+    "title": "Unlimited-Memory",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Kevin Horsley"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2014,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL20804007W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "high-frequency-financial-architecture-quantitative-python-volume-8-61448",
+    "catalogNum": "34907",
+    "title": "Bug Bounty Bootcamp",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Vickie Li"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2021,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL25320353W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
