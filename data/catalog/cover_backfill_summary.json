@@ -1,21 +1,30 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 0,
-    "keep_existing": 157,
-    "not_found": 343,
+    "downloaded": 1,
+    "keep_existing": 111,
+    "not_found": 388,
     "bad_image": 0
   },
   "updatedCurated": 0,
-  "sampleDownloaded": [],
-  "offset": 85000,
-  "nextOffset": 85500,
+  "sampleDownloaded": [
+    {
+      "slug": "gita-rahasya-volume-2-66494",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "gita-rahasya-volume-2-66494.jpg",
+      "bytes": 30465,
+      "title": "Options Volatility & Pricing: Advanced Trading Strategies"
+    }
+  ],
+  "offset": 85500,
+  "nextOffset": 86000,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 18802,
-    "keep_existing": 95405,
-    "not_found": 253377,
+    "downloaded": 18803,
+    "keep_existing": 95516,
+    "not_found": 253765,
     "bad_image": 150
   },
-  "totalProcessed": 367734
+  "totalProcessed": 368234
 }
