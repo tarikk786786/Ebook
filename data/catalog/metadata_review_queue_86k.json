@@ -4048,5 +4048,142 @@
     "sourceUrl": "https://openlibrary.org/works/OL40422457W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "karmic-debt-number-astro-arun-pandit-advanced-numerology-notes",
+    "catalogNum": "36012",
+    "title": "How-to-Become-a-People-Magnet",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Marc Reklau"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2018,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL24152385W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "kubernetes-in-action-container-orchestration-engine-volume-10-63706",
+    "catalogNum": "36278",
+    "title": "Quotes That Will Change Your life",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Russ Kick"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2015,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL22168814W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "kubernetes-in-action-container-orchestration-engine-volume-10-43642",
+    "catalogNum": "36279",
+    "title": "I Can Read You Like a Book",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Gregory Hartley"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2010,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL15184819W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "kubernetes-in-action-container-orchestration-engine-volume-10-63934",
+    "catalogNum": "36281",
+    "title": "The 8 Proven Secrets to SMART Success",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Peggy McColl"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2002,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL8700417W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "kubernetes-in-action-container-orchestration-engine-volume-10-32242",
+    "catalogNum": "36290",
+    "title": "The Toyota Way to Lean Leadership",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Jeffrey K. Liker"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2011,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL16184012W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "kubernetes-in-action-container-orchestration-engine-volume-10-41818",
+    "catalogNum": "36294",
+    "title": "The 12 Week Year",
+    "currentAuthor": "Brian P Moran",
+    "suggestedAuthors": [
+      "Brian Moran",
+      "Michael Lennington",
+      "Tom Pile"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2013,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL19968189W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "kubernetes-in-action-container-orchestration-engine-volume-10-26770",
+    "catalogNum": "36295",
+    "title": "The purpose driven life",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Based on Rick Warren's A Purpose Driven Life"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2002,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL16022742W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "kubernetes-in-action-container-orchestration-engine-volume-10-39994",
+    "catalogNum": "36299",
+    "title": "Creative Prototyping with Generative AI",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Patrick Parra Pennefather"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2023,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL35716772W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "kubernetes-in-action-container-orchestration-engine-volume-12-75372",
+    "catalogNum": "36449",
+    "title": "Essentials of KABC II Assessment",
+    "currentAuthor": "Alan S Kaufman, Elizabeth O",
+    "suggestedAuthors": [
+      "Kaufman, Alan S."
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2005,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL19848429W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
