@@ -1,30 +1,21 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 1,
-    "keep_existing": 156,
-    "not_found": 343,
+    "downloaded": 0,
+    "keep_existing": 124,
+    "not_found": 376,
     "bad_image": 0
   },
   "updatedCurated": 0,
-  "sampleDownloaded": [
-    {
-      "slug": "the-art-of-reading-minds-how-to-understand-and-influence-others",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "the-art-of-reading-minds-how-to-understand-and-influence-others.jpg",
-      "bytes": 30465,
-      "title": "Options Volatility & Pricing: Advanced Trading Strategies"
-    }
-  ],
-  "offset": 67000,
-  "nextOffset": 67500,
+  "sampleDownloaded": [],
+  "offset": 67500,
+  "nextOffset": 68000,
   "totalTargets": 94078,
   "cumulativeCounts": {
     "downloaded": 18319,
-    "keep_existing": 90819,
-    "not_found": 240447,
+    "keep_existing": 90943,
+    "not_found": 240823,
     "bad_image": 149
   },
-  "totalProcessed": 349734
+  "totalProcessed": 350234
 }
