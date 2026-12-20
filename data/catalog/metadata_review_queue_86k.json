@@ -4280,5 +4280,66 @@
     "sourceUrl": "https://openlibrary.org/works/OL19714233W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "kubernetes-in-action-container-orchestration-engine-volume-8-49304",
+    "catalogNum": "37602",
+    "title": "Mastering Python",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Rick van Hattem"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2016,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL28017303W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "kubernetes-in-action-container-orchestration-engine-volume-8-35396",
+    "catalogNum": "37603",
+    "title": "Python for Absolute Beginners",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Oswald Campesato"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2023,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL37972435W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "kubernetes-in-action-container-orchestration-engine-volume-8-28100",
+    "catalogNum": "37608",
+    "title": "Mangal",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [],
+    "suggestedPublisher": null,
+    "suggestedYear": 1996,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL21412474M",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "kubernetes-in-action-container-orchestration-engine-volume-8-82592",
+    "catalogNum": "37765",
+    "title": "Emotional intelligence 2 0",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Travis Bradberry",
+      "Jean Greaves",
+      "Jean Greaves Travis Bradberry",
+      "Tom Parks"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2009,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL15189300W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
