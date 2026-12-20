@@ -1,62 +1,21 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 5,
-    "keep_existing": 221,
-    "not_found": 274,
-    "bad_image": 0
+    "downloaded": 0,
+    "keep_existing": 83,
+    "not_found": 416,
+    "bad_image": 1
   },
-  "updatedCurated": 3,
-  "sampleDownloaded": [
-    {
-      "slug": "the-5-second-rule-transform-your-life-work-an",
-      "status": "downloaded",
-      "source": "internet-archive",
-      "file": "the-5-second-rule-transform-your-life-work-an.jpg",
-      "bytes": 4249,
-      "title": "The 5 Second Rule: Transform your Life, Work, an"
-    },
-    {
-      "slug": "the-power-of-your-subconscious-mind",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "the-power-of-your-subconscious-mind.jpg",
-      "bytes": 44289,
-      "title": "The Power of Your Subconscious Mind"
-    },
-    {
-      "slug": "high-growth-handbook",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "high-growth-handbook.jpg",
-      "bytes": 30898,
-      "title": "High Growth Handbook"
-    },
-    {
-      "slug": "the-entrepreneurial-mind",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "the-entrepreneurial-mind.jpg",
-      "bytes": 30216,
-      "title": "The Entrepreneurial Mind"
-    },
-    {
-      "slug": "the-rainforest",
-      "status": "downloaded",
-      "source": "internet-archive",
-      "file": "the-rainforest.jpg",
-      "bytes": 24127,
-      "title": "The Rainforest"
-    }
-  ],
-  "offset": 6000,
-  "nextOffset": 6500,
+  "updatedCurated": 0,
+  "sampleDownloaded": [],
+  "offset": 6500,
+  "nextOffset": 7000,
   "totalTargets": 94078,
   "cumulativeCounts": {
     "downloaded": 20117,
-    "keep_existing": 99598,
-    "not_found": 262937,
-    "bad_image": 160
+    "keep_existing": 99681,
+    "not_found": 263353,
+    "bad_image": 161
   },
-  "totalProcessed": 382812
+  "totalProcessed": 383312
 }
