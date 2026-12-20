@@ -4185,5 +4185,100 @@
     "sourceUrl": "https://openlibrary.org/works/OL19848429W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "kubernetes-in-action-container-orchestration-engine-volume-2-75410",
+    "catalogNum": "36978",
+    "title": "Harry Potter and the Order of the Phoenix",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "J. K. Rowling"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2003,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL82548W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "kubernetes-in-action-container-orchestration-engine-volume-2-74042",
+    "catalogNum": "36979",
+    "title": "The Hidden Hindu",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Akshat Gupta",
+      "Akshat Gupta"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2021,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL35603160W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "kubernetes-in-action-container-orchestration-engine-volume-2-36878",
+    "catalogNum": "36983",
+    "title": "The Book Thief",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Markus Zusak",
+      "Alexandra Ernst"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1998,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL5819456W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "kubernetes-in-action-container-orchestration-engine-volume-4-57664",
+    "catalogNum": "37005",
+    "title": "Module 5",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Roy Edwards",
+      "Mary Edwards",
+      "Alan Ward"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1990,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL21373401W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "kubernetes-in-action-container-orchestration-engine-volume-4-67240",
+    "catalogNum": "37111",
+    "title": "Hands on Data Virtualization with Polybase",
+    "currentAuthor": "Pablo Alejandro Echeverria",
+    "suggestedAuthors": [
+      "Pablo Alejandro Echeverria Barrios"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2021,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL45606567W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "kubernetes-in-action-container-orchestration-engine-volume-6-24642",
+    "catalogNum": "37333",
+    "title": "Ikigai",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Héctor García",
+      "Francesc Miralles"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2016,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL19714233W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
