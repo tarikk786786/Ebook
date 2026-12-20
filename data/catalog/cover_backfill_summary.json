@@ -1,70 +1,62 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 6,
-    "keep_existing": 162,
-    "not_found": 332,
+    "downloaded": 5,
+    "keep_existing": 221,
+    "not_found": 274,
     "bad_image": 0
   },
   "updatedCurated": 3,
   "sampleDownloaded": [
     {
-      "slug": "influence",
+      "slug": "the-5-second-rule-transform-your-life-work-an",
       "status": "downloaded",
-      "source": "open-library",
-      "file": "influence.jpg",
-      "bytes": 31562,
-      "title": "Influence"
+      "source": "internet-archive",
+      "file": "the-5-second-rule-transform-your-life-work-an.jpg",
+      "bytes": 4249,
+      "title": "The 5 Second Rule: Transform your Life, Work, an"
     },
     {
-      "slug": "the-art-of-thinking",
+      "slug": "the-power-of-your-subconscious-mind",
       "status": "downloaded",
       "source": "open-library",
-      "file": "the-art-of-thinking.jpg",
-      "bytes": 25993,
-      "title": "The Art of Thinking"
+      "file": "the-power-of-your-subconscious-mind.jpg",
+      "bytes": 44289,
+      "title": "The Power of Your Subconscious Mind"
     },
     {
-      "slug": "the-win-without-pitching-manifesto",
+      "slug": "high-growth-handbook",
       "status": "downloaded",
       "source": "open-library",
-      "file": "the-win-without-pitching-manifesto.jpg",
-      "bytes": 9790,
-      "title": "The Win Without Pitching Manifesto"
+      "file": "high-growth-handbook.jpg",
+      "bytes": 30898,
+      "title": "High Growth Handbook"
     },
     {
-      "slug": "criminal-psychology",
+      "slug": "the-entrepreneurial-mind",
       "status": "downloaded",
       "source": "open-library",
-      "file": "criminal-psychology.jpg",
-      "bytes": 15958,
-      "title": "Criminal Psychology"
+      "file": "the-entrepreneurial-mind.jpg",
+      "bytes": 30216,
+      "title": "The Entrepreneurial Mind"
     },
     {
-      "slug": "discipline-equals-freedom",
+      "slug": "the-rainforest",
       "status": "downloaded",
-      "source": "open-library",
-      "file": "discipline-equals-freedom.jpg",
-      "bytes": 6860,
-      "title": "Discipline Equals Freedom"
-    },
-    {
-      "slug": "life-after-google-gilder",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "life-after-google-gilder.jpg",
-      "bytes": 24277,
-      "title": "Life After Google Gilder"
+      "source": "internet-archive",
+      "file": "the-rainforest.jpg",
+      "bytes": 24127,
+      "title": "The Rainforest"
     }
   ],
-  "offset": 5500,
-  "nextOffset": 6000,
+  "offset": 6000,
+  "nextOffset": 6500,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 20112,
-    "keep_existing": 99377,
-    "not_found": 262663,
+    "downloaded": 20117,
+    "keep_existing": 99598,
+    "not_found": 262937,
     "bad_image": 160
   },
-  "totalProcessed": 382312
+  "totalProcessed": 382812
 }

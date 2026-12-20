@@ -26754,14 +26754,17 @@
       "fileSize": "—",
       "note": "",
       "description": "The Rainforest by AnonTrove Guild. Curated AnonTrove masterclass edition (120 pages). DRM-free PDF with instant delivery.",
-      "coverImage": "/api/covers/the-rainforest",
+      "coverImage": "/covers/the-rainforest.jpg",
       "coverVerified": false,
-      "coverSource": "api-covers",
+      "coverSource": "internet-archive",
       "coverType": "CUSTOM_ARTWORK",
       "collection": "LATEST_STARTUP",
       "sourceCatalog": "AnonTrove_Curated_Masterclasses_Catalog.pdf",
       "badge": "Curated",
-      "status": "PUBLISHED"
+      "status": "PUBLISHED",
+      "coverConfidence": "MEDIUM",
+      "coverReviewRequired": true,
+      "coverStatus": "review_required"
     },
     {
       "id": "book-curated-the-startup-ceo",
