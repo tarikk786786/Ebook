@@ -1,150 +1,38 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 16,
-    "keep_existing": 74,
-    "not_found": 407,
-    "bad_image": 3
+    "downloaded": 2,
+    "keep_existing": 49,
+    "not_found": 449,
+    "bad_image": 0
   },
   "updatedCurated": 0,
   "sampleDownloaded": [
     {
-      "slug": "166",
+      "slug": "616",
       "status": "downloaded",
       "source": "internet-archive",
-      "file": "166.jpg",
-      "bytes": 8283,
-      "title": "166"
+      "file": "616.jpg",
+      "bytes": 17549,
+      "title": "616"
     },
     {
-      "slug": "172",
+      "slug": "a1-a2",
       "status": "downloaded",
       "source": "internet-archive",
-      "file": "172.jpg",
-      "bytes": 5899,
-      "title": "172"
-    },
-    {
-      "slug": "185",
-      "status": "downloaded",
-      "source": "internet-archive",
-      "file": "185.jpg",
-      "bytes": 10729,
-      "title": "185"
-    },
-    {
-      "slug": "192",
-      "status": "downloaded",
-      "source": "internet-archive",
-      "file": "192.jpg",
-      "bytes": 11213,
-      "title": "192"
-    },
-    {
-      "slug": "2-1",
-      "status": "downloaded",
-      "source": "internet-archive",
-      "file": "2-1.jpg",
-      "bytes": 5653,
-      "title": "2.1"
-    },
-    {
-      "slug": "202",
-      "status": "downloaded",
-      "source": "internet-archive",
-      "file": "202.jpg",
-      "bytes": 3576,
-      "title": "202"
-    },
-    {
-      "slug": "216",
-      "status": "downloaded",
-      "source": "internet-archive",
-      "file": "216.jpg",
-      "bytes": 11943,
-      "title": "216"
-    },
-    {
-      "slug": "217",
-      "status": "downloaded",
-      "source": "internet-archive",
-      "file": "217.jpg",
-      "bytes": 12201,
-      "title": "217"
-    },
-    {
-      "slug": "222",
-      "status": "downloaded",
-      "source": "internet-archive",
-      "file": "222.jpg",
-      "bytes": 6882,
-      "title": "222"
-    },
-    {
-      "slug": "226",
-      "status": "downloaded",
-      "source": "internet-archive",
-      "file": "226.jpg",
-      "bytes": 7822,
-      "title": "226"
-    },
-    {
-      "slug": "228",
-      "status": "downloaded",
-      "source": "internet-archive",
-      "file": "228.jpg",
-      "bytes": 7504,
-      "title": "228"
-    },
-    {
-      "slug": "267",
-      "status": "downloaded",
-      "source": "internet-archive",
-      "file": "267.jpg",
-      "bytes": 6792,
-      "title": "267"
-    },
-    {
-      "slug": "283",
-      "status": "downloaded",
-      "source": "internet-archive",
-      "file": "283.jpg",
-      "bytes": 4545,
-      "title": "283"
-    },
-    {
-      "slug": "287",
-      "status": "downloaded",
-      "source": "internet-archive",
-      "file": "287.jpg",
-      "bytes": 17130,
-      "title": "287"
-    },
-    {
-      "slug": "303",
-      "status": "downloaded",
-      "source": "internet-archive",
-      "file": "303.jpg",
-      "bytes": 5909,
-      "title": "303"
-    },
-    {
-      "slug": "326",
-      "status": "downloaded",
-      "source": "internet-archive",
-      "file": "326.jpg",
-      "bytes": 15185,
-      "title": "326"
+      "file": "a1-a2.jpg",
+      "bytes": 14168,
+      "title": "A1-A2"
     }
   ],
-  "offset": 7000,
-  "nextOffset": 7500,
+  "offset": 7500,
+  "nextOffset": 8000,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 20133,
-    "keep_existing": 99755,
-    "not_found": 263760,
+    "downloaded": 20135,
+    "keep_existing": 99804,
+    "not_found": 264209,
     "bad_image": 164
   },
-  "totalProcessed": 383812
+  "totalProcessed": 384312
 }
