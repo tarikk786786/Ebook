@@ -1,38 +1,70 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 2,
-    "keep_existing": 170,
-    "not_found": 327,
+    "downloaded": 6,
+    "keep_existing": 369,
+    "not_found": 124,
     "bad_image": 1
   },
-  "updatedCurated": 1,
+  "updatedCurated": 5,
   "sampleDownloaded": [
     {
-      "slug": "the-history-of-the-united-states-2nd-edition",
+      "slug": "error-detection",
       "status": "downloaded",
-      "source": "open-library",
-      "file": "the-history-of-the-united-states-2nd-edition.jpg",
-      "bytes": 37095,
-      "title": "The History of the United States, 2nd Edition"
+      "source": "internet-archive",
+      "file": "error-detection.jpg",
+      "bytes": 3576,
+      "title": "Error Detection"
     },
     {
-      "slug": "the-great-economists",
+      "slug": "the-future-is-asian",
       "status": "downloaded",
       "source": "open-library",
-      "file": "the-great-economists.jpg",
-      "bytes": 31550,
-      "title": "The Great Economists"
+      "file": "the-future-is-asian.jpg",
+      "bytes": 34378,
+      "title": "The Future Is Asian"
+    },
+    {
+      "slug": "the-myths-of-innovation",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "the-myths-of-innovation.jpg",
+      "bytes": 16860,
+      "title": "The Myths of Innovation"
+    },
+    {
+      "slug": "the-great-ceo-within",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "the-great-ceo-within.jpg",
+      "bytes": 24896,
+      "title": "The Great CEO Within"
+    },
+    {
+      "slug": "the-score-takes-care-of-itself",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "the-score-takes-care-of-itself.jpg",
+      "bytes": 50228,
+      "title": "The Score Takes Care of Itself"
+    },
+    {
+      "slug": "the-management-myth",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "the-management-myth.jpg",
+      "bytes": 9714,
+      "title": "The Management Myth"
     }
   ],
-  "offset": 3000,
-  "nextOffset": 3500,
+  "offset": 3500,
+  "nextOffset": 4000,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 20088,
-    "keep_existing": 98113,
-    "not_found": 261456,
-    "bad_image": 155
+    "downloaded": 20094,
+    "keep_existing": 98482,
+    "not_found": 261580,
+    "bad_image": 156
   },
-  "totalProcessed": 379812
+  "totalProcessed": 380312
 }
