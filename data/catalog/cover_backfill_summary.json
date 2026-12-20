@@ -1,38 +1,30 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 2,
-    "keep_existing": 289,
-    "not_found": 209,
-    "bad_image": 0
+    "downloaded": 1,
+    "keep_existing": 241,
+    "not_found": 257,
+    "bad_image": 1
   },
-  "updatedCurated": 2,
+  "updatedCurated": 0,
   "sampleDownloaded": [
     {
-      "slug": "the-attacker-s-advantage",
+      "slug": "maxwell-john-c-the-15-invaluable-laws-of-growth",
       "status": "downloaded",
       "source": "open-library",
-      "file": "the-attacker-s-advantage.jpg",
-      "bytes": 16650,
-      "title": "The Attacker's Advantage"
-    },
-    {
-      "slug": "the-rise-and-fall-of-strategic-planning",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "the-rise-and-fall-of-strategic-planning.jpg",
-      "bytes": 23747,
-      "title": "The Rise and Fall of Strategic Planning"
+      "file": "maxwell-john-c-the-15-invaluable-laws-of-growth.jpg",
+      "bytes": 33786,
+      "title": "Maxwell, John C The 15 Invaluable Laws of Growth"
     }
   ],
-  "offset": 2000,
-  "nextOffset": 2500,
+  "offset": 2500,
+  "nextOffset": 3000,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 20085,
-    "keep_existing": 97702,
-    "not_found": 260872,
-    "bad_image": 153
+    "downloaded": 20086,
+    "keep_existing": 97943,
+    "not_found": 261129,
+    "bad_image": 154
   },
-  "totalProcessed": 378812
+  "totalProcessed": 379312
 }
