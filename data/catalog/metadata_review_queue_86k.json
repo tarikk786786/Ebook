@@ -4341,5 +4341,94 @@
     "sourceUrl": "https://openlibrary.org/works/OL15189300W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "llm-engineer-s-handbook-production-ai-systems-volume-10-55810",
+    "catalogNum": "38007",
+    "title": "100m-Offers",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Alex Hormozi"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2021,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL25037516W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "llm-engineer-s-handbook-production-ai-systems-volume-10-66298",
+    "catalogNum": "38012",
+    "title": "The Chakra Book",
+    "currentAuthor": "Osho",
+    "suggestedAuthors": [
+      "Bhagwan Rajneesh"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2014,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL20020272W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "llm-engineer-s-handbook-production-ai-systems-volume-12-74544",
+    "catalogNum": "38289",
+    "title": "Practicing the power of now",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [],
+    "suggestedPublisher": null,
+    "suggestedYear": 2002,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL9093779M",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "llm-engineer-s-handbook-production-ai-systems-volume-12-37608",
+    "catalogNum": "38291",
+    "title": "Wealth without cash",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Pace Morby"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2023,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL28866824W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "llm-engineer-s-handbook-production-ai-systems-volume-12-26664",
+    "catalogNum": "38297",
+    "title": "Black Hat Python",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Justin Seitz",
+      "Tim Arnold"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2014,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL19547345W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "llm-engineer-s-handbook-production-ai-systems-volume-12-25980",
+    "catalogNum": "38315",
+    "title": "Towards God",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Casey, Michael"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1989,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL2972332W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
