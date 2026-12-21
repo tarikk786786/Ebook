@@ -4445,5 +4445,128 @@
     "sourceUrl": "https://openlibrary.org/works/OL5962286W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "llm-engineer-s-handbook-production-ai-systems-volume-4-34948",
+    "catalogNum": "38999",
+    "title": "How-to-Become-a-People-Magnet",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Marc Reklau"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2018,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL24152385W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "llm-engineer-s-handbook-production-ai-systems-volume-4-42928",
+    "catalogNum": "39007",
+    "title": "JavaScript Everywhere",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Adam D. Scott"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2020,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL21665265W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "llm-engineer-s-handbook-production-ai-systems-volume-4-39508",
+    "catalogNum": "39021",
+    "title": "Own The Room",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Amy Jen Su"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2013,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL19968805W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "llm-engineer-s-handbook-production-ai-systems-volume-4-19900",
+    "catalogNum": "39044",
+    "title": "High performance habits",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Brendon Burchard"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2017,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL19728389W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "llm-engineer-s-handbook-production-ai-systems-volume-6-27918",
+    "catalogNum": "39159",
+    "title": "The Laws of Human Nature",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Robert Greene"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2018,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL19761410W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "llm-engineer-s-handbook-production-ai-systems-volume-6-59382",
+    "catalogNum": "39429",
+    "title": "International Women'S Day",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Fairuz Rahman",
+      "Shahnawas Islam"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2021,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL25938210W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "llm-engineer-s-handbook-production-ai-systems-volume-6-62802",
+    "catalogNum": "39434",
+    "title": "Getting Things Done",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "David Allen",
+      "David Allen",
+      "David Allen"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2001,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL271504W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "llm-engineer-s-handbook-production-ai-systems-volume-6-20394",
+    "catalogNum": "39442",
+    "title": "Capricorn",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "My Journals"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2018,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL41761512W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
