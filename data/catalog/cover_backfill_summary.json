@@ -2,29 +2,29 @@
   "processed": 500,
   "counts": {
     "downloaded": 1,
-    "keep_existing": 86,
-    "not_found": 412,
-    "bad_image": 1
+    "keep_existing": 44,
+    "not_found": 453,
+    "bad_image": 2
   },
   "updatedCurated": 0,
   "sampleDownloaded": [
     {
-      "slug": "captivate-the-science-of-succeeding-with",
+      "slug": "cloze-test",
       "status": "downloaded",
       "source": "internet-archive",
-      "file": "captivate-the-science-of-succeeding-with.jpg",
-      "bytes": 6022,
-      "title": "Captivate The Science of Succeeding with"
+      "file": "cloze-test.jpg",
+      "bytes": 3576,
+      "title": "Cloze Test"
     }
   ],
-  "offset": 8000,
-  "nextOffset": 8500,
+  "offset": 8500,
+  "nextOffset": 9000,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 20136,
-    "keep_existing": 99890,
-    "not_found": 264621,
-    "bad_image": 165
+    "downloaded": 20137,
+    "keep_existing": 99934,
+    "not_found": 265074,
+    "bad_image": 167
   },
-  "totalProcessed": 384812
+  "totalProcessed": 385312
 }
