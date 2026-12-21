@@ -1,38 +1,30 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 2,
-    "keep_existing": 64,
-    "not_found": 433,
-    "bad_image": 1
+    "downloaded": 1,
+    "keep_existing": 81,
+    "not_found": 413,
+    "bad_image": 5
   },
   "updatedCurated": 0,
   "sampleDownloaded": [
     {
-      "slug": "key-to-the-exercises",
+      "slug": "pandas-cheat-sheet",
       "status": "downloaded",
       "source": "internet-archive",
-      "file": "key-to-the-exercises.jpg",
-      "bytes": 9027,
-      "title": "Key To The Exercises"
-    },
-    {
-      "slug": "mark-manson-the-subtle-art-of-not-giving-a-f-ck",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "mark-manson-the-subtle-art-of-not-giving-a-f-ck.jpg",
-      "bytes": 15642,
-      "title": "Mark Manson The Subtle Art of Not Giving a F ck"
+      "file": "pandas-cheat-sheet.jpg",
+      "bytes": 4257,
+      "title": "Pandas Cheat Sheet"
     }
   ],
-  "offset": 10500,
-  "nextOffset": 11000,
+  "offset": 11000,
+  "nextOffset": 11500,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 20141,
-    "keep_existing": 100213,
-    "not_found": 266786,
-    "bad_image": 172
+    "downloaded": 20142,
+    "keep_existing": 100294,
+    "not_found": 267199,
+    "bad_image": 177
   },
-  "totalProcessed": 387312
+  "totalProcessed": 387812
 }
