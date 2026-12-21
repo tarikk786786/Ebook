@@ -2,29 +2,29 @@
   "processed": 500,
   "counts": {
     "downloaded": 1,
-    "keep_existing": 107,
-    "not_found": 391,
-    "bad_image": 1
+    "keep_existing": 56,
+    "not_found": 443,
+    "bad_image": 0
   },
   "updatedCurated": 0,
   "sampleDownloaded": [
     {
-      "slug": "typewriter",
+      "slug": "wisdom-from-darwin-to-munger",
       "status": "downloaded",
       "source": "internet-archive",
-      "file": "typewriter.jpg",
-      "bytes": 15516,
-      "title": "Typewriter"
+      "file": "wisdom-from-darwin-to-munger.jpg",
+      "bytes": 10781,
+      "title": "Wisdom From Darwin To Munger"
     }
   ],
-  "offset": 13500,
-  "nextOffset": 14000,
+  "offset": 14000,
+  "nextOffset": 14500,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 20155,
-    "keep_existing": 100758,
-    "not_found": 269219,
+    "downloaded": 20156,
+    "keep_existing": 100814,
+    "not_found": 269662,
     "bad_image": 180
   },
-  "totalProcessed": 390312
+  "totalProcessed": 390812
 }
