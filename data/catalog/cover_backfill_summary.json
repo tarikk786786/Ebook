@@ -1,21 +1,30 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 0,
-    "keep_existing": 74,
-    "not_found": 424,
-    "bad_image": 2
+    "downloaded": 1,
+    "keep_existing": 85,
+    "not_found": 413,
+    "bad_image": 1
   },
   "updatedCurated": 0,
-  "sampleDownloaded": [],
-  "offset": 9500,
-  "nextOffset": 10000,
+  "sampleDownloaded": [
+    {
+      "slug": "increase-your-value",
+      "status": "downloaded",
+      "source": "internet-archive",
+      "file": "increase-your-value.jpg",
+      "bytes": 3738,
+      "title": "Increase Your Value"
+    }
+  ],
+  "offset": 10000,
+  "nextOffset": 10500,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 20138,
-    "keep_existing": 100064,
-    "not_found": 265940,
-    "bad_image": 170
+    "downloaded": 20139,
+    "keep_existing": 100149,
+    "not_found": 266353,
+    "bad_image": 171
   },
-  "totalProcessed": 386312
+  "totalProcessed": 386812
 }
