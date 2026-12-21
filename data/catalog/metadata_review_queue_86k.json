@@ -4430,5 +4430,20 @@
     "sourceUrl": "https://openlibrary.org/works/OL2972332W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "llm-engineer-s-handbook-production-ai-systems-volume-2-36962",
+    "catalogNum": "38723",
+    "title": "Overcoming Body Image Disturbance for People with Eating Disorders",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Lorraine Bell"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2008,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL5962286W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
