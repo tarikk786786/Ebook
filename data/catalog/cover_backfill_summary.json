@@ -2,29 +2,29 @@
   "processed": 500,
   "counts": {
     "downloaded": 1,
-    "keep_existing": 44,
-    "not_found": 453,
-    "bad_image": 2
+    "keep_existing": 56,
+    "not_found": 442,
+    "bad_image": 1
   },
   "updatedCurated": 0,
   "sampleDownloaded": [
     {
-      "slug": "cloze-test",
+      "slug": "encyclopedia-of-crime-and-justice",
       "status": "downloaded",
       "source": "internet-archive",
-      "file": "cloze-test.jpg",
-      "bytes": 3576,
-      "title": "Cloze Test"
+      "file": "encyclopedia-of-crime-and-justice.jpg",
+      "bytes": 7142,
+      "title": "Encyclopedia of Crime and Justice"
     }
   ],
-  "offset": 8500,
-  "nextOffset": 9000,
+  "offset": 9000,
+  "nextOffset": 9500,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 20137,
-    "keep_existing": 99934,
-    "not_found": 265074,
-    "bad_image": 167
+    "downloaded": 20138,
+    "keep_existing": 99990,
+    "not_found": 265516,
+    "bad_image": 168
   },
-  "totalProcessed": 385312
+  "totalProcessed": 385812
 }
