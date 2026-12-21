@@ -1,30 +1,38 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 1,
-    "keep_existing": 85,
-    "not_found": 413,
+    "downloaded": 2,
+    "keep_existing": 64,
+    "not_found": 433,
     "bad_image": 1
   },
   "updatedCurated": 0,
   "sampleDownloaded": [
     {
-      "slug": "increase-your-value",
+      "slug": "key-to-the-exercises",
       "status": "downloaded",
       "source": "internet-archive",
-      "file": "increase-your-value.jpg",
-      "bytes": 3738,
-      "title": "Increase Your Value"
+      "file": "key-to-the-exercises.jpg",
+      "bytes": 9027,
+      "title": "Key To The Exercises"
+    },
+    {
+      "slug": "mark-manson-the-subtle-art-of-not-giving-a-f-ck",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "mark-manson-the-subtle-art-of-not-giving-a-f-ck.jpg",
+      "bytes": 15642,
+      "title": "Mark Manson The Subtle Art of Not Giving a F ck"
     }
   ],
-  "offset": 10000,
-  "nextOffset": 10500,
+  "offset": 10500,
+  "nextOffset": 11000,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 20139,
-    "keep_existing": 100149,
-    "not_found": 266353,
-    "bad_image": 171
+    "downloaded": 20141,
+    "keep_existing": 100213,
+    "not_found": 266786,
+    "bad_image": 172
   },
-  "totalProcessed": 386812
+  "totalProcessed": 387312
 }
