@@ -1,78 +1,30 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 7,
-    "keep_existing": 154,
-    "not_found": 339,
-    "bad_image": 0
+    "downloaded": 1,
+    "keep_existing": 107,
+    "not_found": 391,
+    "bad_image": 1
   },
   "updatedCurated": 0,
   "sampleDownloaded": [
     {
-      "slug": "the-5-love-languages",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "the-5-love-languages.jpg",
-      "bytes": 38822,
-      "title": "The 5 Love Languages"
-    },
-    {
-      "slug": "the-adjustment",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "the-adjustment.jpg",
-      "bytes": 43960,
-      "title": "The Adjustment"
-    },
-    {
-      "slug": "the-alchemist-coelho",
+      "slug": "typewriter",
       "status": "downloaded",
       "source": "internet-archive",
-      "file": "the-alchemist-coelho.jpg",
-      "bytes": 15430,
-      "title": "The Alchemist Coelho"
-    },
-    {
-      "slug": "the-art-of-war",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "the-art-of-war.jpg",
-      "bytes": 4475,
-      "title": "The Art Of War"
-    },
-    {
-      "slug": "the-concise-mastery",
-      "status": "downloaded",
-      "source": "internet-archive",
-      "file": "the-concise-mastery.jpg",
-      "bytes": 6780,
-      "title": "The Concise Mastery"
-    },
-    {
-      "slug": "the-search-for-major-plagge-the-nazi",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "the-search-for-major-plagge-the-nazi.jpg",
-      "bytes": 26899,
-      "title": "The Search For Major Plagge The Nazi"
-    },
-    {
-      "slug": "the-new-map-for-relationships",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "the-new-map-for-relationships.jpg",
-      "bytes": 50325,
-      "title": "The new map for relationships"
+      "file": "typewriter.jpg",
+      "bytes": 15516,
+      "title": "Typewriter"
     }
   ],
-  "offset": 13000,
-  "nextOffset": 13500,
+  "offset": 13500,
+  "nextOffset": 14000,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 20154,
-    "keep_existing": 100651,
-    "not_found": 268828,
-    "bad_image": 179
+    "downloaded": 20155,
+    "keep_existing": 100758,
+    "not_found": 269219,
+    "bad_image": 180
   },
-  "totalProcessed": 389812
+  "totalProcessed": 390312
 }
