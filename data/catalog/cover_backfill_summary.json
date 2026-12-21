@@ -1,30 +1,38 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 1,
-    "keep_existing": 56,
-    "not_found": 443,
-    "bad_image": 0
+    "downloaded": 2,
+    "keep_existing": 173,
+    "not_found": 322,
+    "bad_image": 3
   },
   "updatedCurated": 0,
   "sampleDownloaded": [
     {
-      "slug": "wisdom-from-darwin-to-munger",
+      "slug": "millionaire-success-habits-the-gateway-to-wealth",
       "status": "downloaded",
       "source": "internet-archive",
-      "file": "wisdom-from-darwin-to-munger.jpg",
-      "bytes": 10781,
-      "title": "Wisdom From Darwin To Munger"
+      "file": "millionaire-success-habits-the-gateway-to-wealth.jpg",
+      "bytes": 15384,
+      "title": "Millionaire Success Habits The Gateway to Wealth"
+    },
+    {
+      "slug": "the-little-book-that-builds-wealth-the-knockout",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "the-little-book-that-builds-wealth-the-knockout.jpg",
+      "bytes": 30605,
+      "title": "The Little Book That Builds Wealth The Knockout"
     }
   ],
-  "offset": 14000,
-  "nextOffset": 14500,
+  "offset": 14500,
+  "nextOffset": 15000,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 20156,
-    "keep_existing": 100814,
-    "not_found": 269662,
-    "bad_image": 180
+    "downloaded": 20158,
+    "keep_existing": 100987,
+    "not_found": 269984,
+    "bad_image": 183
   },
-  "totalProcessed": 390812
+  "totalProcessed": 391312
 }
