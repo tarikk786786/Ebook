@@ -1,21 +1,30 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 0,
-    "keep_existing": 113,
-    "not_found": 387,
+    "downloaded": 1,
+    "keep_existing": 181,
+    "not_found": 318,
     "bad_image": 0
   },
   "updatedCurated": 0,
-  "sampleDownloaded": [],
-  "offset": 23500,
-  "nextOffset": 24000,
+  "sampleDownloaded": [
+    {
+      "slug": "cu-wu4-the-conscious-uncoupling-creed-1",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "cu-wu4-the-conscious-uncoupling-creed-1.jpg",
+      "bytes": 16860,
+      "title": "The Web Application Hacker's Handbook"
+    }
+  ],
+  "offset": 24000,
+  "nextOffset": 24500,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 20757,
-    "keep_existing": 103965,
-    "not_found": 275407,
+    "downloaded": 20758,
+    "keep_existing": 104146,
+    "not_found": 275725,
     "bad_image": 183
   },
-  "totalProcessed": 400312
+  "totalProcessed": 400812
 }
