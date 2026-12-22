@@ -4568,5 +4568,35 @@
     "sourceUrl": "https://openlibrary.org/works/OL41761512W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "llm-engineer-s-handbook-production-ai-systems-volume-8-81764",
+    "catalogNum": "39725",
+    "title": "Taurus",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "My Journals"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2018,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL41762571W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "learning-typescript-enhance-your-web-development-volume-1-30073",
+    "catalogNum": "39907",
+    "title": "The Great Equation",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "R. Krishnaswami Aiyar"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1963,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL309399W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
