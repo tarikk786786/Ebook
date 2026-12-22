@@ -4659,5 +4659,80 @@
     "sourceUrl": "https://openlibrary.org/works/OL9483222W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "learning-typescript-enhance-your-web-development-volume-3-78219",
+    "catalogNum": "40607",
+    "title": "Building Virtual Pentesting Labs for Advanced Penetration Testing",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Williams stark"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2017,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL40939965W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "learning-typescript-enhance-your-web-development-volume-3-83691",
+    "catalogNum": "40612",
+    "title": "The Python Book",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Aaron Asadi"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2015,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL17191899W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "learning-typescript-enhance-your-web-development-volume-5-40181",
+    "catalogNum": "40874",
+    "title": "Through Time Into Healing",
+    "currentAuthor": "BRIAN WEISS",
+    "suggestedAuthors": [
+      "Brian L. Weiss"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1992,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL70778W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "learning-typescript-enhance-your-web-development-volume-5-72101",
+    "catalogNum": "40902",
+    "title": "Beyond Entrepreneurship 2 0",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Jim Collins"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2020,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL25258652W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "learning-typescript-enhance-your-web-development-volume-5-58877",
+    "catalogNum": "40913",
+    "title": "Workbook",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "PeakBookz"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2021,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL27004668W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
