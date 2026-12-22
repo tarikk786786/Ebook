@@ -4598,5 +4598,66 @@
     "sourceUrl": "https://openlibrary.org/works/OL309399W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "learning-typescript-enhance-your-web-development-volume-11-82703",
+    "catalogNum": "40431",
+    "title": "How Will You Measure Your Life",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Clayton M. Christensen"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2012,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL19955015W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "learning-typescript-enhance-your-web-development-volume-11-64463",
+    "catalogNum": "40433",
+    "title": "Introduction to Forensic Psychology",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Curt R. Bartol",
+      "Anne M. Bartol"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2004,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL1967392W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "learning-typescript-enhance-your-web-development-volume-11-68111",
+    "catalogNum": "40441",
+    "title": "Chandra",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Catherine Coulter"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1984,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL14666W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "learning-typescript-enhance-your-web-development-volume-11-45539",
+    "catalogNum": "40442",
+    "title": "Ch 3",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Michael R. Ramirez"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1997,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL9483222W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
