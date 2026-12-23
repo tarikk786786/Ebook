@@ -4869,5 +4869,36 @@
     "sourceUrl": "https://openlibrary.org/works/OL17607742W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "machine-learning-yearning-technical-strategy-for-ai-volume-1-65881",
+    "catalogNum": "42026",
+    "title": "HBR Guides to Building Your Strategic Skills Collection 3 Books",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "HBR"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2020,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL21873435W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "machine-learning-yearning-technical-strategy-for-ai-volume-11-24119",
+    "catalogNum": "42299",
+    "title": "Python Tutorial",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Guido van Rossum",
+      "Python Development Team"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2018,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL20568262W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
