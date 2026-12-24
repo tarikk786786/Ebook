@@ -1,21 +1,30 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 0,
-    "keep_existing": 148,
-    "not_found": 352,
+    "downloaded": 1,
+    "keep_existing": 33,
+    "not_found": 466,
     "bad_image": 0
   },
   "updatedCurated": 0,
-  "sampleDownloaded": [],
-  "offset": 49500,
-  "nextOffset": 50000,
+  "sampleDownloaded": [
+    {
+      "slug": "llm-engineer-s-handbook-production-ai-systems-volume-12-37836",
+      "status": "downloaded",
+      "source": "internet-archive",
+      "file": "llm-engineer-s-handbook-production-ai-systems-volume-12-37836.jpg",
+      "bytes": 4611,
+      "title": "Leonardo Da Vinci"
+    }
+  ],
+  "offset": 50000,
+  "nextOffset": 50500,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 21888,
-    "keep_existing": 110693,
-    "not_found": 293548,
+    "downloaded": 21889,
+    "keep_existing": 110726,
+    "not_found": 294014,
     "bad_image": 183
   },
-  "totalProcessed": 426312
+  "totalProcessed": 426812
 }
