@@ -5186,5 +5186,69 @@
     "sourceUrl": "https://openlibrary.org/works/OL555583W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "machine-learning-yearning-technical-strategy-for-ai-volume-9-28413",
+    "catalogNum": "43699",
+    "title": "Frontend Development Projects with Vue js 3",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Maya Shavin",
+      "Raymond Camden",
+      "Clifford Gurney",
+      "Hugo Di Francesco"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2023,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL38123388W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "mastering-mean-stack",
+    "catalogNum": "43943",
+    "title": "Childhood Sexual Abuse",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Karen L. Kinnear"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1995,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL1988147W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "dollarpremium-answer-2-20251116-154602-05-masters-theorem",
+    "catalogNum": "43951",
+    "title": "Harry Potter and the Chamber of Secrets",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "J. K. Rowling"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1998,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL82537W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "matchmaking",
+    "catalogNum": "43962",
+    "title": "Tiny CSS Projects",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Michael Gearon",
+      "Martine Dowden"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2023,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL28732544W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
