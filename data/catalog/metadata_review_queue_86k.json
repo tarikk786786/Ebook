@@ -5051,5 +5051,140 @@
     "sourceUrl": "https://openlibrary.org/works/OL46868659W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "machine-learning-yearning-technical-strategy-for-ai-volume-5-46577",
+    "catalogNum": "42969",
+    "title": "How to Finish Everything You Start",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Jan Yager"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2019,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL34320168W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "machine-learning-yearning-technical-strategy-for-ai-volume-5-70973",
+    "catalogNum": "42970",
+    "title": "Valley of Flowers",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Kathryn Blair"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1957,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL26258279W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "machine-learning-yearning-technical-strategy-for-ai-volume-5-68465",
+    "catalogNum": "42974",
+    "title": "How To Improve Memory",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Troye Bates"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2019,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL29047218W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "machine-learning-yearning-technical-strategy-for-ai-volume-5-71201",
+    "catalogNum": "42983",
+    "title": "Feng Shui",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Stephen Skinner"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1997,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL7974019W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "machine-learning-yearning-technical-strategy-for-ai-volume-7-53227",
+    "catalogNum": "43232",
+    "title": "The Richest Man In Babylon",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "George S. Clason"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1926,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL8165007W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "machine-learning-yearning-technical-strategy-for-ai-volume-7-29971",
+    "catalogNum": "43240",
+    "title": "Master Your Emotions",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Thibaut Meurisse"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2018,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL20886991W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "machine-learning-yearning-technical-strategy-for-ai-volume-7-24727",
+    "catalogNum": "43245",
+    "title": "Stillness Speaks",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Eckhart Tolle"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2003,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL5727669W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "machine-learning-yearning-technical-strategy-for-ai-volume-7-52999",
+    "catalogNum": "43249",
+    "title": "LLVM Techniques, Tips, and Best Practices Clang and Middle End Libraries",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Min-Yih Hsu"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2021,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL28357577W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "machine-learning-yearning-technical-strategy-for-ai-volume-7-57103",
+    "catalogNum": "43275",
+    "title": "Arise Arjuna",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "David Frawley"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1995,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL555583W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
