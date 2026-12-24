@@ -1,30 +1,182 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 1,
+    "downloaded": 47,
     "keep_existing": 33,
-    "not_found": 466,
+    "not_found": 420,
     "bad_image": 0
   },
   "updatedCurated": 0,
   "sampleDownloaded": [
     {
-      "slug": "llm-engineer-s-handbook-production-ai-systems-volume-12-37836",
+      "slug": "llm-engineer-s-handbook-production-ai-systems-volume-12-26208",
       "status": "downloaded",
-      "source": "internet-archive",
-      "file": "llm-engineer-s-handbook-production-ai-systems-volume-12-37836.jpg",
-      "bytes": 4611,
-      "title": "Leonardo Da Vinci"
+      "source": "open-library",
+      "file": "llm-engineer-s-handbook-production-ai-systems-volume-12-26208.jpg",
+      "bytes": 51498,
+      "title": "Designing Data-Intensive Applications"
+    },
+    {
+      "slug": "llm-engineer-s-handbook-production-ai-systems-volume-12-25296",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "llm-engineer-s-handbook-production-ai-systems-volume-12-25296.jpg",
+      "bytes": 30465,
+      "title": "Options Volatility & Pricing: Advanced Trading Strategies"
+    },
+    {
+      "slug": "llm-engineer-s-handbook-production-ai-systems-volume-12-70668",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "llm-engineer-s-handbook-production-ai-systems-volume-12-70668.jpg",
+      "bytes": 51498,
+      "title": "Designing Data-Intensive Applications"
+    },
+    {
+      "slug": "llm-engineer-s-handbook-production-ai-systems-volume-12-52656",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "llm-engineer-s-handbook-production-ai-systems-volume-12-52656.jpg",
+      "bytes": 51498,
+      "title": "Designing Data-Intensive Applications"
+    },
+    {
+      "slug": "llm-engineer-s-handbook-production-ai-systems-volume-12-47868",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "llm-engineer-s-handbook-production-ai-systems-volume-12-47868.jpg",
+      "bytes": 30465,
+      "title": "Options Volatility & Pricing: Advanced Trading Strategies"
+    },
+    {
+      "slug": "llm-engineer-s-handbook-production-ai-systems-volume-12-27120",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "llm-engineer-s-handbook-production-ai-systems-volume-12-27120.jpg",
+      "bytes": 51498,
+      "title": "Designing Data-Intensive Applications"
+    },
+    {
+      "slug": "llm-engineer-s-handbook-production-ai-systems-volume-12-72036",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "llm-engineer-s-handbook-production-ai-systems-volume-12-72036.jpg",
+      "bytes": 45348,
+      "title": "Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow"
+    },
+    {
+      "slug": "llm-engineer-s-handbook-production-ai-systems-volume-12-77964",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "llm-engineer-s-handbook-production-ai-systems-volume-12-77964.jpg",
+      "bytes": 45348,
+      "title": "Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow"
+    },
+    {
+      "slug": "llm-engineer-s-handbook-production-ai-systems-volume-12-82068",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "llm-engineer-s-handbook-production-ai-systems-volume-12-82068.jpg",
+      "bytes": 30465,
+      "title": "Options Volatility & Pricing: Advanced Trading Strategies"
+    },
+    {
+      "slug": "llm-engineer-s-handbook-production-ai-systems-volume-2-52922",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "llm-engineer-s-handbook-production-ai-systems-volume-2-52922.jpg",
+      "bytes": 16860,
+      "title": "The Web Application Hacker's Handbook"
+    },
+    {
+      "slug": "llm-engineer-s-handbook-production-ai-systems-volume-2-33542",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "llm-engineer-s-handbook-production-ai-systems-volume-2-33542.jpg",
+      "bytes": 51498,
+      "title": "Designing Data-Intensive Applications"
+    },
+    {
+      "slug": "llm-engineer-s-handbook-production-ai-systems-volume-2-80282",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "llm-engineer-s-handbook-production-ai-systems-volume-2-80282.jpg",
+      "bytes": 30465,
+      "title": "Options Volatility & Pricing: Advanced Trading Strategies"
+    },
+    {
+      "slug": "llm-engineer-s-handbook-production-ai-systems-volume-2-61130",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "llm-engineer-s-handbook-production-ai-systems-volume-2-61130.jpg",
+      "bytes": 30465,
+      "title": "Options Volatility & Pricing: Advanced Trading Strategies"
+    },
+    {
+      "slug": "llm-engineer-s-handbook-production-ai-systems-volume-2-33770",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "llm-engineer-s-handbook-production-ai-systems-volume-2-33770.jpg",
+      "bytes": 45348,
+      "title": "Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow"
+    },
+    {
+      "slug": "llm-engineer-s-handbook-production-ai-systems-volume-2-75494",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "llm-engineer-s-handbook-production-ai-systems-volume-2-75494.jpg",
+      "bytes": 16860,
+      "title": "The Web Application Hacker's Handbook"
+    },
+    {
+      "slug": "llm-engineer-s-handbook-production-ai-systems-volume-2-49958",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "llm-engineer-s-handbook-production-ai-systems-volume-2-49958.jpg",
+      "bytes": 51068,
+      "title": "The Happiest Man On Earth"
+    },
+    {
+      "slug": "llm-engineer-s-handbook-production-ai-systems-volume-2-39242",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "llm-engineer-s-handbook-production-ai-systems-volume-2-39242.jpg",
+      "bytes": 30465,
+      "title": "Options Volatility & Pricing: Advanced Trading Strategies"
+    },
+    {
+      "slug": "llm-engineer-s-handbook-production-ai-systems-volume-2-41750",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "llm-engineer-s-handbook-production-ai-systems-volume-2-41750.jpg",
+      "bytes": 28512,
+      "title": "Good to Great: Why Some Companies Make the Leap"
+    },
+    {
+      "slug": "llm-engineer-s-handbook-production-ai-systems-volume-2-50186",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "llm-engineer-s-handbook-production-ai-systems-volume-2-50186.jpg",
+      "bytes": 51498,
+      "title": "Designing Data-Intensive Applications"
+    },
+    {
+      "slug": "llm-engineer-s-handbook-production-ai-systems-volume-2-61586",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "llm-engineer-s-handbook-production-ai-systems-volume-2-61586.jpg",
+      "bytes": 51498,
+      "title": "Designing Data-Intensive Applications"
     }
   ],
-  "offset": 50000,
-  "nextOffset": 50500,
+  "offset": 50500,
+  "nextOffset": 51000,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 21889,
-    "keep_existing": 110726,
-    "not_found": 294014,
+    "downloaded": 21936,
+    "keep_existing": 110759,
+    "not_found": 294434,
     "bad_image": 183
   },
-  "totalProcessed": 426812
+  "totalProcessed": 427312
 }
