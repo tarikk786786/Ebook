@@ -1,16 +1,16 @@
 {
-  "offset": 41964,
-  "nextOffset": 42464,
+  "offset": 42464,
+  "nextOffset": 42964,
   "totalTargets": 86337,
   "processed": 500,
   "counts": {
     "verified": 2,
-    "review": 2,
-    "not_found": 474,
+    "review": 10,
+    "not_found": 457,
     "error": 0,
-    "skipped": 22
+    "skipped": 31
   },
-  "verifiedOverlayEntries": 168,
-  "manualReviewQueue": 322,
+  "verifiedOverlayEntries": 172,
+  "manualReviewQueue": 332,
   "provider": "Open Library"
 }

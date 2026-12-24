@@ -4900,5 +4900,156 @@
     "sourceUrl": "https://openlibrary.org/works/OL20568262W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "machine-learning-yearning-technical-strategy-for-ai-volume-11-74735",
+    "catalogNum": "42549",
+    "title": "Influence Book",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Nicole Soames"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2018,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL26334844W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "machine-learning-yearning-technical-strategy-for-ai-volume-11-60599",
+    "catalogNum": "42551",
+    "title": "Success is a choice",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Rick Pitino"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1997,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL2624089W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "machine-learning-yearning-technical-strategy-for-ai-volume-3-77775",
+    "catalogNum": "42560",
+    "title": "Holistic Therapy for People with Dissociative Identity Disorder",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Patricia Frankish",
+      "Valerie Sinason"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2017,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL21299824W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "machine-learning-yearning-technical-strategy-for-ai-volume-3-18723",
+    "catalogNum": "42561",
+    "title": "How to Read Lacan",
+    "currentAuthor": "Slavoj Zizek, Simon Critchley",
+    "suggestedAuthors": [
+      "Slavoj Žižek"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1989,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL646928W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "machine-learning-yearning-technical-strategy-for-ai-volume-3-83019",
+    "catalogNum": "42568",
+    "title": "This Is How They Tell Me the World Ends The Cyberweapons Arms Race",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Nicole Perlroth"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": null,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL45399667W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "machine-learning-yearning-technical-strategy-for-ai-volume-3-58851",
+    "catalogNum": "42575",
+    "title": "Twisted Love",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Ana Huang"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2021,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL24390422W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "machine-learning-yearning-technical-strategy-for-ai-volume-3-26247",
+    "catalogNum": "42584",
+    "title": "Simply Delicious",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Margaret Mahy"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1999,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL15012852W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "machine-learning-yearning-technical-strategy-for-ai-volume-3-26019",
+    "catalogNum": "42586",
+    "title": "Virgo",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "My Journals"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2018,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL41762468W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "machine-learning-yearning-technical-strategy-for-ai-volume-3-39015",
+    "catalogNum": "42742",
+    "title": "Tomorrow, and Tomorrow, and Tomorrow",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Gabrielle Zevin"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2022,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL26004554W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "machine-learning-yearning-technical-strategy-for-ai-volume-3-46083",
+    "catalogNum": "42747",
+    "title": "The Reset Method",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "brady godfrey"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2019,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL46868659W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
