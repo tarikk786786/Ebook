@@ -1,21 +1,30 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 0,
-    "keep_existing": 112,
-    "not_found": 388,
+    "downloaded": 1,
+    "keep_existing": 99,
+    "not_found": 400,
     "bad_image": 0
   },
   "updatedCurated": 0,
-  "sampleDownloaded": [],
-  "offset": 63000,
-  "nextOffset": 63500,
+  "sampleDownloaded": [
+    {
+      "slug": "site-reliability-engineering-how-google-runs-production-systems-volume-3-44403",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "site-reliability-engineering-how-google-runs-production-systems-volume-3-44403.jpg",
+      "bytes": 4475,
+      "title": "The Art of War"
+    }
+  ],
+  "offset": 63500,
+  "nextOffset": 64000,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 22675,
-    "keep_existing": 114635,
-    "not_found": 302319,
+    "downloaded": 22676,
+    "keep_existing": 114734,
+    "not_found": 302719,
     "bad_image": 183
   },
-  "totalProcessed": 439812
+  "totalProcessed": 440312
 }
