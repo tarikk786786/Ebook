@@ -5250,5 +5250,38 @@
     "sourceUrl": "https://openlibrary.org/works/OL28732544W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "moon-compilation-team-spy",
+    "catalogNum": "44360",
+    "title": "The Resolution for Men",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Stephen Kendrick",
+      "Alex Kendrick",
+      "Randy C. Alcorn"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2011,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL20370339W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "more-phrasal-verbs-team-spy",
+    "catalogNum": "44361",
+    "title": "Foundations Of Python Network Programming",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "John Goerzen",
+      "Brandon Rhodes"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2004,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL512984W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
