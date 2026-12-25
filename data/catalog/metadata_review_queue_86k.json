@@ -5283,5 +5283,96 @@
     "sourceUrl": "https://openlibrary.org/works/OL512984W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "notes-1239",
+    "catalogNum": "44612",
+    "title": "Sell or Be Sold How to Get Your Way in Business and in Life",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Grant Cardone"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2012,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL17517706W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "notes-1232",
+    "catalogNum": "44613",
+    "title": "The Art Of Creative Thinking",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Rod Judkins"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2015,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL20025264W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "notes-1207",
+    "catalogNum": "44614",
+    "title": "Learn React with TypeScript",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Carl Rippon"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2023,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL34967233W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "notes-1196",
+    "catalogNum": "44639",
+    "title": "Python Machine Learning Projects",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Brian Boucheron",
+      "Lisa Tagliaferri"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2019,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL46167397W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "notes-02-module-10",
+    "catalogNum": "44664",
+    "title": "Science Of Yoga",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Ann Swanson"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2019,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL20156091W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "oceanofpdf-com-character-disturbance-dr-george-simon",
+    "catalogNum": "44810",
+    "title": "Money Master the Game",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Elite Summaries"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2016,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL40637492W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
