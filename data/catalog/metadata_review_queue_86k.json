@@ -5374,5 +5374,97 @@
     "sourceUrl": "https://openlibrary.org/works/OL40637492W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "options-volatility-pricing-advanced-trading-strategies-volume-1-81397",
+    "catalogNum": "45067",
+    "title": "Mastering-React-Test-Driven-Development",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Daniel Irvine"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2019,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL25243511W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "options-volatility-pricing-advanced-trading-strategies-volume-1-26449",
+    "catalogNum": "45070",
+    "title": "Rich Dad Poor Dad",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Robert T. Kiyosaki",
+      "Sharon L. Lechter",
+      "Tim Wheeler"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1997,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL2010879W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "options-volatility-pricing-advanced-trading-strategies-volume-1-38533",
+    "catalogNum": "45072",
+    "title": "Les Miserables",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Victor Hugo"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1862,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL43259880W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "options-volatility-pricing-advanced-trading-strategies-volume-1-67033",
+    "catalogNum": "45079",
+    "title": "Saturn",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Liz Greene"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1976,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL108971W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "options-volatility-pricing-advanced-trading-strategies-volume-11-58331",
+    "catalogNum": "45312",
+    "title": "The mind gut connection",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Emeran Mayer"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2016,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL17366426W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "options-volatility-pricing-advanced-trading-strategies-volume-11-33707",
+    "catalogNum": "45313",
+    "title": "The Day of Resurrection",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "ʻUmar Sulaymān Ashqar"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2005,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL33416532W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
