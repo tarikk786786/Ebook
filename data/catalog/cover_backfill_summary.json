@@ -1,46 +1,54 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 3,
-    "keep_existing": 181,
-    "not_found": 316,
+    "downloaded": 4,
+    "keep_existing": 207,
+    "not_found": 289,
     "bad_image": 0
   },
   "updatedCurated": 0,
   "sampleDownloaded": [
     {
-      "slug": "the-web-application-hacker-s-handbook-volume-7-67435",
+      "slug": "the-web-application-hacker-s-handbook-volume-9-78873",
       "status": "downloaded",
       "source": "open-library",
-      "file": "the-web-application-hacker-s-handbook-volume-7-67435.jpg",
+      "file": "the-web-application-hacker-s-handbook-volume-9-78873.jpg",
+      "bytes": 17295,
+      "title": "life and work of Sardar Vallabhbhai Patel"
+    },
+    {
+      "slug": "the-web-application-hacker-s-handbook-volume-9-26205",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "the-web-application-hacker-s-handbook-volume-9-26205.jpg",
+      "bytes": 51498,
+      "title": "Designing Data-Intensive Applications"
+    },
+    {
+      "slug": "the-power-of-your-subconscious-mind-pdf-book-in-hindi",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "the-power-of-your-subconscious-mind-pdf-book-in-hindi.jpg",
       "bytes": 45348,
       "title": "Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow"
     },
     {
-      "slug": "the-web-application-hacker-s-handbook-volume-7-27307",
+      "slug": "thelea1",
       "status": "downloaded",
       "source": "open-library",
-      "file": "the-web-application-hacker-s-handbook-volume-7-27307.jpg",
+      "file": "thelea1.jpg",
       "bytes": 30465,
       "title": "Options Volatility & Pricing: Advanced Trading Strategies"
-    },
-    {
-      "slug": "the-web-application-hacker-s-handbook-volume-9-19137",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "the-web-application-hacker-s-handbook-volume-9-19137.jpg",
-      "bytes": 45348,
-      "title": "Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow"
     }
   ],
-  "offset": 77500,
-  "nextOffset": 78000,
+  "offset": 78000,
+  "nextOffset": 78500,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 22908,
-    "keep_existing": 118333,
-    "not_found": 312888,
+    "downloaded": 22912,
+    "keep_existing": 118540,
+    "not_found": 313177,
     "bad_image": 183
   },
-  "totalProcessed": 454312
+  "totalProcessed": 454812
 }
