@@ -5607,5 +5607,112 @@
     "sourceUrl": "https://openlibrary.org/works/OL2756594W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "oral-sex-english",
+    "catalogNum": "46696",
+    "title": "Five Lessons on the Psychoanalytic Theory of Jacques Lacan",
+    "currentAuthor": "Juan",
+    "suggestedAuthors": [
+      "Juan-David Nasio"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1998,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL695616W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "oral-sex-english-team-spy",
+    "catalogNum": "46697",
+    "title": "the monk who sold his Ferrari",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Robin S. Sharma"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1996,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL276492W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "our-feathered-friends",
+    "catalogNum": "46707",
+    "title": "Why We Sleep",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Matthew P. Walker"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2017,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL20168133W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "out-of-this-world",
+    "catalogNum": "46708",
+    "title": "The Power Of Awareness",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Neville Goddard"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2013,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL26439812W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "out-of-the-crisis-by-w-edwards-deming",
+    "catalogNum": "46709",
+    "title": "Python Workout",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Reuven M. Lerner"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2020,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL22160149W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "pandas-basics",
+    "catalogNum": "46851",
+    "title": "SQL Injection Strategies",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Ettore Galluccio",
+      "Edoardo Caselli",
+      "Gabriele Lombari"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2020,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL22153043W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "paper-i-english",
+    "catalogNum": "46862",
+    "title": "Sanskar",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "U. R. Ananthmurthi"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1990,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL10614686W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
