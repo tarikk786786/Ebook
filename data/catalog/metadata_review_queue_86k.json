@@ -5498,5 +5498,114 @@
     "sourceUrl": "https://openlibrary.org/works/OL20218027W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "options-volatility-pricing-advanced-trading-strategies-volume-5-16721",
+    "catalogNum": "46002",
+    "title": "Essentialism",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Greg McKeown"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2014,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL17043626W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "options-volatility-pricing-advanced-trading-strategies-volume-5-38381",
+    "catalogNum": "46021",
+    "title": "Girl Wash Your Face",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Rachel Hollis"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2018,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL20155249W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "options-volatility-pricing-advanced-trading-strategies-volume-7-34543",
+    "catalogNum": "46177",
+    "title": "One Thousand Ways to Make $1000",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Frances Mary Cowan Minaker"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1940,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL7649041W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "options-volatility-pricing-advanced-trading-strategies-volume-7-62131",
+    "catalogNum": "46188",
+    "title": "The Elephant In The Brain",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Kevin Simler",
+      "Robin Hanson"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2018,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL19728362W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "options-volatility-pricing-advanced-trading-strategies-volume-7-51871",
+    "catalogNum": "46192",
+    "title": "Time Management",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Marc Mancini"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1994,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL465612W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "options-volatility-pricing-advanced-trading-strategies-volume-7-20635",
+    "catalogNum": "46204",
+    "title": "The-Life-of-Hinduism",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "John Stratton Hawley",
+      "Vasudha Narayanan"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2006,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL16934155W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "options-volatility-pricing-advanced-trading-strategies-volume-9-79725",
+    "catalogNum": "46445",
+    "title": "Bloodstain Pattern Analysis",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Tom Bevel",
+      "Virgil Thomas Bevel",
+      "Ross M. Gardner"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1997,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL2756594W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
