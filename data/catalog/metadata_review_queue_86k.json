@@ -5466,5 +5466,37 @@
     "sourceUrl": "https://openlibrary.org/works/OL33416532W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "options-volatility-pricing-advanced-trading-strategies-volume-11-66995",
+    "catalogNum": "45486",
+    "title": "Cyber Security Threats, Actors, and Dynamic Mitigation",
+    "currentAuthor": "Nicholas",
+    "suggestedAuthors": [
+      "Nicholas Kolokotronis",
+      "Stavros Shiaeles"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2021,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL25272059W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "options-volatility-pricing-advanced-trading-strategies-volume-3-38571",
+    "catalogNum": "45750",
+    "title": "Stealing fire",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Steven Kotler",
+      "Jamie Wheal"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2017,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL20218027W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
