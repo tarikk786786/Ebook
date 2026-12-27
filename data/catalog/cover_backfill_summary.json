@@ -1,38 +1,21 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 2,
-    "keep_existing": 83,
-    "not_found": 414,
+    "downloaded": 0,
+    "keep_existing": 49,
+    "not_found": 450,
     "bad_image": 1
   },
   "updatedCurated": 0,
-  "sampleDownloaded": [
-    {
-      "slug": "playing-with-fire",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "playing-with-fire.jpg",
-      "bytes": 43043,
-      "title": "Playing with Fire"
-    },
-    {
-      "slug": "psychosomatic-famili",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "psychosomatic-famili.jpg",
-      "bytes": 19932,
-      "title": "Psychosomatic Famili"
-    }
-  ],
-  "offset": 11500,
-  "nextOffset": 12000,
+  "sampleDownloaded": [],
+  "offset": 12000,
+  "nextOffset": 12500,
   "totalTargets": 94078,
   "cumulativeCounts": {
     "downloaded": 24501,
-    "keep_existing": 125427,
-    "not_found": 332249,
-    "bad_image": 213
+    "keep_existing": 125476,
+    "not_found": 332699,
+    "bad_image": 214
   },
-  "totalProcessed": 482390
+  "totalProcessed": 482890
 }
