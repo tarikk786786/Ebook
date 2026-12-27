@@ -1,30 +1,38 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 1,
-    "keep_existing": 51,
-    "not_found": 447,
+    "downloaded": 2,
+    "keep_existing": 86,
+    "not_found": 411,
     "bad_image": 1
   },
   "updatedCurated": 0,
   "sampleDownloaded": [
     {
-      "slug": "657",
+      "slug": "answer-key",
       "status": "downloaded",
       "source": "internet-archive",
-      "file": "657.jpg",
-      "bytes": 7693,
-      "title": "657"
+      "file": "answer-key.jpg",
+      "bytes": 9457,
+      "title": "Answer Key"
+    },
+    {
+      "slug": "captivate-the-science-of-succeeding-with",
+      "status": "downloaded",
+      "source": "internet-archive",
+      "file": "captivate-the-science-of-succeeding-with.jpg",
+      "bytes": 6022,
+      "title": "Captivate The Science of Succeeding with"
     }
   ],
-  "offset": 7500,
-  "nextOffset": 8000,
+  "offset": 8000,
+  "nextOffset": 8500,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 24489,
-    "keep_existing": 124852,
-    "not_found": 328850,
-    "bad_image": 199
+    "downloaded": 24491,
+    "keep_existing": 124938,
+    "not_found": 329261,
+    "bad_image": 200
   },
-  "totalProcessed": 478390
+  "totalProcessed": 478890
 }
