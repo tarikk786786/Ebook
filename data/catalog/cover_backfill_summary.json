@@ -1,21 +1,38 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 0,
-    "keep_existing": 261,
-    "not_found": 237,
-    "bad_image": 2
+    "downloaded": 2,
+    "keep_existing": 169,
+    "not_found": 328,
+    "bad_image": 1
   },
   "updatedCurated": 0,
-  "sampleDownloaded": [],
-  "offset": 4500,
-  "nextOffset": 5000,
+  "sampleDownloaded": [
+    {
+      "slug": "level-2-hitting-your-macros",
+      "status": "downloaded",
+      "source": "internet-archive",
+      "file": "level-2-hitting-your-macros.jpg",
+      "bytes": 4913,
+      "title": "Level 2: Hitting Your Macros"
+    },
+    {
+      "slug": "part-5-how-to-choose-your-starting-weight",
+      "status": "downloaded",
+      "source": "internet-archive",
+      "file": "part-5-how-to-choose-your-starting-weight.jpg",
+      "bytes": 8751,
+      "title": "Part 5: How to Choose Your Starting Weight"
+    }
+  ],
+  "offset": 5000,
+  "nextOffset": 5500,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 24473,
-    "keep_existing": 124075,
-    "not_found": 326650,
-    "bad_image": 192
+    "downloaded": 24475,
+    "keep_existing": 124244,
+    "not_found": 326978,
+    "bad_image": 193
   },
-  "totalProcessed": 475390
+  "totalProcessed": 475890
 }
