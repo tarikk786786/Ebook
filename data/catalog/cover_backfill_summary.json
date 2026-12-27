@@ -1,38 +1,78 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 2,
-    "keep_existing": 169,
-    "not_found": 328,
-    "bad_image": 1
+    "downloaded": 7,
+    "keep_existing": 162,
+    "not_found": 331,
+    "bad_image": 0
   },
-  "updatedCurated": 0,
+  "updatedCurated": 3,
   "sampleDownloaded": [
     {
-      "slug": "level-2-hitting-your-macros",
+      "slug": "influence",
       "status": "downloaded",
-      "source": "internet-archive",
-      "file": "level-2-hitting-your-macros.jpg",
-      "bytes": 4913,
-      "title": "Level 2: Hitting Your Macros"
+      "source": "open-library",
+      "file": "influence.jpg",
+      "bytes": 31562,
+      "title": "Influence"
     },
     {
-      "slug": "part-5-how-to-choose-your-starting-weight",
+      "slug": "the-art-of-thinking",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "the-art-of-thinking.jpg",
+      "bytes": 25993,
+      "title": "The Art of Thinking"
+    },
+    {
+      "slug": "the-win-without-pitching-manifesto",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "the-win-without-pitching-manifesto.jpg",
+      "bytes": 9790,
+      "title": "The Win Without Pitching Manifesto"
+    },
+    {
+      "slug": "criminal-psychology",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "criminal-psychology.jpg",
+      "bytes": 15958,
+      "title": "Criminal Psychology"
+    },
+    {
+      "slug": "discipline-equals-freedom",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "discipline-equals-freedom.jpg",
+      "bytes": 6860,
+      "title": "Discipline Equals Freedom"
+    },
+    {
+      "slug": "dental-health",
       "status": "downloaded",
       "source": "internet-archive",
-      "file": "part-5-how-to-choose-your-starting-weight.jpg",
-      "bytes": 8751,
-      "title": "Part 5: How to Choose Your Starting Weight"
+      "file": "dental-health.jpg",
+      "bytes": 17557,
+      "title": "Dental Health"
+    },
+    {
+      "slug": "life-after-google-gilder",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "life-after-google-gilder.jpg",
+      "bytes": 24277,
+      "title": "Life After Google Gilder"
     }
   ],
-  "offset": 5000,
-  "nextOffset": 5500,
+  "offset": 5500,
+  "nextOffset": 6000,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 24475,
-    "keep_existing": 124244,
-    "not_found": 326978,
+    "downloaded": 24482,
+    "keep_existing": 124406,
+    "not_found": 327309,
     "bad_image": 193
   },
-  "totalProcessed": 475890
+  "totalProcessed": 476390
 }
