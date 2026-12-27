@@ -1,30 +1,38 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 1,
-    "keep_existing": 242,
-    "not_found": 256,
+    "downloaded": 2,
+    "keep_existing": 171,
+    "not_found": 326,
     "bad_image": 1
   },
-  "updatedCurated": 0,
+  "updatedCurated": 1,
   "sampleDownloaded": [
     {
-      "slug": "maxwell-john-c-the-15-invaluable-laws-of-growth",
+      "slug": "the-history-of-the-united-states-2nd-edition",
       "status": "downloaded",
       "source": "open-library",
-      "file": "maxwell-john-c-the-15-invaluable-laws-of-growth.jpg",
-      "bytes": 33786,
-      "title": "Maxwell, John C The 15 Invaluable Laws of Growth"
+      "file": "the-history-of-the-united-states-2nd-edition.jpg",
+      "bytes": 37095,
+      "title": "The History of the United States, 2nd Edition"
+    },
+    {
+      "slug": "the-great-economists",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "the-great-economists.jpg",
+      "bytes": 31550,
+      "title": "The Great Economists"
     }
   ],
-  "offset": 2500,
-  "nextOffset": 3000,
+  "offset": 3000,
+  "nextOffset": 3500,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 24454,
-    "keep_existing": 122969,
-    "not_found": 325778,
-    "bad_image": 189
+    "downloaded": 24456,
+    "keep_existing": 123140,
+    "not_found": 326104,
+    "bad_image": 190
   },
-  "totalProcessed": 473390
+  "totalProcessed": 473890
 }
