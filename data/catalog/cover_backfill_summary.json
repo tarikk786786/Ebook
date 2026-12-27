@@ -1,30 +1,46 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 1,
-    "keep_existing": 56,
-    "not_found": 442,
-    "bad_image": 1
+    "downloaded": 3,
+    "keep_existing": 74,
+    "not_found": 421,
+    "bad_image": 2
   },
   "updatedCurated": 0,
   "sampleDownloaded": [
     {
-      "slug": "encyclopedia-of-crime-and-justice",
+      "slug": "faq",
       "status": "downloaded",
       "source": "internet-archive",
-      "file": "encyclopedia-of-crime-and-justice.jpg",
-      "bytes": 7142,
-      "title": "Encyclopedia of Crime and Justice"
+      "file": "faq.jpg",
+      "bytes": 3576,
+      "title": "FAQ"
+    },
+    {
+      "slug": "factsheets",
+      "status": "downloaded",
+      "source": "internet-archive",
+      "file": "factsheets.jpg",
+      "bytes": 8423,
+      "title": "Factsheets"
+    },
+    {
+      "slug": "geography-1",
+      "status": "downloaded",
+      "source": "internet-archive",
+      "file": "geography-1.jpg",
+      "bytes": 16410,
+      "title": "Geography 1"
     }
   ],
-  "offset": 9000,
-  "nextOffset": 9500,
+  "offset": 9500,
+  "nextOffset": 10000,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 24493,
-    "keep_existing": 125039,
-    "not_found": 330155,
-    "bad_image": 203
+    "downloaded": 24496,
+    "keep_existing": 125113,
+    "not_found": 330576,
+    "bad_image": 205
   },
-  "totalProcessed": 479890
+  "totalProcessed": 480390
 }
