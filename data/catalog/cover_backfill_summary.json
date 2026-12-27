@@ -2,29 +2,29 @@
   "processed": 500,
   "counts": {
     "downloaded": 1,
-    "keep_existing": 45,
-    "not_found": 452,
-    "bad_image": 2
+    "keep_existing": 56,
+    "not_found": 442,
+    "bad_image": 1
   },
   "updatedCurated": 0,
   "sampleDownloaded": [
     {
-      "slug": "dna",
+      "slug": "encyclopedia-of-crime-and-justice",
       "status": "downloaded",
       "source": "internet-archive",
-      "file": "dna.jpg",
-      "bytes": 18048,
-      "title": "DNA"
+      "file": "encyclopedia-of-crime-and-justice.jpg",
+      "bytes": 7142,
+      "title": "Encyclopedia of Crime and Justice"
     }
   ],
-  "offset": 8500,
-  "nextOffset": 9000,
+  "offset": 9000,
+  "nextOffset": 9500,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 24492,
-    "keep_existing": 124983,
-    "not_found": 329713,
-    "bad_image": 202
+    "downloaded": 24493,
+    "keep_existing": 125039,
+    "not_found": 330155,
+    "bad_image": 203
   },
-  "totalProcessed": 479390
+  "totalProcessed": 479890
 }
