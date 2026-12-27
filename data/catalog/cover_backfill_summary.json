@@ -1,21 +1,30 @@
 {
-  "processed": 78,
+  "processed": 500,
   "counts": {
-    "downloaded": 0,
-    "keep_existing": 12,
-    "not_found": 66,
-    "bad_image": 0
+    "downloaded": 1,
+    "keep_existing": 199,
+    "not_found": 299,
+    "bad_image": 1
   },
   "updatedCurated": 0,
-  "sampleDownloaded": [],
-  "offset": 94000,
-  "nextOffset": 0,
+  "sampleDownloaded": [
+    {
+      "slug": "ai-2041-ten-visions-for-our-future",
+      "status": "downloaded",
+      "source": "internet-archive",
+      "file": "ai-2041-ten-visions-for-our-future.jpg",
+      "bytes": 5722,
+      "title": "AI 2041 Ten Visions for Our Future"
+    }
+  ],
+  "offset": 0,
+  "nextOffset": 500,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 24446,
-    "keep_existing": 121748,
-    "not_found": 324012,
-    "bad_image": 184
+    "downloaded": 24447,
+    "keep_existing": 121947,
+    "not_found": 324311,
+    "bad_image": 185
   },
-  "totalProcessed": 470390
+  "totalProcessed": 470890
 }
