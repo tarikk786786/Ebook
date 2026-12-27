@@ -1,21 +1,38 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 0,
-    "keep_existing": 85,
-    "not_found": 414,
+    "downloaded": 2,
+    "keep_existing": 65,
+    "not_found": 432,
     "bad_image": 1
   },
   "updatedCurated": 0,
-  "sampleDownloaded": [],
-  "offset": 10000,
-  "nextOffset": 10500,
+  "sampleDownloaded": [
+    {
+      "slug": "level-1",
+      "status": "downloaded",
+      "source": "internet-archive",
+      "file": "level-1.jpg",
+      "bytes": 3576,
+      "title": "Level 1"
+    },
+    {
+      "slug": "mark-manson-the-subtle-art-of-not-giving-a-f-ck",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "mark-manson-the-subtle-art-of-not-giving-a-f-ck.jpg",
+      "bytes": 15642,
+      "title": "Mark Manson The Subtle Art of Not Giving a F ck"
+    }
+  ],
+  "offset": 10500,
+  "nextOffset": 11000,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 24496,
-    "keep_existing": 125198,
-    "not_found": 330990,
-    "bad_image": 206
+    "downloaded": 24498,
+    "keep_existing": 125263,
+    "not_found": 331422,
+    "bad_image": 207
   },
-  "totalProcessed": 480890
+  "totalProcessed": 481390
 }
