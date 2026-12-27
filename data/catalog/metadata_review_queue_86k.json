@@ -5714,5 +5714,51 @@
     "sourceUrl": "https://openlibrary.org/works/OL10614686W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "practical-malware-analysis-the-hands-on-guide-volume-10-44710",
+    "catalogNum": "47399",
+    "title": "Dsm-5-Tr",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Adanis Brabra"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2022,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL29194168W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "practical-malware-analysis-the-hands-on-guide-volume-10-47218",
+    "catalogNum": "47408",
+    "title": "The-Strangest-Secret",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Earl Nightingale",
+      "Nightingale"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1900,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL3407905W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "practical-malware-analysis-the-hands-on-guide-volume-10-70018",
+    "catalogNum": "47419",
+    "title": "Telegram",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Putu Wijaya"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2011,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL16015696W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
