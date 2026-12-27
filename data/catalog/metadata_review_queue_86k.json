@@ -5760,5 +5760,35 @@
     "sourceUrl": "https://openlibrary.org/works/OL16015696W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "practical-malware-analysis-the-hands-on-guide-volume-12-41100",
+    "catalogNum": "47819",
+    "title": "The Kite Runner - Khaled Hosseini",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Spark Publishing"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2014,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL19922507W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "practical-malware-analysis-the-hands-on-guide-volume-12-55236",
+    "catalogNum": "47829",
+    "title": "Numerology",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Norman Shine"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1994,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL15832383W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
