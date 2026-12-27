@@ -1,46 +1,21 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 3,
-    "keep_existing": 74,
-    "not_found": 421,
-    "bad_image": 2
+    "downloaded": 0,
+    "keep_existing": 85,
+    "not_found": 414,
+    "bad_image": 1
   },
   "updatedCurated": 0,
-  "sampleDownloaded": [
-    {
-      "slug": "faq",
-      "status": "downloaded",
-      "source": "internet-archive",
-      "file": "faq.jpg",
-      "bytes": 3576,
-      "title": "FAQ"
-    },
-    {
-      "slug": "factsheets",
-      "status": "downloaded",
-      "source": "internet-archive",
-      "file": "factsheets.jpg",
-      "bytes": 8423,
-      "title": "Factsheets"
-    },
-    {
-      "slug": "geography-1",
-      "status": "downloaded",
-      "source": "internet-archive",
-      "file": "geography-1.jpg",
-      "bytes": 16410,
-      "title": "Geography 1"
-    }
-  ],
-  "offset": 9500,
-  "nextOffset": 10000,
+  "sampleDownloaded": [],
+  "offset": 10000,
+  "nextOffset": 10500,
   "totalTargets": 94078,
   "cumulativeCounts": {
     "downloaded": 24496,
-    "keep_existing": 125113,
-    "not_found": 330576,
-    "bad_image": 205
+    "keep_existing": 125198,
+    "not_found": 330990,
+    "bad_image": 206
   },
-  "totalProcessed": 480390
+  "totalProcessed": 480890
 }
