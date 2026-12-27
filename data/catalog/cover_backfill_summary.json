@@ -1,21 +1,46 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 0,
-    "keep_existing": 83,
-    "not_found": 415,
+    "downloaded": 3,
+    "keep_existing": 90,
+    "not_found": 405,
     "bad_image": 2
   },
   "updatedCurated": 0,
-  "sampleDownloaded": [],
-  "offset": 6500,
-  "nextOffset": 7000,
+  "sampleDownloaded": [
+    {
+      "slug": "176",
+      "status": "downloaded",
+      "source": "internet-archive",
+      "file": "176.jpg",
+      "bytes": 13015,
+      "title": "176"
+    },
+    {
+      "slug": "221",
+      "status": "downloaded",
+      "source": "internet-archive",
+      "file": "221.jpg",
+      "bytes": 6447,
+      "title": "221"
+    },
+    {
+      "slug": "376",
+      "status": "downloaded",
+      "source": "internet-archive",
+      "file": "376.jpg",
+      "bytes": 10016,
+      "title": "376"
+    }
+  ],
+  "offset": 7000,
+  "nextOffset": 7500,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 24485,
-    "keep_existing": 124711,
-    "not_found": 327998,
-    "bad_image": 196
+    "downloaded": 24488,
+    "keep_existing": 124801,
+    "not_found": 328403,
+    "bad_image": 198
   },
-  "totalProcessed": 477390
+  "totalProcessed": 477890
 }
