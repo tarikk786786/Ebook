@@ -5790,5 +5790,65 @@
     "sourceUrl": "https://openlibrary.org/works/OL15832383W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "practical-malware-analysis-the-hands-on-guide-volume-2-69182",
+    "catalogNum": "48122",
+    "title": "The Handbook of Dramatherapy",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Sue Jennings"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1993,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL16927025W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "practical-malware-analysis-the-hands-on-guide-volume-2-79670",
+    "catalogNum": "48140",
+    "title": "Rules For Life",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Darlene Ryan"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2004,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL8818625W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "practical-malware-analysis-the-hands-on-guide-volume-4-37528",
+    "catalogNum": "48288",
+    "title": "The 5 Second Rule",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Mel Robbins"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2014,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL17823096W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "practical-malware-analysis-the-hands-on-guide-volume-4-16324",
+    "catalogNum": "48299",
+    "title": "Don't Believe Everything You Think",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Joseph Nguyen"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2022,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL28098879W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
