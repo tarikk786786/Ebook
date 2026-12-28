@@ -1,21 +1,38 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 0,
-    "keep_existing": 108,
-    "not_found": 391,
-    "bad_image": 1
+    "downloaded": 2,
+    "keep_existing": 56,
+    "not_found": 442,
+    "bad_image": 0
   },
   "updatedCurated": 0,
-  "sampleDownloaded": [],
-  "offset": 13500,
-  "nextOffset": 14000,
+  "sampleDownloaded": [
+    {
+      "slug": "wisdom-from-darwin-to-munger",
+      "status": "downloaded",
+      "source": "internet-archive",
+      "file": "wisdom-from-darwin-to-munger.jpg",
+      "bytes": 10781,
+      "title": "Wisdom From Darwin To Munger"
+    },
+    {
+      "slug": "worksheets",
+      "status": "downloaded",
+      "source": "internet-archive",
+      "file": "worksheets.jpg",
+      "bytes": 3576,
+      "title": "Worksheets"
+    }
+  ],
+  "offset": 14000,
+  "nextOffset": 14500,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 24509,
-    "keep_existing": 125811,
-    "not_found": 333854,
+    "downloaded": 24511,
+    "keep_existing": 125867,
+    "not_found": 334296,
     "bad_image": 216
   },
-  "totalProcessed": 484390
+  "totalProcessed": 484890
 }
