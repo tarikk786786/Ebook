@@ -1,70 +1,21 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 6,
-    "keep_existing": 155,
-    "not_found": 339,
-    "bad_image": 0
+    "downloaded": 0,
+    "keep_existing": 108,
+    "not_found": 391,
+    "bad_image": 1
   },
   "updatedCurated": 0,
-  "sampleDownloaded": [
-    {
-      "slug": "the-5-love-languages",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "the-5-love-languages.jpg",
-      "bytes": 38822,
-      "title": "The 5 Love Languages"
-    },
-    {
-      "slug": "the-adjustment",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "the-adjustment.jpg",
-      "bytes": 43960,
-      "title": "The Adjustment"
-    },
-    {
-      "slug": "the-art-of-war",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "the-art-of-war.jpg",
-      "bytes": 4475,
-      "title": "The Art Of War"
-    },
-    {
-      "slug": "the-concise-mastery",
-      "status": "downloaded",
-      "source": "internet-archive",
-      "file": "the-concise-mastery.jpg",
-      "bytes": 6780,
-      "title": "The Concise Mastery"
-    },
-    {
-      "slug": "the-search-for-major-plagge-the-nazi",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "the-search-for-major-plagge-the-nazi.jpg",
-      "bytes": 26899,
-      "title": "The Search For Major Plagge The Nazi"
-    },
-    {
-      "slug": "the-new-map-for-relationships",
-      "status": "downloaded",
-      "source": "open-library",
-      "file": "the-new-map-for-relationships.jpg",
-      "bytes": 50325,
-      "title": "The new map for relationships"
-    }
-  ],
-  "offset": 13000,
-  "nextOffset": 13500,
+  "sampleDownloaded": [],
+  "offset": 13500,
+  "nextOffset": 14000,
   "totalTargets": 94078,
   "cumulativeCounts": {
     "downloaded": 24509,
-    "keep_existing": 125703,
-    "not_found": 333463,
-    "bad_image": 215
+    "keep_existing": 125811,
+    "not_found": 333854,
+    "bad_image": 216
   },
-  "totalProcessed": 483890
+  "totalProcessed": 484390
 }
