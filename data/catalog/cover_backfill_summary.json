@@ -1,38 +1,70 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 2,
-    "keep_existing": 72,
-    "not_found": 425,
-    "bad_image": 1
+    "downloaded": 6,
+    "keep_existing": 155,
+    "not_found": 339,
+    "bad_image": 0
   },
   "updatedCurated": 0,
   "sampleDownloaded": [
     {
-      "slug": "sophie-s-world",
+      "slug": "the-5-love-languages",
       "status": "downloaded",
       "source": "open-library",
-      "file": "sophie-s-world.jpg",
-      "bytes": 36059,
-      "title": "Sophie's World"
+      "file": "the-5-love-languages.jpg",
+      "bytes": 38822,
+      "title": "The 5 Love Languages"
     },
     {
-      "slug": "superintelligence-paths-dangers-strategies",
+      "slug": "the-adjustment",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "the-adjustment.jpg",
+      "bytes": 43960,
+      "title": "The Adjustment"
+    },
+    {
+      "slug": "the-art-of-war",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "the-art-of-war.jpg",
+      "bytes": 4475,
+      "title": "The Art Of War"
+    },
+    {
+      "slug": "the-concise-mastery",
       "status": "downloaded",
       "source": "internet-archive",
-      "file": "superintelligence-paths-dangers-strategies.jpg",
-      "bytes": 19507,
-      "title": "Superintelligence Paths, Dangers, Strategies"
+      "file": "the-concise-mastery.jpg",
+      "bytes": 6780,
+      "title": "The Concise Mastery"
+    },
+    {
+      "slug": "the-search-for-major-plagge-the-nazi",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "the-search-for-major-plagge-the-nazi.jpg",
+      "bytes": 26899,
+      "title": "The Search For Major Plagge The Nazi"
+    },
+    {
+      "slug": "the-new-map-for-relationships",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "the-new-map-for-relationships.jpg",
+      "bytes": 50325,
+      "title": "The new map for relationships"
     }
   ],
-  "offset": 12500,
-  "nextOffset": 13000,
+  "offset": 13000,
+  "nextOffset": 13500,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 24503,
-    "keep_existing": 125548,
-    "not_found": 333124,
+    "downloaded": 24509,
+    "keep_existing": 125703,
+    "not_found": 333463,
     "bad_image": 215
   },
-  "totalProcessed": 483390
+  "totalProcessed": 483890
 }
