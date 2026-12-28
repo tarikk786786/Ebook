@@ -5971,5 +5971,64 @@
     "sourceUrl": "https://openlibrary.org/works/OL20870455W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "practical-malware-analysis-the-hands-on-guide-volume-8-39656",
+    "catalogNum": "48999",
+    "title": "Blackout",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Connie Willis"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2010,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL14914265W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-10-20026",
+    "catalogNum": "49268",
+    "title": "IELTS Advantage - Reading Skills",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Jeremy Taylor",
+      "Jon Wright"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2017,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL36649708W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-10-44194",
+    "catalogNum": "49274",
+    "title": "Start Where You Are A Guide to Compassionate Living",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [],
+    "suggestedPublisher": null,
+    "suggestedYear": null,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL17744237W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-12-42864",
+    "catalogNum": "49415",
+    "title": "Future Of An Illusion",
+    "currentAuthor": "Freud, Sigmund",
+    "suggestedAuthors": [
+      "Sigmund Freud"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2009,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL39910100W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
