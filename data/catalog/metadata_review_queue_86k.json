@@ -5850,5 +5850,126 @@
     "sourceUrl": "https://openlibrary.org/works/OL28098879W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "practical-malware-analysis-the-hands-on-guide-volume-6-36654",
+    "catalogNum": "48559",
+    "title": "Success Through a Positive Mental Attitude",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Napoleon Hill",
+      "W. Stone"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2007,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL19754505W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "practical-malware-analysis-the-hands-on-guide-volume-8-76592",
+    "catalogNum": "48818",
+    "title": "Introduction to Psychology",
+    "currentAuthor": "Clifford T Morgan, Richard A King",
+    "suggestedAuthors": [
+      "Clifford T. and Richard A. King MORGAN"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1966,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL37798778W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "practical-malware-analysis-the-hands-on-guide-volume-8-29396",
+    "catalogNum": "48819",
+    "title": "Questions that Sell",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Paul Cherry"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2006,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL5840568W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "practical-malware-analysis-the-hands-on-guide-volume-8-37832",
+    "catalogNum": "48824",
+    "title": "Node",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Developer Journals"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2018,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL29976834W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "practical-malware-analysis-the-hands-on-guide-volume-8-62456",
+    "catalogNum": "48829",
+    "title": "Attitude is Everything",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Jeff Keller"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1999,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL8909610W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "practical-malware-analysis-the-hands-on-guide-volume-8-28028",
+    "catalogNum": "48833",
+    "title": "Whaddaya Say",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Nina Weinstein"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1982,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL8021570W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "practical-malware-analysis-the-hands-on-guide-volume-8-19592",
+    "catalogNum": "48845",
+    "title": "Personal Development Gods Way",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "James Goll"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2010,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL17392785W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "practical-malware-analysis-the-hands-on-guide-volume-8-26888",
+    "catalogNum": "48855",
+    "title": "Course Notes",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Lisa Cherkassky"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2012,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL20870455W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
