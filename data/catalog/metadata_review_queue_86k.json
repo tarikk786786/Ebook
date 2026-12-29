@@ -6107,5 +6107,66 @@
     "sourceUrl": "https://openlibrary.org/works/OL20999724W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-4-64372",
+    "catalogNum": "50223",
+    "title": "Elementary Steps to Understanding",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "L. A. Hill"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1980,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL11317586W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-4-37468",
+    "catalogNum": "50228",
+    "title": "Dayaram",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Chyavan Roy Shukla"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1971,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL6656175W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-6-20178",
+    "catalogNum": "50429",
+    "title": "Detox Your Ego",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Steven Sylvester"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2016,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL21571888W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-6-24510",
+    "catalogNum": "50448",
+    "title": "Wings of fire",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "A. P. J. Abdul Kalam",
+      "Arun Tiwari"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1999,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL1037811W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
