@@ -6030,5 +6030,82 @@
     "sourceUrl": "https://openlibrary.org/works/OL39910100W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-12-64752",
+    "catalogNum": "49530",
+    "title": "The Kite Runner",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Khaled Hosseini"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2003,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL5781992W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-12-19836",
+    "catalogNum": "49532",
+    "title": "Harry Potter and the Half-Blood Prince",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "J. K. Rowling",
+      "Ediciones Ediciones Rowling"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2005,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL82565W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-12-73872",
+    "catalogNum": "49537",
+    "title": "Descent Of Socrates",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Peter A. Warnek"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2005,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL5830233W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-2-76418",
+    "catalogNum": "49702",
+    "title": "Master Your Focus",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Thibaut Meurisse"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2019,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL22433530W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "price-action-breakdown-order-flow-liquidity-engineering-volume-2-62282",
+    "catalogNum": "49704",
+    "title": "functional MRI",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Scott H. Faro",
+      "Feroze B. Mohamed"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2006,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL20999724W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
