@@ -1,21 +1,30 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 0,
-    "keep_existing": 114,
-    "not_found": 386,
+    "downloaded": 1,
+    "keep_existing": 394,
+    "not_found": 105,
     "bad_image": 0
   },
   "updatedCurated": 0,
-  "sampleDownloaded": [],
-  "offset": 35000,
-  "nextOffset": 35500,
+  "sampleDownloaded": [
+    {
+      "slug": "digital-marketing-with-drupal-the-ultimate-guide-to-build-and-dep",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "digital-marketing-with-drupal-the-ultimate-guide-to-build-and-dep.jpg",
+      "bytes": 51498,
+      "title": "Designing Data-Intensive Applications"
+    }
+  ],
+  "offset": 35500,
+  "nextOffset": 36000,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 25806,
-    "keep_existing": 131483,
-    "not_found": 348383,
+    "downloaded": 25807,
+    "keep_existing": 131877,
+    "not_found": 348488,
     "bad_image": 218
   },
-  "totalProcessed": 505890
+  "totalProcessed": 506390
 }
