@@ -2,20 +2,20 @@
   "processed": 500,
   "counts": {
     "downloaded": 0,
-    "keep_existing": 90,
-    "not_found": 410,
+    "keep_existing": 125,
+    "not_found": 375,
     "bad_image": 0
   },
   "updatedCurated": 0,
   "sampleDownloaded": [],
-  "offset": 42500,
-  "nextOffset": 43000,
+  "offset": 43000,
+  "nextOffset": 43500,
   "totalTargets": 94078,
   "cumulativeCounts": {
     "downloaded": 26035,
-    "keep_existing": 133288,
-    "not_found": 353849,
+    "keep_existing": 133413,
+    "not_found": 354224,
     "bad_image": 218
   },
-  "totalProcessed": 513390
+  "totalProcessed": 513890
 }
