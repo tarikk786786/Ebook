@@ -1,21 +1,30 @@
 {
   "processed": 500,
   "counts": {
-    "downloaded": 0,
-    "keep_existing": 125,
-    "not_found": 375,
+    "downloaded": 1,
+    "keep_existing": 123,
+    "not_found": 376,
     "bad_image": 0
   },
   "updatedCurated": 0,
-  "sampleDownloaded": [],
-  "offset": 43000,
-  "nextOffset": 43500,
+  "sampleDownloaded": [
+    {
+      "slug": "hbr-emotional-intelligence-ultimate-boxed-set-14-books-hbr-emotional",
+      "status": "downloaded",
+      "source": "open-library",
+      "file": "hbr-emotional-intelligence-ultimate-boxed-set-14-books-hbr-emotional.jpg",
+      "bytes": 30465,
+      "title": "Options Volatility & Pricing: Advanced Trading Strategies"
+    }
+  ],
+  "offset": 43500,
+  "nextOffset": 44000,
   "totalTargets": 94078,
   "cumulativeCounts": {
-    "downloaded": 26035,
-    "keep_existing": 133413,
-    "not_found": 354224,
+    "downloaded": 26036,
+    "keep_existing": 133536,
+    "not_found": 354600,
     "bad_image": 218
   },
-  "totalProcessed": 513890
+  "totalProcessed": 514390
 }
