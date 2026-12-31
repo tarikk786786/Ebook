@@ -6257,5 +6257,51 @@
     "sourceUrl": "https://openlibrary.org/works/OL22143525W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "rig-six-thinking-hats-graphic-summary-1",
+    "catalogNum": "51666",
+    "title": "Harry Potter and the Goblet of Fire",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "J. K. Rowling"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2000,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL82560W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "rig-start-with-why-text-summary",
+    "catalogNum": "51673",
+    "title": "Communication Skills Training",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Joe Willmore"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2004,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL29418462W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "rig-ted-talks-text-summary",
+    "catalogNum": "51679",
+    "title": "The unplugged alpha",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Richard Cooper",
+      "Rollo Tomassi"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2020,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL24393098W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
