@@ -6303,5 +6303,20 @@
     "sourceUrl": "https://openlibrary.org/works/OL24393098W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "she-said-move-on-hindi-love-story-hindi-edition",
+    "catalogNum": "52346",
+    "title": "Solve IT",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Dietmar Sternad"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2021,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL26426908W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]

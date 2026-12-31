@@ -1,15 +1,15 @@
 {
-  "nextOffset": 51964,
-  "lastOffset": 51464,
+  "nextOffset": 52464,
+  "lastOffset": 51964,
   "processed": 500,
   "totalTargets": 86337,
   "retryKeys": [],
-  "updatedAt": "2026-12-31T06:28:07Z",
+  "updatedAt": "2026-12-31T19:59:55Z",
   "lastCounts": {
-    "verified": 2,
-    "review": 3,
-    "not_found": 455,
+    "verified": 1,
+    "review": 1,
+    "not_found": 476,
     "error": 0,
-    "skipped": 40
+    "skipped": 22
   }
 }
