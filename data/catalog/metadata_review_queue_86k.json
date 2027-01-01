@@ -6318,5 +6318,81 @@
     "sourceUrl": "https://openlibrary.org/works/OL26426908W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "scalable-data-streaming-with-amazon-kinesis-by-tarik-makota-brian",
+    "catalogNum": "52495",
+    "title": "Public Speaking",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Steven A. Beebe",
+      "Susan J. Beebe"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1991,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL112057W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "science-of-sanskrit",
+    "catalogNum": "52517",
+    "title": "Think-Like-A-Monk",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Jay Shetty"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2020,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL21237606W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "sell-the-way-you-buy-by-david-priemer",
+    "catalogNum": "52781",
+    "title": "Strategic Thinking",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Cornelis A. De Kluyer"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2000,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL9317725W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "selling-to-big-companies-by-jill-konrath",
+    "catalogNum": "52786",
+    "title": "The Saint The Surfer And The Ceo",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Robin S. Sharma"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2002,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL1854811W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "silly-mistake-syndrome-icanstudy",
+    "catalogNum": "52938",
+    "title": "Same Soul, Many Bodies",
+    "currentAuthor": "BRIAN WEISS",
+    "suggestedAuthors": [
+      "Brian L. Weiss"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2004,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL70779W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
