@@ -6394,5 +6394,130 @@
     "sourceUrl": "https://openlibrary.org/works/OL70779W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "site-reliability-engineering-how-google-runs-production-systems-volume-1-29773",
+    "catalogNum": "53038",
+    "title": "Pentest Secrets",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Sagar Bansal"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2020,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL30740744W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "site-reliability-engineering-how-google-runs-production-systems-volume-1-65797",
+    "catalogNum": "53039",
+    "title": "React-Native-For-Mobile-Development",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Akshat Paul",
+      "Abhishek Nalwaya"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2019,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL20844195W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "site-reliability-engineering-how-google-runs-production-systems-volume-1-68077",
+    "catalogNum": "53059",
+    "title": "Python-Tutorial",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Guido van Rossum",
+      "Python Development Team"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2018,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL20568262W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "site-reliability-engineering-how-google-runs-production-systems-volume-1-21793",
+    "catalogNum": "53060",
+    "title": "Somnath",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Shanktipad RAJGURU"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": null,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL13051855W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "site-reliability-engineering-how-google-runs-production-systems-volume-1-67621",
+    "catalogNum": "53086",
+    "title": "MANTRA Yoga and Primal SOUND",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "David Frawley"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2010,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL15891076W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "site-reliability-engineering-how-google-runs-production-systems-volume-1-81301",
+    "catalogNum": "53213",
+    "title": "Real-World Svelte",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Tan Li Hau",
+      "Rich Harris"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2023,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL38126480W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "site-reliability-engineering-how-google-runs-production-systems-volume-1-49609",
+    "catalogNum": "53215",
+    "title": "Understanding Conduct Disorder and Oppositional Defiant Disorder",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Laura Vanzin",
+      "Valentina Mauri"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2019,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL21653002W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "site-reliability-engineering-how-google-runs-production-systems-volume-1-29089",
+    "catalogNum": "53216",
+    "title": "I am Malala",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Malala Yousafzai",
+      "Christina Lamb"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2012,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL19669045W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
