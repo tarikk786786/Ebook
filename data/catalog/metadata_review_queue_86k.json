@@ -6519,5 +6519,95 @@
     "sourceUrl": "https://openlibrary.org/works/OL19669045W",
     "reason": "exact_title_without_matching_author_or_isbn",
     "status": "manual_review"
+  },
+  {
+    "slug": "site-reliability-engineering-how-google-runs-production-systems-volume-11-30875",
+    "catalogNum": "53488",
+    "title": "Blue team handbook",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "D. W. Murdoch"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2014,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL20003884W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "site-reliability-engineering-how-google-runs-production-systems-volume-11-49343",
+    "catalogNum": "53497",
+    "title": "Face Reading",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Chi An Kuei"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1998,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL1894627W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "site-reliability-engineering-how-google-runs-production-systems-volume-11-68267",
+    "catalogNum": "53501",
+    "title": "The-Puranas-In-the-light-of-modern-science",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "K. Narayanaswami Aiyar"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 1916,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL39001587W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "site-reliability-engineering-how-google-runs-production-systems-volume-3-43719",
+    "catalogNum": "53746",
+    "title": "Fundamentals of Fingerprint Analysis",
+    "currentAuthor": "Moses Daluz, Hillary mini@",
+    "suggestedAuthors": [
+      "Hillary Moses Daluz"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2014,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL25166367W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "site-reliability-engineering-how-google-runs-production-systems-volume-3-83619",
+    "catalogNum": "53765",
+    "title": "Profit First",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Mike Michalowicz"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2014,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL19743553W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
+  },
+  {
+    "slug": "site-reliability-engineering-how-google-runs-production-systems-volume-5-61541",
+    "catalogNum": "53941",
+    "title": "The Purpose Driven Life What on Earth Am I Here For",
+    "currentAuthor": "Editorial Board & Domain Experts",
+    "suggestedAuthors": [
+      "Zondervan Publishing Company"
+    ],
+    "suggestedPublisher": null,
+    "suggestedYear": 2004,
+    "suggestedIsbns": [],
+    "sourceUrl": "https://openlibrary.org/works/OL17402352W",
+    "reason": "exact_title_without_matching_author_or_isbn",
+    "status": "manual_review"
   }
 ]
